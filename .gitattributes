@@ -1,0 +1,9 @@
+# Keep raw data byte-for-byte: the load scripts depend on each file's exact line endings
+# (East order files and the returns log use LF, the other CSVs use CRLF) and on the South UTF-8 BOM.
+raw_data/** -text
+*.csv -text
+*.txt -text
+
+*.xlsx binary
+*.ipynb text eol=lf
+*.sql text eol=lf
