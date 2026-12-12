@@ -54,6 +54,9 @@ Log **every** issue the moment you find it. Give it an ID (`DQ-01`, `DQ-02`, …
 | DQ-48 | customers master | email | Email without `@`: `arun.reddy949.gmail.com` | 36 | Invalid → NULL (keep the customer) | MySQL | Profiling_Day1 sheet |
 | DQ-49 | products | status | 6 spellings: `Active`, `active`, `ACTIVE`, `Discontinued`, `discontinued`, `DISC` | 32 | Map → Active / Discontinued | MySQL | Profiling_Day1 sheet |
 | DQ-50 | orders/all | ship_pincode | Dummy pincode `000000` | 17 | → NULL (part of DQ-25 rule) | MySQL | Profiling_Day1 sheet |
+| DQ-51 | orders vs customers | customer_id | Orphan customers: ID in orders but in neither CRM master nor delta (after normalising `CUST-`/short/case) | 121 rows / 112 IDs | Keep sales; map to `Unknown customer` member so totals are not lost | MySQL | Day 2 orphan check |
+| DQ-52 | orders/all | delivery_date | Delivered before ordered (impossible) | 9 (ISO-dated rows only; full count after date parsing) | Flag `dq_flag`, exclude from delivery-time analysis | MySQL | Day 2 |
+| DQ-53 | returns vs orders | return_date | Return received before the order date | 1 (ISO rows; full count Day 2) | Flag, keep refund | MySQL | Day 2 |
 
 ### Decision principles (agree these as a team on Day 1)
 1. **Never delete silently** – if a row is removed, the rule and the count are logged here.
