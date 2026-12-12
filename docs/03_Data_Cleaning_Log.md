@@ -64,11 +64,36 @@ Log **every** issue the moment you find it. Give it an ID (`DQ-01`, `DQ-02`, …
 3. **Fix at the earliest layer** – types and spellings in staging, business rules in the clean tables.
 4. **One rule, one place** – the same rule must not be implemented differently in Excel and SQL.
 
-### Summary (fill in on Day 2)
+### Summary (filled on Day 2 – output of `sql/03_validation_checks.sql`)
 | Table | Raw rows | Rows removed | Clean rows | Control total met? |
 |---|---|---|---|---|
-| fact_order_line | | | | 24,175 |
-| dim_customer | | | | 7,150 IDs |
-| dim_product | | | | 240 |
-| dim_store | | | | 16 |
-| fact_return | | | | 1,383 |
+| fact_order_line | 27,178 staged | 78 junk (24 footers, 6 headers, 31 blanks, 17 test) + 2,925 older/duplicate versions (DQ-06, DQ-07) | 24,175 lines · 15,036 orders | ✅ 24,175 · 15,036 |
+| dim_customer | 6,368 master + 880 delta | 38 repeated master IDs + 60 master rows replaced by delta | 7,150 IDs → 7,020 people | ✅ 7,150 · 7,020 |
+| dim_product | 252 | 12 older price rows (kept in `product_price_history`) | 240 | ✅ 240 |
+| dim_store | 17 | 1 (QA-TEST) | 16 | ✅ 16 |
+| fact_return | 1,426 | 3 blank + 27 duplicates + 13 orphans | 1,383 | ✅ 1,383 |
+| fact_target | 4 × 12 wide | – | 48 | ✅ 48 |
+| Net sales excl. Cancelled & RTO | | | ₹468.75 L | ✅ −0.16 % vs 469.48 (±1 %) |
+| Refunds | | | ₹30.35 L | ✅ +0.66 % vs 30.15 (±1 %) |
+
+All other checks: 0 NULL keys/prices, 0 non-positive quantities, 0 bad discounts, clean code lists (3 channels, 8 payment modes,
+6 statuses, 4 regions), 0 orphan SKUs/stores/returns, 0 dates outside FY, region = order_id letter on every line.
+
+### Day 2 decisions (judgement calls – agreed and documented)
+| Decision | Why | Effect |
+|---|---|---|
+| Category taken from the SKU code (`KN-EL-` → Electronics), not the free-text column | A code cannot be misspelt; 29 spellings → 8 | 240 SKUs, 8 categories |
+| Cost > MRP (`KN-SF-0013`, `KN-BS-0027`) = columns swapped → swap back | Cost 5,399 vs MRP 3,507.48; MRPs end in 9 | 2 SKUs flagged |
+| 3 SKUs without cost → cost NULL | Never invent a cost | excluded from margin, flagged |
+| Quantity 0 / blank → 1; negative → ABS | A line with a price is a sale of at least one unit | 182 + 85 lines flagged |
+| Discount `110%` → 10 % | Out of range, most likely a typing error | 8 lines flagged |
+| Blank unit price → MRP valid on the order date (price history) | 26,882 of 26,918 priced lines = catalogue MRP | 155 lines flagged |
+| Shipping fee only on line 1 | Fee is order-level; South repeats it on every line | no double counting |
+| Pune `W-PUN-02` + files Aug-25…Jan-26 → `%m/%d/%Y` | Kick-off notes; proof: with the rule all 284 Pune dates fall in their file month window, without it `08/15/2025` is invalid | 166 lines |
+| Order status → `Returned` when the line is in the returns log (DQ-45) | Returns log is the source of truth | 133 Delivered lines → Returned, flagged |
+| Loyalty tier `Bronze` → `None` | Legacy tier, not in the current programme | flagged on customer |
+| Duplicate registrations: same email OR mobile → `master_customer_id` = earliest signup ID | CRM rule from Fatima | 130 IDs linked |
+| Orphan customers (105 lines) kept, flagged | They are real sales | revenue not lost |
+
+**Reconciliation notes.** Net sales −0.16 % and refunds +0.66 % are inside the ±1 % tolerance. Refunds are higher partly because
+warehouses round refunds to the rupee, and because **20 returns were refunded more than the line value (≈ ₹45k)** – a finding for Supply Chain.
