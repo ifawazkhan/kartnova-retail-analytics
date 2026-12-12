@@ -9,22 +9,22 @@ North, West and East use the standard header below. **South** uses different nam
 
 | Standard column | Meaning | Clean type | Observed issues (fill in) | South header |
 |---|---|---|---|---|
-| order_id | Order number, e.g. `KNS250400057` (KN + region letter + yymm + sequence) | VARCHAR(15) | | Order No |
-| line_no | Line within the order (1–4) | TINYINT | | Line |
-| order_date | Date the order was placed | DATE | | Order Dt |
-| customer_id | CRM ID `C00001`…; blank = guest checkout | VARCHAR(6) NULL | | Cust ID |
-| store_code | Store or online fulfilment centre, e.g. `S-BLR-01`, `S-ONL-00` | VARCHAR(10) | | Store |
-| channel | Website / App / Store | VARCHAR(10) | | Sales Channel |
-| sku | Product code `KN-XX-0000` | VARCHAR(10) | | Item Code |
-| product_name | Name as typed in the order system (use the catalogue name) | — | | Item Desc |
-| quantity | Units | INT | | Qty |
-| unit_price | Price per unit before discount (₹, incl. GST) | DECIMAL(10,2) | | Rate (Rs) |
-| discount | Line discount percentage | DECIMAL(5,2) (0–100) | | Disc % |
-| shipping_fee | **Order-level** delivery charge (₹) | DECIMAL(8,2) | | Ship Charges |
-| payment_mode | UPI, Credit Card, Debit Card, COD, Net Banking, Wallet, EMI, Cash | VARCHAR(15) | | Payment |
-| order_status | Delivered, Shipped, Pending, Cancelled, Returned, RTO | VARCHAR(10) | | Status |
-| delivery_date | Date delivered (blank if not delivered) | DATE NULL | | Delivered On |
-| ship_pincode | 6-digit delivery PIN code (blank for store sales) | CHAR(6) NULL | | PIN |
+| order_id | Order number, e.g. `KNS250400057` (KN + region letter + yymm + sequence) | VARCHAR(15) | Footers `--- End of export ---`/`*** End of Report ***`, repeated headers, blanks, `TEST-0001`, spaces/lower case ` KNN…`, `knn…` (DQ-01..08) | Order No |
+| line_no | Line within the order (1–4) | TINYINT | Same order_id+line_no in 2 monthly files (2,681 lines) → latest file wins (DQ-07) | Line |
+| order_date | Date the order was placed | DATE | 6 formats: `01/04/2025`, `01-04-2025`, `2025-04-01`, `45767`, `05/04/25`, `02-Apr-25`; Pune US dates Aug-25→Jan-26 (DQ-11..15) | Order Dt |
+| customer_id | CRM ID `C00001`…; blank = guest checkout | VARCHAR(6) NULL | `C03292`, `CUST-02928`, `C2747`, `c04797`; 838 blank = guest; `TEST001` (DQ-05, DQ-24) | Cust ID |
+| store_code | Store or online fulfilment centre, e.g. `S-BLR-01`, `S-ONL-00` | VARCHAR(10) | Lower case / trailing space `n-onl-00`, `N-ONL-00 `; `QA-TEST` (DQ-05, DQ-22) | Store |
+| channel | Website / App / Store | VARCHAR(10) | 12 spellings: `web`, `WEB`, `Web Site`, `APP`, `Mobile App`, `POS`, `In-Store` (DQ-19) | Sales Channel |
+| sku | Product code `KN-XX-0000` | VARCHAR(10) | No hyphens `KNGR0029`, trailing space, lower case (DQ-23) | Item Code |
+| product_name | Name as typed in the order system (use the catalogue name) | — | Free text; use catalogue name | Item Desc |
+| quantity | Units | INT | `1 pcs`, `0`, `-1`, `2.0`, blank, outlier `120` (DQ-18) | Qty |
+| unit_price | Price per unit before discount (₹, incl. GST) | DECIMAL(10,2) | `3,349.00` (South), `Rs. 1699`, `₹999` (DQ-16) | Rate (Rs) |
+| discount | Line discount percentage | DECIMAL(5,2) (0–100) | `20%` / `0.2` / `20`, blanks, 9 out of range (DQ-17) | Disc % |
+| shipping_fee | **Order-level** delivery charge (₹) | DECIMAL(8,2) | `Free`, `₹49`, blanks (DQ-26) | Ship Charges |
+| payment_mode | UPI, Credit Card, Debit Card, COD, Net Banking, Wallet, EMI, Cash | VARCHAR(15) | 26 spellings: `C.O.D`, `Cash on Delivery`, `cod`, `CC`, `DC`, `E-Wallet` (DQ-20) | Payment |
+| order_status | Delivered, Shipped, Pending, Cancelled, Returned, RTO | VARCHAR(10) | 17 spellings: `delivered`, `Canceled`, `Return`, `Returned to Origin`, `In Transit`, `Processing` (DQ-21) | Status |
+| delivery_date | Date delivered (blank if not delivered) | DATE NULL | Same mixed formats as order_date; blank when not delivered (DQ-11) | Delivered On |
+| ship_pincode | 6-digit delivery PIN code (blank for store sales) | CHAR(6) NULL | `NA`, `122 045`, 5-digit `16004`, `000000`; blank for store sales (DQ-25, DQ-50) | PIN |
 
 ## B. Customers – `raw_data/customers/`
 

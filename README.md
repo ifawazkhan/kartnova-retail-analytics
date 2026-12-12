@@ -4,6 +4,34 @@
 >
 > KartNova Retail Pvt. Ltd. is a **fictional** Indian omnichannel retailer. Every customer, order and amount in this kit is synthetic.
 
+## Brief in 5 lines
+
+1. **Who:** Ananya Rao (Head of Sales & Growth) needs ONE version of the truth for **FY 2025-26** (Apr 2025 – Mar 2026) for the board's strategy offsite.
+2. **Sales:** real net sales (after discounts, cancellations, RTO and refunds) by month and region vs Finance targets (₹ lakh).
+3. **Profit & customers:** which categories/products make money, where discounts eat margin, who the best customers are and whether loyalty works.
+4. **Operations:** where and why returns and failed deliveries happen (is the East a logistics problem?) and whether cash-on-delivery is worth it.
+5. **Deliverables:** clean MySQL star schema, Excel + Power BI dashboards, report with 3–5 ₹-quantified recommendations, all reproducible from this repo.
+
+## Progress
+
+| Day | Branch | Status |
+|---|---|---|
+| 1 – Profile | `Day-1` | ✅ 54 raw files staged in MySQL (27,178 order rows) · 50 issues logged in [`docs/03_Data_Cleaning_Log.md`](docs/03_Data_Cleaning_Log.md) · [`Profiling_Day1`](excel/KartNova_Dashboard.xlsx) sheet · 3 staging CSVs |
+| 2 – Clean | `Day-2` | ⏳ |
+| 3 – Analyse | `Day-3` | ⏳ |
+| 4 – Report | `Day-4` | ⏳ |
+
+**Reproduce Day 1 (macOS):**
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r python/requirements.txt
+.venv/bin/python python/xlsx_to_staging_csv.py      # 3 xlsx -> outputs/staging_csv/
+.venv/bin/python python/combine_orders_raw.py       # 48 order files -> one raw CSV for Excel for Mac
+mysql --login-path=kartnova --local-infile=1 < sql/00_create_database.sql
+mysql --login-path=kartnova --local-infile=1 < sql/01_load_raw_data.sql   # edit the folder path first
+mysql --login-path=kartnova kartnova < sql/day1_profiling.sql            # evidence for the cleaning log
+.venv/bin/python python/day1_profile_to_excel.py    # fills excel/KartNova_Dashboard.xlsx > Profiling_Day1
+```
+
 ## The business problem
 
 KartNova's leadership meets for the **FY 2026-27 strategy offsite**. The Head of Sales needs a trustworthy, data-backed review of

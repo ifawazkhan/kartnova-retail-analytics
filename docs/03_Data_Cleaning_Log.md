@@ -50,6 +50,10 @@ Log **every** issue the moment you find it. Give it an ID (`DQ-01`, `DQ-02`, …
 | DQ-44 | returns | item_condition, refund_amt, return_date | Case variants `RESALEABLE`; refund `₹1,249.00`; dates ISO / dd-mm / text month | 208 text-month dates | Map / strip / parse | MySQL | §DQ-40 |
 | DQ-45 | orders vs returns | order_status | Returns log is the truth: order system not always updated to `Returned` | to measure Day 2 | Returned = exists in clean returns | MySQL | Day 2 |
 | DQ-46 | reference/targets | all | Wide layout (one column per month), values in **₹ lakh**, `Total` row | 4 regions × 12 months | Unpivot with `UNION ALL`, ×100,000 → ₹ | MySQL | Day 2 |
+| DQ-47 | customers master | date_of_birth | Placeholder birth date `01-01-1900` (impossible age 125) | 66 | Treat as unknown → NULL | MySQL | Profiling_Day1 sheet |
+| DQ-48 | customers master | email | Email without `@`: `arun.reddy949.gmail.com` | 36 | Invalid → NULL (keep the customer) | MySQL | Profiling_Day1 sheet |
+| DQ-49 | products | status | 6 spellings: `Active`, `active`, `ACTIVE`, `Discontinued`, `discontinued`, `DISC` | 32 | Map → Active / Discontinued | MySQL | Profiling_Day1 sheet |
+| DQ-50 | orders/all | ship_pincode | Dummy pincode `000000` | 17 | → NULL (part of DQ-25 rule) | MySQL | Profiling_Day1 sheet |
 
 ### Decision principles (agree these as a team on Day 1)
 1. **Never delete silently** – if a row is removed, the rule and the count are logged here.
