@@ -11,7 +11,7 @@ dim_date rows	365	365
 net_sales_lakh_actual	expected_lakh
 468.75	469.48
 refunds_lakh_actual	expected_lakh
-30.35	30.15
+30.36	30.15
 null_order_date	null_store	null_sku	null_price	non_positive_qty	bad_discount
 0	0	0	0	0	0
 col	value	n

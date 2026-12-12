@@ -75,7 +75,7 @@ Log **every** issue the moment you find it. Give it an ID (`DQ-01`, `DQ-02`, …
 | fact_return | 1,426 | 3 blank + 27 duplicates + 13 orphans | 1,383 | ✅ 1,383 |
 | fact_target | 4 × 12 wide | – | 48 | ✅ 48 |
 | Net sales excl. Cancelled & RTO | | | ₹468.75 L | ✅ −0.16 % vs 469.48 (±1 %) |
-| Refunds | | | ₹30.35 L | ✅ +0.66 % vs 30.15 (±1 %) |
+| Refunds | | | ₹30.36 L | ✅ +0.70 % vs 30.15 (±1 %) |
 
 All other checks: 0 NULL keys/prices, 0 non-positive quantities, 0 bad discounts, clean code lists (3 channels, 8 payment modes,
 6 statuses, 4 regions), 0 orphan SKUs/stores/returns, 0 dates outside FY, region = order_id letter on every line.
@@ -96,5 +96,6 @@ All other checks: 0 NULL keys/prices, 0 non-positive quantities, 0 bad discounts
 | Duplicate registrations: same email OR mobile → `master_customer_id` = earliest signup ID | CRM rule from Fatima | 130 IDs linked |
 | Orphan customers (105 lines) kept, flagged | They are real sales | revenue not lost |
 
-**Reconciliation notes.** Net sales −0.16 % and refunds +0.66 % are inside the ±1 % tolerance. Refunds are higher partly because
-warehouses round refunds to the rupee, and because **20 returns were refunded more than the line value (≈ ₹45k)** – a finding for Supply Chain.
+**Reconciliation notes.** Net sales −0.16 % and refunds +0.70 % (₹30.36 L) are inside the ±1 % tolerance. 1,203 refunds equal the
+line value exactly; **20 returns were refunded more than the line value (≈ ₹45k in total)** – a finding for Supply Chain.
+All money text is converted by one helper, `fn_to_amount()` (section A), so the rule lives in one place.

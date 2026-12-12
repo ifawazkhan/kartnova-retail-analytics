@@ -57,6 +57,24 @@ SELECT fn_parse_date('45961', FALSE) AS serial, fn_parse_date('2025-10-31', FALS
        fn_parse_date('31-Oct-25', FALSE) AS dmon, fn_parse_date('31-10-2025', FALSE) AS dmy_dash,
        fn_parse_date('31/10/2025', FALSE) AS dmy, fn_parse_date('10/31/2025', TRUE) AS us;
 
+-- DQ-16/39/44 helper: money text -> DECIMAL. '₹ 1,299.50', 'Rs. 1299', '3,349.00' -> 1299.50 / 1299 / 3349.
+-- 'Rs.' is removed FIRST (else 'Rs. 1299' -> '.1299'). The CONVERT(... USING utf8mb4) is required:
+-- on this MySQL build CAST(REGEXP_REPLACE(...) AS DECIMAL) silently drops the decimals ('989.10' -> 989.00).
+DROP FUNCTION IF EXISTS fn_to_amount;
+DELIMITER $$
+CREATE FUNCTION fn_to_amount(p_txt VARCHAR(30))
+RETURNS DECIMAL(12,2)
+DETERMINISTIC NO SQL
+BEGIN
+  DECLARE t VARCHAR(30) DEFAULT CONVERT(REGEXP_REPLACE(COALESCE(p_txt, ''), 'Rs\\.|[^0-9.]', '') USING utf8mb4);
+  IF t = '' THEN RETURN NULL; END IF;
+  RETURN CAST(t AS DECIMAL(12,2));
+END$$
+DELIMITER ;
+
+SELECT fn_to_amount('₹ 1,299.50') AS rupee, fn_to_amount('Rs. 1299') AS rs, fn_to_amount('989.10') AS plain,
+       fn_to_amount('Free') AS free_is_null;                         -- 1299.50 / 1299.00 / 989.10 / NULL
+
 -- DQ-54 helper: 'SWATI MUKHERJEE' / 'swati mukherjee' -> 'Swati Mukherjee' (MySQL has no INITCAP).
 -- Only touches text that is entirely upper or lower case, so 'D'Souza' or 'McKenzie' stay as typed.
 DROP FUNCTION IF EXISTS fn_title_case;
@@ -267,7 +285,7 @@ SELECT fiscal_quarter, MIN(date_key), MAX(date_key), COUNT(*) FROM dim_date GROU
 DROP TABLE IF EXISTS product_price_history;
 CREATE TABLE product_price_history AS
 SELECT REGEXP_REPLACE(UPPER(TRIM(sku)), '^KN-?([A-Z]{2})-?([0-9]{4})$', 'KN-$1-$2') AS sku,   -- DQ-23: case, spaces, hyphens
-       CAST(REGEXP_REPLACE(mrp, '[^0-9.]', '') AS DECIMAL(10,2))                AS mrp,          -- DQ-39: '₹ 20,449.00'
+       fn_to_amount(mrp)                                                         AS mrp,          -- DQ-39: '₹ 20,449.00'
        fn_parse_date(last_updated, FALSE)                                         AS valid_from
 FROM stg_products;
 
@@ -278,8 +296,8 @@ WITH src AS (
     TRIM(REGEXP_REPLACE(product_name, ' +', ' '))                                    AS product_name,
     TRIM(sub_category)                                                                AS sub_raw,
     NULLIF(TRIM(brand), '')                                                           AS brand,
-    CAST(REGEXP_REPLACE(mrp, '[^0-9.]', '') AS DECIMAL(10,2))                         AS mrp,
-    CAST(NULLIF(REGEXP_REPLACE(cost_price, '[^0-9.]', ''), '') AS DECIMAL(10,2))      AS cost_price,
+    fn_to_amount(mrp)                                                                 AS mrp,
+    fn_to_amount(cost_price)                                                          AS cost_price,
     fn_parse_date(launch_date, FALSE)                                                 AS launch_date,
     CASE WHEN UPPER(TRIM(status)) LIKE 'DISC%' THEN 'Discontinued' ELSE 'Active' END  AS status,        -- DQ-49
     fn_parse_date(last_updated, FALSE)                                                AS last_updated,
@@ -505,12 +523,12 @@ WITH g5 AS (
   SELECT w.*,
     -- DQ-18: '2 pcs', '-1', '2.0' -> whole positive number; 0 / blank -> 1 (flagged)
     ABS(ROUND(CAST(REGEXP_SUBSTR(w.qty_raw, '-?[0-9]+(\\.[0-9]+)?') AS DECIMAL(10,2))))        AS qty_num,
-    -- DQ-16: remove 'Rs.' FIRST (else 'Rs. 1299' -> '.1299'), then everything except digits and dot
-    CAST(NULLIF(REGEXP_REPLACE(w.price_raw, 'Rs\\.|[^0-9.]', ''), '') AS DECIMAL(10,2))         AS price_num,
+    -- DQ-16: '₹1,299', 'Rs. 1299', '1,299.00' -> fn_to_amount (section A)
+    fn_to_amount(w.price_raw)                                                                    AS price_num,
     -- DQ-17: '10%', '0.1', '10' all mean ten percent; blank = no discount
     CAST(COALESCE(NULLIF(REPLACE(TRIM(w.disc_raw), '%', ''), ''), '0') AS DECIMAL(8,4))        AS disc_num,
     -- DQ-26: 'Free' / blank -> 0, '₹49' -> 49
-    CAST(COALESCE(NULLIF(REGEXP_REPLACE(w.ship_raw, '[^0-9.]', ''), ''), '0') AS DECIMAL(8,2)) AS ship_num
+    COALESCE(fn_to_amount(w.ship_raw), 0)                                                       AS ship_num
   FROM wrk_order_line w
   WHERE w.rn = 1
 ),
@@ -595,7 +613,7 @@ WITH r AS (
       WHEN LOWER(return_reason) REGEXP 'late|delay'                             THEN 'Late delivery'
       WHEN LOWER(return_reason) REGEXP 'mind|mistake|no longer'                 THEN 'Changed mind'
     END                                                                                      AS return_reason,
-    CAST(NULLIF(REGEXP_REPLACE(refund_amt, '[^0-9.]', ''), '') AS DECIMAL(10,2))             AS refund_amount, -- DQ-44
+    fn_to_amount(refund_amt)                                                                 AS refund_amount, -- DQ-44
     CONCAT(UPPER(LEFT(TRIM(item_condition), 1)), LOWER(SUBSTRING(TRIM(item_condition), 2))) AS item_condition,
     UPPER(TRIM(processed_by))                                                                AS warehouse,
     -- DQ-40: exact duplicate rows share every column -> keep the first
