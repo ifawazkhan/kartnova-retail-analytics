@@ -57,6 +57,34 @@ SELECT fn_parse_date('45961', FALSE) AS serial, fn_parse_date('2025-10-31', FALS
        fn_parse_date('31-Oct-25', FALSE) AS dmon, fn_parse_date('31-10-2025', FALSE) AS dmy_dash,
        fn_parse_date('31/10/2025', FALSE) AS dmy, fn_parse_date('10/31/2025', TRUE) AS us;
 
+-- DQ-54 helper: 'SWATI MUKHERJEE' / 'swati mukherjee' -> 'Swati Mukherjee' (MySQL has no INITCAP).
+-- Only touches text that is entirely upper or lower case, so 'D'Souza' or 'McKenzie' stay as typed.
+DROP FUNCTION IF EXISTS fn_title_case;
+DROP FUNCTION IF EXISTS fn_title_case_if_flat;
+DELIMITER $$
+CREATE FUNCTION fn_title_case_if_flat(p_txt VARCHAR(120))
+RETURNS VARCHAR(120)
+DETERMINISTIC NO SQL
+BEGIN
+  DECLARE result VARCHAR(120) DEFAULT '';
+  DECLARE i INT DEFAULT 1;
+  DECLARE ch VARCHAR(1);                        -- VARCHAR, not CHAR: CHAR(1) turns ' ' into ''
+  DECLARE prev VARCHAR(1) DEFAULT ' ';
+  IF p_txt IS NULL THEN RETURN NULL; END IF;
+  IF BINARY p_txt <> BINARY UPPER(p_txt) AND BINARY p_txt <> BINARY LOWER(p_txt) THEN RETURN p_txt; END IF;
+  WHILE i <= CHAR_LENGTH(p_txt) DO
+    SET ch = SUBSTRING(p_txt, i, 1);
+    SET result = CONCAT(result, IF(prev IN (' ', '-', '''', '.'), UPPER(ch), LOWER(ch)));
+    SET prev = ch;
+    SET i = i + 1;
+  END WHILE;
+  RETURN result;
+END$$
+DELIMITER ;
+
+SELECT fn_title_case_if_flat('SWATI MUKHERJEE') AS caps, fn_title_case_if_flat('anil d''souza') AS lower_case,
+       fn_title_case_if_flat('Ravi McKenzie') AS mixed;              -- Swati Mukherjee / Anil D'Souza / Ravi McKenzie
+
 /* ---------------------------------------------------------------------------
    B. CLEAN TABLES (target schema). No foreign keys yet: you will FIND orphans
       first (03_validation_checks.sql) and decide what to do with them.
@@ -334,9 +362,11 @@ cleaned AS (
     u.source, u.stg_id, u.as_of,
     CONCAT('C', LPAD(REGEXP_REPLACE(u.id_raw, '[^0-9]', ''), 5, '0'))                      AS customer_id,   -- DQ-24: 'c01234'
     -- name: collapse spaces, drop 'Mr. '/'Ms. ', turn 'Sharma, Rahul' into 'Rahul Sharma'
-    REGEXP_REPLACE(
-      REGEXP_REPLACE(TRIM(REGEXP_REPLACE(u.name_raw, ' +', ' ')), '^(Mr|Mrs|Ms|Dr)\\.? ', ''),
-      '^([^,]+), *(.+)$', '$2 $1')                                                          AS full_name,
+    -- DQ-54: ALL CAPS / all lower names -> Title Case (mixed-case names such as 'D'Souza' are left as typed)
+    fn_title_case_if_flat(
+      REGEXP_REPLACE(
+        REGEXP_REPLACE(TRIM(REGEXP_REPLACE(u.name_raw, ' +', ' ')), '^(Mr|Mrs|Ms|Dr)\\.? ', ''),
+        '^([^,]+), *(.+)$', '$2 $1'))                                                       AS full_name,
     CASE UPPER(LEFT(TRIM(u.gender), 1))                                                     -- DQ-31
          WHEN 'M' THEN 'Male' WHEN 'F' THEN 'Female' WHEN 'O' THEN 'Other' ELSE 'Unknown' END AS gender,
     fn_parse_date(u.dob_raw, FALSE)                                                         AS dob_parsed,

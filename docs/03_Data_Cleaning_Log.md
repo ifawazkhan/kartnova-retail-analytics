@@ -57,6 +57,7 @@ Log **every** issue the moment you find it. Give it an ID (`DQ-01`, `DQ-02`, …
 | DQ-51 | orders vs customers | customer_id | Orphan customers: ID in orders but in neither CRM master nor delta (after normalising `CUST-`/short/case) | 121 rows / 112 IDs | Keep sales; map to `Unknown customer` member so totals are not lost | MySQL | Day 2 orphan check |
 | DQ-52 | orders/all | delivery_date | Delivered before ordered (impossible) | 9 (ISO-dated rows only; full count after date parsing) | Flag `dq_flag`, exclude from delivery-time analysis | MySQL | Day 2 |
 | DQ-53 | returns vs orders | return_date | Return received before the order date | 1 (ISO rows; full count Day 2) | Flag, keep refund | MySQL | Day 2 |
+| DQ-54 | customers master + delta | customer_name | Names in ALL CAPS `SWATI MUKHERJEE` or all lower case `kunal bhatt` (found in review after Day 2 build) | 581 caps + 501 lower = 1,082 | `fn_title_case_if_flat()` → `Swati Mukherjee`; mixed-case names (`D'Souza`) left as typed | MySQL | 0 all-caps / 0 all-lower after rebuild |
 
 ### Decision principles (agree these as a team on Day 1)
 1. **Never delete silently** – if a row is removed, the rule and the count are logged here.
