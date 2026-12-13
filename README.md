@@ -17,7 +17,7 @@
 | Day | Branch | Status |
 |---|---|---|
 | 1 – Profile | `Day-1` | ✅ 54 raw files staged in MySQL (27,178 order rows) · 50 issues logged in [`docs/03_Data_Cleaning_Log.md`](docs/03_Data_Cleaning_Log.md) · [`Profiling_Day1`](excel/KartNova_Dashboard.xlsx) sheet · 3 staging CSVs |
-| 2 – Clean | `Day-2` | ⏳ |
+| 2 – Clean | `Day-2` | ✅ Star schema built by [`sql/02_cleaning_TODO.sql`](sql/02_cleaning_TODO.sql) · all control totals met ([validation output](outputs/report/day2_validation_output.txt)) · net sales ₹468.75 L |
 | 3 – Analyse | `Day-3` | ⏳ |
 | 4 – Report | `Day-4` | ⏳ |
 

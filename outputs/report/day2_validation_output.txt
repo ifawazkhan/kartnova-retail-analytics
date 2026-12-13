@@ -1,0 +1,59 @@
+check_name	actual	expected
+fact_order_line rows	24175	24175
+distinct orders	15036	15036
+dim_product rows	240	240
+dim_store rows	16	16
+dim_customer IDs	7150	7150
+distinct real customers	7020	7020
+fact_return rows	1383	1383
+fact_target rows	48	48
+dim_date rows	365	365
+net_sales_lakh_actual	expected_lakh
+468.75	469.48
+refunds_lakh_actual	expected_lakh
+30.36	30.15
+null_order_date	null_store	null_sku	null_price	non_positive_qty	bad_discount
+0	0	0	0	0	0
+col	value	n
+channel	App	9860
+channel	Store	4879
+channel	Website	9436
+order_status	Cancelled	963
+order_status	Delivered	21124
+order_status	Pending	39
+order_status	Returned	1394
+order_status	RTO	463
+order_status	Shipped	192
+payment_mode	Cash	725
+payment_mode	COD	3584
+payment_mode	Credit Card	4394
+payment_mode	Debit Card	2836
+payment_mode	EMI	674
+payment_mode	Net Banking	922
+payment_mode	UPI	10199
+payment_mode	Wallet	841
+region	East	3630
+region	North	6100
+region	South	7533
+region	West	6912
+check_name	orphan_rows
+order lines -> unknown SKU	0
+order lines -> unknown store	0
+order lines -> unknown customer (not guest)	105
+returns -> unknown order line	0
+order_outside_fy	delivered_before_ordered	cancelled_but_delivered
+0	82	98
+region	id_letter	COUNT(*)
+East	E	3630
+North	N	6100
+South	S	7533
+West	W	6912
+region	month_start	target_inr	gross_net_sales_inr
+East	2025-04-01	321000.00	406231
+East	2025-05-01	189000.00	252684
+East	2025-06-01	351000.00	430514
+East	2025-07-01	466000.00	517313
+East	2025-08-01	359000.00	407782
+East	2025-09-01	381000.00	457113
+East	2025-10-01	776000.00	888633
+East	2025-11-01	463000.00	619879
