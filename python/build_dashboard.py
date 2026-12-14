@@ -497,7 +497,8 @@ def build():
     ch2.gapWidth, ch2.overlap = 60, -10
     fill(ch2.series[0], SOFT[2])
     fill(ch2.series[1], TEAL)
-    labels(ch2.series[1], '"₹"0.0" L"', INK)
+    labels(ch2.series[0], '"₹"0.0" L"', MUTED)       # target value in grey above the target bar
+    labels(ch2.series[1], '"₹"0.0" L"', INK, bold=True)
     style_chart(ch2, T_REF["t2"])
     hide_value_axis(ch2)
 
