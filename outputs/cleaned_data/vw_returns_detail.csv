@@ -1,0 +1,1384 @@
+﻿return_id,return_date,order_id,order_month,region,channel,warehouse,sku,category,return_reason,item_condition,refund_amount
+RT000001,2025-04-07,KNS250400007,2025-04-01,South,App,WH-BLR,KN-EL-0023,Electronics,Changed mind,Resaleable,799.00
+RT000002,2025-04-09,KNS250400023,2025-04-01,South,Website,WH-BLR,KN-EL-0013,Electronics,Changed mind,Opened,5049.00
+RT000003,2025-04-09,KNW250400057,2025-04-01,West,Website,WH-MUM,KN-BP-0029,Beauty & Personal Care,Quality not as expected,Opened,284.00
+RT000004,2025-04-10,KNN250400007,2025-04-01,North,App,WH-DEL,KN-FA-0025,Fashion,Size/fit issue,Opened,3598.00
+RT000005,2025-04-10,KNS250400038,2025-04-01,South,Website,WH-BLR,KN-SF-0009,Sports & Fitness,Changed mind,Opened,349.00
+RT000006,2025-04-10,KNW250400036,2025-04-01,West,Website,WH-MUM,KN-SF-0012,Sports & Fitness,Wrong item delivered,Resaleable,261.75
+RT000007,2025-04-12,KNS250400016,2025-04-01,South,Website,WH-BLR,KN-FA-0008,Fashion,Size/fit issue,Resaleable,1124.10
+RT000008,2025-04-12,KNN250400034,2025-04-01,North,Website,WH-DEL,KN-BS-0013,Books & Stationery,Quality not as expected,Resaleable,1017.00
+RT000009,2025-04-12,KNE250400015,2025-04-01,East,App,WH-KOL,KN-BP-0008,Beauty & Personal Care,Damaged in transit,Damaged,539.10
+RT000010,2025-04-12,KNW250400058,2025-04-01,West,Website,WH-MUM,KN-FA-0003,Fashion,Quality not as expected,Opened,449.10
+RT000011,2025-04-13,KNS250400019,2025-04-01,South,App,WH-BLR,KN-FA-0018,Fashion,Size/fit issue,Resaleable,3499.00
+RT000012,2025-04-14,KNW250400047,2025-04-01,West,Website,WH-MUM,KN-FA-0021,Fashion,Damaged in transit,Damaged,539.10
+RT000013,2025-04-15,KNE250400010,2025-04-01,East,App,WH-KOL,KN-EL-0012,Electronics,Damaged in transit,Damaged,5128.20
+RT000014,2025-04-15,KNW250400038,2025-04-01,West,App,WH-MUM,KN-EL-0012,Electronics,Changed mind,Resaleable,2849.00
+RT000015,2025-04-15,KNW250400044,2025-04-01,West,Website,WH-MUM,KN-EL-0007,Electronics,Quality not as expected,Resaleable,1146.65
+RT000016,2025-04-16,KNW250400090,2025-04-01,West,Website,WH-MUM,KN-TB-0002,Toys & Baby,Quality not as expected,Resaleable,2549.00
+RT000017,2025-04-17,KNN250400017,2025-04-01,North,Website,WH-DEL,KN-SF-0001,Sports & Fitness,Damaged in transit,Damaged,4399.00
+RT000018,2025-04-17,KNN250400071,2025-04-01,North,Website,WH-DEL,KN-FA-0008,Fashion,Size/fit issue,Opened,1249.00
+RT000019,2025-04-17,KNN250400079,2025-04-01,North,Website,WH-DEL,KN-FA-0017,Fashion,Size/fit issue,Opened,1099.00
+RT000020,2025-04-18,KNN250400050,2025-04-01,North,App,WH-DEL,KN-EL-0005,Electronics,Late delivery,Resaleable,16839.00
+RT000021,2025-04-18,KNW250400061,2025-04-01,West,Website,WH-MUM,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1299.00
+RT000022,2025-04-18,KNS250400091,2025-04-01,South,Website,WH-BLR,KN-FA-0017,Fashion,Size/fit issue,Resaleable,1099.00
+RT000023,2025-04-18,KNE250400031,2025-04-01,East,App,WH-KOL,KN-FA-0025,Fashion,Damaged in transit,Damaged,1709.05
+RT000024,2025-04-18,KNW250400077,2025-04-01,West,App,WH-MUM,KN-FA-0017,Fashion,Changed mind,Opened,1099.00
+RT000025,2025-04-18,KNW250400090,2025-04-01,West,Website,WH-MUM,KN-FA-0012,Fashion,Size/fit issue,Resaleable,3099.00
+RT000026,2025-04-19,KNE250400002,2025-04-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Size/fit issue,Opened,2698.20
+RT000027,2025-04-19,KNN250400046,2025-04-01,North,Website,WH-DEL,KN-EL-0022,Electronics,Quality not as expected,Resaleable,1199.00
+RT000028,2025-04-19,KNE250400033,2025-04-01,East,App,WH-KOL,KN-FA-0002,Fashion,Size/fit issue,Opened,1499.00
+RT000029,2025-04-19,KNN250400128,2025-04-01,North,App,WH-DEL,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1571.65
+RT000030,2025-04-20,KNS250400163,2025-04-01,South,Website,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT000031,2025-04-22,KNS250400110,2025-04-01,South,App,WH-BLR,KN-FA-0024,Fashion,Size/fit issue,Resaleable,1249.00
+RT000032,2025-04-22,KNS250400144,2025-04-01,South,Website,WH-BLR,KN-FA-0017,Fashion,Size/fit issue,Opened,2088.10
+RT000033,2025-04-23,KNW250400144,2025-04-01,West,App,WH-MUM,KN-EL-0012,Electronics,Late delivery,Opened,2849.00
+RT000034,2025-04-23,KNS250400196,2025-04-01,South,App,WH-BLR,KN-FA-0018,Fashion,Wrong item delivered,Resaleable,3324.00
+RT000035,2025-04-23,KNS250400206,2025-04-01,South,App,WH-BLR,KN-HK-0015,Home & Kitchen,Late delivery,Opened,1359.20
+RT000036,2025-04-24,KNS250400150,2025-04-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Opened,2944.00
+RT000037,2025-04-24,KNW250400117,2025-04-01,West,Website,WH-MUM,KN-FA-0002,Fashion,Size/fit issue,Opened,4047.00
+RT000038,2025-04-24,KNN250400157,2025-04-01,North,App,WH-DEL,KN-FA-0030,Fashion,Damaged in transit,Damaged,474.05
+RT000039,2025-04-25,KNE250400032,2025-04-01,East,App,WH-KOL,KN-FA-0027,Fashion,Size/fit issue,Damaged,1249.00
+RT000040,2025-04-25,KNE250400040,2025-04-01,East,App,WH-KOL,KN-SF-0018,Sports & Fitness,Changed mind,Resaleable,30492.15
+RT000041,2025-04-25,KNS250400133,2025-04-01,South,Website,WH-BLR,KN-SF-0003,Sports & Fitness,Wrong item delivered,Resaleable,1756.55
+RT000042,2025-04-25,KNE250400062,2025-04-01,East,App,WH-KOL,KN-FA-0002,Fashion,Size/fit issue,Damaged,1349.10
+RT000043,2025-04-25,KNS250400204,2025-04-01,South,App,WH-BLR,KN-EL-0030,Electronics,Damaged in transit,Damaged,1799.00
+RT000044,2025-04-25,KNS250400207,2025-04-01,South,App,WH-BLR,KN-EL-0007,Electronics,Quality not as expected,Opened,2698.00
+RT000045,2025-04-26,KNE250400048,2025-04-01,East,App,WH-KOL,KN-FA-0021,Fashion,Size/fit issue,Damaged,599.00
+RT000046,2025-04-26,KNW250400121,2025-04-01,West,Website,WH-MUM,KN-EL-0026,Electronics,Quality not as expected,Opened,3799.00
+RT000047,2025-04-26,KNS250400191,2025-04-01,South,Website,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1249.00
+RT000048,2025-04-26,KNN250400165,2025-04-01,North,Website,WH-DEL,KN-HK-0013,Home & Kitchen,Quality not as expected,Resaleable,1169.10
+RT000049,2025-04-26,KNW250400167,2025-04-01,West,App,WH-MUM,KN-FA-0012,Fashion,Quality not as expected,Resaleable,6198.00
+RT000050,2025-04-26,KNN250400196,2025-04-01,North,App,WH-DEL,KN-HK-0013,Home & Kitchen,Damaged in transit,Damaged,1234.05
+RT000051,2025-04-27,KNN250400156,2025-04-01,North,Website,WH-DEL,KN-SF-0028,Sports & Fitness,Changed mind,Resaleable,1099.00
+RT000052,2025-04-27,KNN250400159,2025-04-01,North,Website,WH-DEL,KN-SF-0027,Sports & Fitness,Late delivery,Resaleable,1349.00
+RT000053,2025-04-27,KNE250400073,2025-04-01,East,Website,WH-KOL,KN-EL-0015,Electronics,Damaged in transit,Damaged,2124.15
+RT000054,2025-04-27,KNW250400157,2025-04-01,West,Website,WH-MUM,KN-BP-0030,Beauty & Personal Care,Damaged in transit,Damaged,1039.20
+RT000055,2025-04-28,KNN250400106,2025-04-01,North,Website,WH-DEL,KN-FA-0011,Fashion,Changed mind,Damaged,1234.05
+RT000056,2025-04-28,KNS250400169,2025-04-01,South,Website,WH-BLR,KN-SF-0028,Sports & Fitness,Damaged in transit,Damaged,1099.00
+RT000057,2025-04-28,KNW250400150,2025-04-01,West,Website,WH-MUM,KN-EL-0023,Electronics,Quality not as expected,Opened,719.10
+RT000058,2025-04-29,KNE250400052,2025-04-01,East,Website,WH-KOL,KN-EL-0023,Electronics,Damaged in transit,Damaged,799.00
+RT000059,2025-04-29,KNE250400066,2025-04-01,East,Website,WH-KOL,KN-FA-0003,Fashion,Size/fit issue,Opened,474.05
+RT000060,2025-04-29,KNN250400176,2025-04-01,North,Website,WH-DEL,KN-FA-0023,Fashion,Quality not as expected,Opened,1799.00
+RT000061,2025-04-30,KNE250400051,2025-04-01,East,App,WH-KOL,KN-FA-0019,Fashion,Size/fit issue,Resaleable,1784.15
+RT000062,2025-04-30,KNE250400062,2025-04-01,East,App,WH-KOL,KN-EL-0009,Electronics,Damaged in transit,Damaged,1249.00
+RT000063,2025-04-30,KNS250400210,2025-04-01,South,App,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Resaleable,539.10
+RT000064,2025-05-01,KNN250400177,2025-04-01,North,Website,WH-DEL,KN-FA-0012,Fashion,Quality not as expected,Resaleable,3099.00
+RT000065,2025-05-01,KNN250400178,2025-04-01,North,App,WH-DEL,KN-HK-0014,Home & Kitchen,Changed mind,Resaleable,764.15
+RT000066,2025-05-01,KNS250400256,2025-04-01,South,Website,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT000067,2025-05-02,KNS250400203,2025-04-01,South,Website,WH-BLR,KN-SF-0028,Sports & Fitness,Wrong item delivered,Resaleable,2198.00
+RT000068,2025-05-02,KNN250400161,2025-04-01,North,Website,WH-DEL,KN-FA-0001,Fashion,Wrong item delivered,Resaleable,664.05
+RT000069,2025-05-02,KNS250400212,2025-04-01,South,App,WH-BLR,KN-EL-0008,Electronics,Quality not as expected,Resaleable,989.10
+RT000070,2025-05-02,KNN250400198,2025-04-01,North,Website,WH-DEL,KN-EL-0012,Electronics,Quality not as expected,Resaleable,2564.10
+RT000071,2025-05-02,KNE250400089,2025-04-01,East,Website,WH-KOL,KN-EL-0013,Electronics,Quality not as expected,Resaleable,5049.00
+RT000072,2025-05-02,KNS250400261,2025-04-01,South,Website,WH-BLR,KN-EL-0007,Electronics,Damaged in transit,Damaged,1281.55
+RT000073,2025-05-02,KNN250400234,2025-04-01,North,Website,WH-DEL,KN-HK-0012,Home & Kitchen,Damaged in transit,Damaged,2326.00
+RT000074,2025-05-02,KNN250400235,2025-04-01,North,Website,WH-DEL,KN-TB-0026,Toys & Baby,Wrong item delivered,Opened,314.10
+RT000075,2025-05-03,KNS250400270,2025-04-01,South,App,WH-BLR,KN-FA-0015,Fashion,Damaged in transit,Damaged,5298.00
+RT000076,2025-05-04,KNN250400194,2025-04-01,North,Website,WH-DEL,KN-SF-0028,Sports & Fitness,Damaged in transit,Damaged,879.20
+RT000077,2025-05-04,KNN250400259,2025-04-01,North,App,WH-DEL,KN-BP-0028,Beauty & Personal Care,Changed mind,Resaleable,189.05
+RT000078,2025-05-05,KNN250400210,2025-04-01,North,Website,WH-DEL,KN-FA-0023,Fashion,Changed mind,Damaged,5397.00
+RT000079,2025-05-05,KNW250400209,2025-04-01,West,Website,WH-MUM,KN-HK-0029,Home & Kitchen,Changed mind,Opened,1214.10
+RT000080,2025-05-05,KNW250400218,2025-04-01,West,Website,WH-MUM,KN-FA-0027,Fashion,Size/fit issue,Opened,1124.10
+RT000081,2025-05-07,KNS250400257,2025-04-01,South,Website,WH-BLR,KN-SF-0028,Sports & Fitness,Late delivery,Resaleable,3132.15
+RT000082,2025-05-07,KNW250400227,2025-04-01,West,Website,WH-MUM,KN-TB-0021,Toys & Baby,Late delivery,Resaleable,494.10
+RT000083,2025-05-07,KNW250400229,2025-04-01,West,App,WH-MUM,KN-HK-0017,Home & Kitchen,Quality not as expected,Opened,398.00
+RT000084,2025-05-07,KNW250400231,2025-04-01,West,App,WH-MUM,KN-FA-0020,Fashion,Changed mind,Resaleable,949.00
+RT000085,2025-05-07,KNW250500008,2025-05-01,West,Website,WH-MUM,KN-FA-0009,Fashion,Changed mind,Resaleable,3349.00
+RT000086,2025-05-08,KNE250400090,2025-04-01,East,Website,WH-KOL,KN-FA-0015,Fashion,Size/fit issue,Opened,2251.65
+RT000087,2025-05-08,KNW250500005,2025-05-01,West,Website,WH-MUM,KN-FA-0009,Fashion,Damaged in transit,Damaged,3349.00
+RT000088,2025-05-09,KNE250400098,2025-04-01,East,Website,WH-KOL,KN-FA-0001,Fashion,Size/fit issue,Resaleable,2097.00
+RT000089,2025-05-09,KNS250400300,2025-04-01,South,Website,WH-BLR,KN-HK-0017,Home & Kitchen,Wrong item delivered,Resaleable,199.00
+RT000090,2025-05-09,KNS250400320,2025-04-01,South,Website,WH-BLR,KN-FA-0008,Fashion,Size/fit issue,Damaged,1187.00
+RT000091,2025-05-09,KNE250400123,2025-04-01,East,Website,WH-KOL,KN-BP-0012,Beauty & Personal Care,Changed mind,Resaleable,599.00
+RT000092,2025-05-09,KNE250400129,2025-04-01,East,Website,WH-KOL,KN-FA-0009,Fashion,Changed mind,Resaleable,2511.75
+RT000093,2025-05-09,KNW250500052,2025-05-01,West,Website,WH-MUM,KN-EL-0022,Electronics,Changed mind,Opened,1139.05
+RT000094,2025-05-10,KNW250400200,2025-04-01,West,App,WH-MUM,KN-FA-0012,Fashion,Damaged in transit,Damaged,9297.00
+RT000095,2025-05-10,KNE250400113,2025-04-01,East,Website,WH-KOL,KN-FA-0019,Fashion,Damaged in transit,Damaged,2099.00
+RT000096,2025-05-12,KNS250500030,2025-05-01,South,Website,WH-BLR,KN-BP-0005,Beauty & Personal Care,Damaged in transit,Damaged,764.10
+RT000097,2025-05-12,KNW250500046,2025-05-01,West,App,WH-MUM,KN-EL-0022,Electronics,Wrong item delivered,Damaged,1199.00
+RT000098,2025-05-13,KNS250500007,2025-05-01,South,Website,WH-BLR,KN-HK-0016,Home & Kitchen,Late delivery,Opened,449.00
+RT000099,2025-05-13,KNN250500046,2025-05-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Quality not as expected,Resaleable,1444.15
+RT000100,2025-05-13,KNN250500077,2025-05-01,North,Website,WH-DEL,KN-EL-0008,Electronics,Quality not as expected,Opened,1099.00
+RT000101,2025-05-14,KNN250400284,2025-04-01,North,Website,WH-DEL,KN-EL-0024,Electronics,Late delivery,Opened,239.20
+RT000102,2025-05-14,KNS250400346,2025-04-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Damaged,3099.00
+RT000103,2025-05-14,KNN250500038,2025-05-01,North,Website,WH-DEL,KN-FA-0030,Fashion,Wrong item delivered,Resaleable,474.05
+RT000104,2025-05-14,KNS250500040,2025-05-01,South,Website,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Resaleable,539.10
+RT000105,2025-05-14,KNN250500069,2025-05-01,North,App,WH-DEL,KN-HK-0010,Home & Kitchen,Quality not as expected,Resaleable,7521.65
+RT000106,2025-05-14,KNW250500056,2025-05-01,West,Website,WH-MUM,KN-EL-0024,Electronics,Changed mind,Resaleable,239.20
+RT000107,2025-05-14,KNE250500019,2025-05-01,East,App,WH-KOL,KN-FA-0004,Fashion,Size/fit issue,Resaleable,718.20
+RT000108,2025-05-14,KNN250500076,2025-05-01,North,Website,WH-DEL,KN-HK-0018,Home & Kitchen,Changed mind,Opened,224.10
+RT000109,2025-05-14,KNN250500107,2025-05-01,North,App,WH-DEL,KN-FA-0014,Fashion,Changed mind,Resaleable,2114.10
+RT000110,2025-05-15,KNW250400244,2025-04-01,West,Website,WH-MUM,KN-FA-0017,Fashion,Size/fit issue,Resaleable,1099.00
+RT000111,2025-05-15,KNW250500017,2025-05-01,West,App,WH-MUM,KN-FA-0004,Fashion,Size/fit issue,Damaged,379.05
+RT000112,2025-05-15,KNN250500047,2025-05-01,North,App,WH-DEL,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1124.10
+RT000113,2025-05-15,KNW250500050,2025-05-01,West,Website,WH-MUM,KN-FA-0010,Fashion,Quality not as expected,Resaleable,722.08
+RT000114,2025-05-06,KNE250500020,2025-05-01,East,Website,WH-KOL,KN-EL-0030,Electronics,Quality not as expected,Opened,1619.10
+RT000115,2025-05-15,KNS250500081,2025-05-01,South,App,WH-BLR,KN-FA-0001,Fashion,Size/fit issue,Opened,699.00
+RT000116,2025-05-15,KNN250500095,2025-05-01,North,App,WH-DEL,KN-FA-0001,Fashion,Quality not as expected,Resaleable,594.15
+RT000117,2025-05-16,KNS250500048,2025-05-01,South,App,WH-BLR,KN-FA-0003,Fashion,Size/fit issue,Resaleable,998.00
+RT000118,2025-05-17,KNN250500054,2025-05-01,North,Website,WH-DEL,KN-EL-0014,Electronics,Changed mind,Opened,2294.15
+RT000119,2025-05-17,KNE250500022,2025-05-01,East,Website,WH-KOL,KN-FA-0008,Fashion,Size/fit issue,Resaleable,1249.00
+RT000120,2025-05-17,KNN250500116,2025-05-01,North,App,WH-DEL,KN-EL-0008,Electronics,Wrong item delivered,Opened,934.00
+RT000121,2025-05-18,KNW250500031,2025-05-01,West,App,WH-MUM,KN-HK-0025,Home & Kitchen,Damaged in transit,Damaged,1664.10
+RT000122,2025-05-18,KNS250500055,2025-05-01,South,Website,WH-BLR,KN-EL-0008,Electronics,Quality not as expected,Resaleable,1099.00
+RT000123,2025-05-18,KNW250500051,2025-05-01,West,App,WH-MUM,KN-TB-0008,Toys & Baby,Damaged in transit,Damaged,404.10
+RT000124,2025-05-18,KNW250500079,2025-05-01,West,App,WH-MUM,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1664.10
+RT000125,2025-05-18,KNW250500086,2025-05-01,West,Website,WH-MUM,KN-GR-0001,Grocery & Gourmet,Late delivery,Damaged,249.00
+RT000126,2025-05-18,KNW250500107,2025-05-01,West,Website,WH-MUM,KN-FA-0027,Fashion,Size/fit issue,Opened,1061.65
+RT000127,2025-05-19,KNN250500049,2025-05-01,North,Website,WH-DEL,KN-FA-0001,Fashion,Size/fit issue,Damaged,664.05
+RT000128,2025-05-19,KNW250500064,2025-05-01,West,App,WH-MUM,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1664.00
+RT000129,2025-05-19,KNN250500087,2025-05-01,North,Website,WH-DEL,KN-FA-0007,Fashion,Size/fit issue,Resaleable,1598.00
+RT000130,2025-05-19,KNN250500094,2025-05-01,North,Website,WH-DEL,KN-FA-0017,Fashion,Changed mind,Resaleable,1044.05
+RT000131,2025-05-19,KNW250500075,2025-05-01,West,Website,WH-MUM,KN-SF-0008,Sports & Fitness,Quality not as expected,Opened,719.10
+RT000132,2025-05-19,KNN250500098,2025-05-01,North,App,WH-DEL,KN-FA-0017,Fashion,Size/fit issue,Opened,1099.00
+RT000133,2025-05-19,KNS250500100,2025-05-01,South,App,WH-BLR,KN-FA-0010,Fashion,Changed mind,Opened,1699.00
+RT000134,2025-05-20,KNN250500049,2025-05-01,North,Website,WH-DEL,KN-TB-0026,Toys & Baby,Changed mind,Opened,314.10
+RT000135,2025-05-20,KNN250500082,2025-05-01,North,Website,WH-DEL,KN-FA-0026,Fashion,Size/fit issue,Resaleable,3698.00
+RT000136,2025-05-20,KNS250500118,2025-05-01,South,Website,WH-BLR,KN-FA-0007,Fashion,Size/fit issue,Opened,799.00
+RT000137,2025-05-20,KNN250500135,2025-05-01,North,App,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1274.15
+RT000138,2025-05-20,KNS250500130,2025-05-01,South,App,WH-BLR,KN-EL-0014,Electronics,Damaged in transit,Damaged,2699.00
+RT000139,2025-05-20,KNW250500133,2025-05-01,West,Website,WH-MUM,KN-EL-0012,Electronics,Changed mind,Resaleable,2564.10
+RT000140,2025-05-21,KNN250500065,2025-05-01,North,App,WH-DEL,KN-FA-0006,Fashion,Quality not as expected,Resaleable,1299.00
+RT000141,2025-05-21,KNE250500019,2025-05-01,East,App,WH-KOL,KN-FA-0001,Fashion,Quality not as expected,Resaleable,629.10
+RT000142,2025-05-21,KNE250500021,2025-05-01,East,App,WH-KOL,KN-FA-0001,Fashion,Quality not as expected,Resaleable,664.05
+RT000143,2025-05-21,KNE250500034,2025-05-01,East,App,WH-KOL,KN-SF-0003,Sports & Fitness,Damaged in transit,Damaged,3698.00
+RT000144,2025-05-21,KNN250500125,2025-05-01,North,App,WH-DEL,KN-FA-0023,Fashion,Size/fit issue,Opened,3598.00
+RT000145,2025-05-21,KNS250500149,2025-05-01,South,App,WH-BLR,KN-FA-0020,Fashion,Quality not as expected,Resaleable,949.00
+RT000146,2025-05-21,KNN250500166,2025-05-01,North,Website,WH-DEL,KN-FA-0003,Fashion,Quality not as expected,Damaged,249.50
+RT000147,2025-05-22,KNN250500086,2025-05-01,North,App,WH-DEL,KN-FA-0026,Fashion,Size/fit issue,Opened,1849.00
+RT000148,2025-05-22,KNN250500156,2025-05-01,North,Website,WH-DEL,KN-FA-0005,Fashion,Changed mind,Opened,499.00
+RT000149,2025-05-24,KNS250500124,2025-05-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Size/fit issue,Damaged,499.00
+RT000150,2025-05-24,KNW250500141,2025-05-01,West,Website,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Damaged,3349.00
+RT000151,2025-05-24,KNS250500164,2025-05-01,South,Website,WH-BLR,KN-FA-0006,Fashion,Size/fit issue,Opened,2208.00
+RT000152,2025-05-25,KNW250500118,2025-05-01,West,App,WH-MUM,KN-EL-0028,Electronics,Damaged in transit,Damaged,474.00
+RT000153,2025-05-25,KNN250500158,2025-05-01,North,Website,WH-DEL,KN-FA-0008,Fashion,Size/fit issue,Resaleable,1124.10
+RT000154,2025-05-25,KNN250500172,2025-05-01,North,Website,WH-DEL,KN-TB-0026,Toys & Baby,Damaged in transit,Damaged,663.10
+RT000155,2025-05-26,KNN250500155,2025-05-01,North,Website,WH-DEL,KN-EL-0016,Electronics,Quality not as expected,Resaleable,5698.00
+RT000156,2025-05-26,KNS250500158,2025-05-01,South,Website,WH-BLR,KN-FA-0004,Fashion,Size/fit issue,Resaleable,758.10
+RT000157,2025-05-26,KNW250500165,2025-05-01,West,App,WH-MUM,KN-FA-0014,Fashion,Size/fit issue,Opened,2349.00
+RT000158,2025-05-26,KNE250500070,2025-05-01,East,Website,WH-KOL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,2846.65
+RT000159,2025-05-27,KNW250500106,2025-05-01,West,App,WH-MUM,KN-FA-0002,Fashion,Quality not as expected,Resaleable,749.50
+RT000160,2025-05-27,KNW250500158,2025-05-01,West,Website,WH-MUM,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1614.05
+RT000161,2025-05-28,KNN250500182,2025-05-01,North,Website,WH-DEL,KN-HK-0005,Home & Kitchen,Changed mind,Opened,449.25
+RT000162,2025-05-28,KNN250500214,2025-05-01,North,App,WH-DEL,KN-GR-0023,Grocery & Gourmet,Late delivery,Resaleable,1898.00
+RT000163,2025-05-28,KNN250500219,2025-05-01,North,App,WH-DEL,KN-TB-0021,Toys & Baby,Late delivery,Resaleable,1098.00
+RT000164,2025-05-29,KNN250500174,2025-05-01,North,Website,WH-DEL,KN-FA-0018,Fashion,Quality not as expected,Resaleable,3499.00
+RT000165,2025-05-29,KNW250500171,2025-05-01,West,Website,WH-MUM,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1699.00
+RT000166,2025-05-30,KNN250500162,2025-05-01,North,App,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,2848.10
+RT000167,2025-05-30,KNS250500169,2025-05-01,South,Website,WH-BLR,KN-FA-0026,Fashion,Quality not as expected,Resaleable,1849.00
+RT000168,2025-05-30,KNS250500188,2025-05-01,South,App,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Opened,6198.00
+RT000169,2025-05-30,KNN250500223,2025-05-01,North,App,WH-DEL,KN-BP-0019,Beauty & Personal Care,Quality not as expected,Resaleable,494.10
+RT000170,2025-05-31,KNW250500165,2025-05-01,West,App,WH-MUM,KN-FA-0027,Fashion,Changed mind,Opened,2248.20
+RT000171,2025-05-31,KNS250500185,2025-05-01,South,Website,WH-BLR,KN-SF-0020,Sports & Fitness,Damaged in transit,Damaged,1749.00
+RT000172,2025-06-01,KNS250500187,2025-05-01,South,App,WH-BLR,KN-FA-0006,Fashion,Size/fit issue,Resaleable,2468.10
+RT000173,2025-06-01,KNS250500236,2025-05-01,South,Website,WH-BLR,KN-EL-0025,Electronics,Changed mind,Resaleable,3998.00
+RT000174,2025-06-02,KNW250500175,2025-05-01,West,Website,WH-MUM,KN-FA-0012,Fashion,Size/fit issue,Opened,2944.05
+RT000175,2025-06-02,KNN250500215,2025-05-01,North,Website,WH-DEL,KN-FA-0005,Fashion,Quality not as expected,Resaleable,200.00
+RT000176,2025-06-03,KNW250500189,2025-05-01,West,Website,WH-MUM,KN-FA-0008,Fashion,Size/fit issue,Resaleable,1124.10
+RT000177,2025-06-03,KNE250500079,2025-05-01,East,Website,WH-KOL,KN-EL-0002,Electronics,Quality not as expected,Opened,19484.10
+RT000178,2025-06-03,KNN250500241,2025-05-01,North,Website,WH-DEL,KN-HK-0010,Home & Kitchen,Changed mind,Resaleable,26547.00
+RT000179,2025-06-04,KNW250500226,2025-05-01,West,App,WH-MUM,KN-FA-0012,Fashion,Damaged in transit,Damaged,3099.00
+RT000180,2025-06-04,KNS250500234,2025-05-01,South,Website,WH-BLR,KN-HK-0004,Home & Kitchen,Changed mind,Resaleable,494.00
+RT000181,2025-06-04,KNN250500238,2025-05-01,North,Website,WH-DEL,KN-EL-0011,Electronics,Quality not as expected,Resaleable,1099.00
+RT000182,2025-06-04,KNN250500245,2025-05-01,North,App,WH-DEL,KN-SF-0003,Sports & Fitness,Changed mind,Resaleable,3513.10
+RT000183,2025-06-04,KNW250500271,2025-05-01,West,Website,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT000184,2025-06-05,KNS250500220,2025-05-01,South,Website,WH-BLR,KN-TB-0018,Toys & Baby,Changed mind,Resaleable,1849.00
+RT000185,2025-06-05,KNN250500266,2025-05-01,North,Website,WH-DEL,KN-FA-0014,Fashion,Size/fit issue,Resaleable,2349.00
+RT000186,2025-06-06,KNS250500267,2025-05-01,South,App,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Opened,2998.00
+RT000187,2025-06-06,KNN250500255,2025-05-01,North,Website,WH-DEL,KN-BS-0030,Books & Stationery,Late delivery,Damaged,358.20
+RT000188,2025-06-06,KNS250500291,2025-05-01,South,Website,WH-BLR,KN-FA-0019,Fashion,Quality not as expected,Opened,2099.00
+RT000189,2025-06-06,KNS250500292,2025-05-01,South,App,WH-BLR,KN-FA-0008,Fashion,Changed mind,Opened,1186.55
+RT000190,2025-06-08,KNN250500231,2025-05-01,North,Website,WH-DEL,KN-SF-0028,Sports & Fitness,Damaged in transit,Damaged,934.15
+RT000191,2025-06-08,KNE250500086,2025-05-01,East,App,WH-KOL,KN-FA-0003,Fashion,Size/fit issue,Resaleable,499.00
+RT000192,2025-06-08,KNN250600020,2025-06-01,North,App,WH-DEL,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1234.05
+RT000193,2025-06-09,KNS250500215,2025-05-01,South,Website,WH-BLR,KN-BP-0029,Beauty & Personal Care,Changed mind,Resaleable,299.00
+RT000194,2025-06-09,KNE250500085,2025-05-01,East,Website,WH-KOL,KN-HK-0024,Home & Kitchen,Changed mind,Resaleable,2649.00
+RT000195,2025-06-09,KNS250500257,2025-05-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2479.20
+RT000196,2025-06-09,KNN250500254,2025-05-01,North,Website,WH-DEL,KN-EL-0019,Electronics,Wrong item delivered,Resaleable,719.20
+RT000197,2025-06-09,KNS250500274,2025-05-01,South,App,WH-BLR,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,1482.30
+RT000198,2025-06-09,KNE250500104,2025-05-01,East,App,WH-KOL,KN-SF-0012,Sports & Fitness,Damaged in transit,Damaged,314.00
+RT000199,2025-06-10,KNS250500257,2025-05-01,South,Website,WH-BLR,KN-FA-0006,Fashion,Size/fit issue,Resaleable,1299.00
+RT000200,2025-06-10,KNN250600029,2025-06-01,North,App,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,2846.65
+RT000201,2025-06-11,KNW250500266,2025-05-01,West,App,WH-MUM,KN-FA-0022,Fashion,Size/fit issue,Resaleable,2848.00
+RT000202,2025-06-11,KNE250500101,2025-05-01,East,App,WH-KOL,KN-TB-0026,Toys & Baby,Late delivery,Opened,349.00
+RT000203,2025-06-11,KNW250500280,2025-05-01,West,Website,WH-MUM,KN-HK-0005,Home & Kitchen,Late delivery,Resaleable,599.00
+RT000204,2025-06-11,KNE250600019,2025-06-01,East,Website,WH-KOL,KN-SF-0021,Sports & Fitness,Damaged in transit,Damaged,1168.00
+RT000205,2025-06-11,KNN250600068,2025-06-01,North,App,WH-DEL,KN-FA-0012,Fashion,Changed mind,Resaleable,5578.20
+RT000206,2025-06-12,KNW250600011,2025-06-01,West,Website,WH-MUM,KN-FA-0027,Fashion,Changed mind,Resaleable,999.00
+RT000207,2025-06-12,KNE250600013,2025-06-01,East,App,WH-KOL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,5888.10
+RT000208,2025-06-12,KNN250600032,2025-06-01,North,Website,WH-DEL,KN-FA-0030,Fashion,Size/fit issue,Opened,424.00
+RT000209,2025-06-13,KNW250500277,2025-05-01,West,Website,WH-MUM,KN-FA-0011,Fashion,Size/fit issue,Damaged,1299.00
+RT000210,2025-06-14,KNS250600045,2025-06-01,South,App,WH-BLR,KN-FA-0025,Fashion,Changed mind,Damaged,3238.20
+RT000211,2025-06-14,KNS250600053,2025-06-01,South,Website,WH-BLR,KN-HK-0022,Home & Kitchen,Wrong item delivered,Resaleable,549.00
+RT000212,2025-06-14,KNN250600077,2025-06-01,North,Website,WH-DEL,KN-EL-0002,Electronics,Quality not as expected,Resaleable,21649.00
+RT000213,2025-06-15,KNE250500101,2025-05-01,East,App,WH-KOL,KN-HK-0010,Home & Kitchen,Damaged in transit,Damaged,8406.55
+RT000214,2025-06-15,KNS250600013,2025-06-01,South,App,WH-BLR,KN-FA-0002,Fashion,Damaged in transit,Damaged,1499.00
+RT000215,2025-06-15,KNE250600016,2025-06-01,East,Website,WH-KOL,KN-SF-0007,Sports & Fitness,Wrong item delivered,Opened,959.00
+RT000216,2025-06-15,KNS250600087,2025-06-01,South,App,WH-BLR,KN-FA-0024,Fashion,Size/fit issue,Resaleable,1187.00
+RT000217,2025-06-17,KNE250600014,2025-06-01,East,Website,WH-KOL,KN-BP-0005,Beauty & Personal Care,Wrong item delivered,Resaleable,849.00
+RT000218,2025-06-17,KNW250600049,2025-06-01,West,App,WH-MUM,KN-FA-0027,Fashion,Size/fit issue,Resaleable,2373.00
+RT000219,2025-06-17,KNS250600105,2025-06-01,South,Website,WH-BLR,KN-EL-0029,Electronics,Quality not as expected,Resaleable,2018.28
+RT000220,2025-06-17,KNS250600127,2025-06-01,South,App,WH-BLR,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1699.00
+RT000221,2025-06-18,KNS250600140,2025-06-01,South,Website,WH-BLR,KN-FA-0030,Fashion,Size/fit issue,Resaleable,499.00
+RT000222,2025-06-19,KNS250600027,2025-06-01,South,Website,WH-BLR,KN-EL-0005,Electronics,Quality not as expected,Opened,21049.00
+RT000223,2025-06-19,KNS250600045,2025-06-01,South,App,WH-BLR,KN-BS-0017,Books & Stationery,Damaged in transit,Damaged,179.10
+RT000224,2025-06-19,KNN250600152,2025-06-01,North,Website,WH-DEL,KN-FA-0016,Fashion,Size/fit issue,Resaleable,19952.00
+RT000225,2025-06-20,KNS250600126,2025-06-01,South,Website,WH-BLR,KN-BP-0005,Beauty & Personal Care,Changed mind,Opened,1358.40
+RT000226,2025-06-21,KNE250600038,2025-06-01,East,Website,WH-KOL,KN-FA-0025,Fashion,Changed mind,Opened,3598.00
+RT000227,2025-06-21,KNN250600152,2025-06-01,North,Website,WH-DEL,KN-FA-0023,Fashion,Size/fit issue,Opened,1799.00
+RT000228,2025-06-22,KNS250600097,2025-06-01,South,App,WH-BLR,KN-FA-0009,Fashion,Changed mind,Damaged,3349.00
+RT000229,2025-06-22,KNE250600050,2025-06-01,East,Website,WH-KOL,KN-FA-0023,Fashion,Quality not as expected,Resaleable,1799.00
+RT000230,2025-06-22,KNW250600083,2025-06-01,West,App,WH-MUM,KN-EL-0008,Electronics,Damaged in transit,Damaged,989.10
+RT000231,2025-06-22,KNW250600090,2025-06-01,West,App,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Resaleable,6363.10
+RT000232,2025-06-22,KNE250600084,2025-06-01,East,Website,WH-KOL,KN-EL-0011,Electronics,Damaged in transit,Damaged,1099.00
+RT000233,2025-06-23,KNE250600068,2025-06-01,East,Website,WH-KOL,KN-BP-0021,Beauty & Personal Care,Damaged in transit,Damaged,1140.32
+RT000234,2025-06-23,KNS250600176,2025-06-01,South,App,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Damaged,2598.00
+RT000235,2025-06-23,KNW250600116,2025-06-01,West,App,WH-MUM,KN-HK-0005,Home & Kitchen,Changed mind,Opened,539.10
+RT000236,2025-06-23,KNW250600133,2025-06-01,West,App,WH-MUM,KN-HK-0001,Home & Kitchen,Damaged in transit,Damaged,2419.95
+RT000237,2025-06-24,KNE250600033,2025-06-01,East,Website,WH-KOL,KN-FA-0027,Fashion,Size/fit issue,Damaged,1249.00
+RT000238,2025-06-24,KNN250600139,2025-06-01,North,App,WH-DEL,KN-FA-0012,Fashion,Size/fit issue,Opened,2634.00
+RT000239,2025-06-24,KNW250600112,2025-06-01,West,Website,WH-MUM,KN-SF-0017,Sports & Fitness,Wrong item delivered,Resaleable,2718.40
+RT000240,2025-06-24,KNW250600137,2025-06-01,West,App,WH-MUM,KN-HK-0006,Home & Kitchen,Quality not as expected,Resaleable,1099.50
+RT000241,2025-06-25,KNN250600148,2025-06-01,North,App,WH-DEL,KN-EL-0002,Electronics,Damaged in transit,Damaged,20566.55
+RT000242,2025-06-25,KNS250600200,2025-06-01,South,Website,WH-BLR,KN-FA-0001,Fashion,Changed mind,Opened,699.00
+RT000243,2025-06-26,KNN250600113,2025-06-01,North,App,WH-DEL,KN-SF-0003,Sports & Fitness,Damaged in transit,Damaged,1479.20
+RT000244,2025-06-26,KNE250600055,2025-06-01,East,Website,WH-KOL,KN-FA-0017,Fashion,Changed mind,Resaleable,1099.00
+RT000245,2025-06-26,KNN250600176,2025-06-01,North,App,WH-DEL,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1061.65
+RT000246,2025-06-27,KNN250600114,2025-06-01,North,Website,WH-DEL,KN-HK-0022,Home & Kitchen,Changed mind,Resaleable,494.10
+RT000247,2025-06-27,KNS250600218,2025-06-01,South,Website,WH-BLR,KN-FA-0001,Fashion,Changed mind,Resaleable,699.00
+RT000248,2025-06-28,KNE250600051,2025-06-01,East,App,WH-KOL,KN-HK-0013,Home & Kitchen,Wrong item delivered,Resaleable,1039.20
+RT000249,2025-06-28,KNN250600147,2025-06-01,North,Website,WH-DEL,KN-GR-0004,Grocery & Gourmet,Changed mind,Damaged,283.10
+RT000250,2025-06-29,KNN250600141,2025-06-01,North,App,WH-DEL,KN-HK-0022,Home & Kitchen,Quality not as expected,Resaleable,1482.30
+RT000251,2025-06-29,KNE250600097,2025-06-01,East,App,WH-KOL,KN-EL-0008,Electronics,Damaged in transit,Damaged,2088.10
+RT000252,2025-06-29,KNN250600224,2025-06-01,North,Website,WH-DEL,KN-EL-0025,Electronics,Damaged in transit,Damaged,1999.00
+RT000253,2025-06-30,KNE250600085,2025-06-01,East,Website,WH-KOL,KN-FA-0025,Fashion,Changed mind,Resaleable,3418.10
+RT000254,2025-06-30,KNE250600103,2025-06-01,East,Website,WH-KOL,KN-FA-0014,Fashion,Size/fit issue,Resaleable,2349.00
+RT000255,2025-06-30,KNW250600207,2025-06-01,West,App,WH-MUM,KN-FA-0002,Fashion,Size/fit issue,Opened,1349.10
+RT000256,2025-07-01,KNS250600182,2025-06-01,South,Website,WH-BLR,KN-EL-0011,Electronics,Damaged in transit,Damaged,1044.05
+RT000257,2025-07-01,KNS250600216,2025-06-01,South,App,WH-BLR,KN-FA-0012,Fashion,Quality not as expected,Damaged,3099.00
+RT000258,2025-07-01,KNS250600241,2025-06-01,South,Website,WH-BLR,KN-FA-0001,Fashion,Quality not as expected,Resaleable,1398.00
+RT000259,2025-07-01,KNN250600204,2025-06-01,North,App,WH-DEL,KN-EL-0009,Electronics,Quality not as expected,Resaleable,1249.00
+RT000260,2025-07-01,KNS250600272,2025-06-01,South,App,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1299.00
+RT000261,2025-07-02,KNW250600133,2025-06-01,West,App,WH-MUM,KN-FA-0030,Fashion,Size/fit issue,Damaged,474.05
+RT000262,2025-07-02,KNN250600173,2025-06-01,North,App,WH-DEL,KN-FA-0002,Fashion,Damaged in transit,Damaged,1499.00
+RT000263,2025-07-02,KNE250600094,2025-06-01,East,App,WH-KOL,KN-TB-0007,Toys & Baby,Wrong item delivered,Opened,299.00
+RT000264,2025-07-02,KNS250600282,2025-06-01,South,App,WH-BLR,KN-FA-0030,Fashion,Quality not as expected,Resaleable,998.00
+RT000265,2025-07-03,KNS250600276,2025-06-01,South,Website,WH-BLR,KN-EL-0009,Electronics,Quality not as expected,Opened,1249.00
+RT000266,2025-07-03,KNE250600110,2025-06-01,East,Website,WH-KOL,KN-FA-0017,Fashion,Size/fit issue,Resaleable,989.00
+RT000267,2025-07-03,KNW250600201,2025-06-01,West,App,WH-MUM,KN-FA-0001,Fashion,Size/fit issue,Opened,664.05
+RT000268,2025-07-03,KNW250600217,2025-06-01,West,App,WH-MUM,KN-FA-0027,Fashion,Damaged in transit,Damaged,1249.00
+RT000269,2025-07-04,KNN250600185,2025-06-01,North,App,WH-DEL,KN-FA-0003,Fashion,Size/fit issue,Resaleable,449.10
+RT000270,2025-07-04,KNW250600219,2025-06-01,West,App,WH-MUM,KN-EL-0028,Electronics,Late delivery,Resaleable,499.00
+RT000271,2025-07-05,KNN250600199,2025-06-01,North,Website,WH-DEL,KN-FA-0023,Fashion,Size/fit issue,Opened,1949.00
+RT000272,2025-07-05,KNE250600110,2025-06-01,East,Website,WH-KOL,KN-EL-0002,Electronics,Damaged in transit,Damaged,21649.00
+RT000273,2025-07-05,KNS250600307,2025-06-01,South,App,WH-BLR,KN-FA-0024,Fashion,Size/fit issue,Resaleable,1249.00
+RT000274,2025-07-05,KNS250600311,2025-06-01,South,App,WH-BLR,KN-SF-0029,Sports & Fitness,Late delivery,Resaleable,521.55
+RT000275,2025-07-05,KNN250600262,2025-06-01,North,Website,WH-DEL,KN-FA-0009,Fashion,Quality not as expected,Resaleable,6028.20
+RT000276,2025-07-05,KNN250600266,2025-06-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1529.10
+RT000277,2025-07-05,KNN250600269,2025-06-01,North,App,WH-DEL,KN-TB-0008,Toys & Baby,Changed mind,Resaleable,449.00
+RT000278,2025-07-05,KNN250600269,2025-06-01,North,App,WH-DEL,KN-FA-0030,Fashion,Size/fit issue,Resaleable,374.25
+RT000279,2025-07-05,KNW250600253,2025-06-01,West,App,WH-MUM,KN-TB-0006,Toys & Baby,Quality not as expected,Opened,426.55
+RT000280,2025-07-06,KNE250600131,2025-06-01,East,Website,WH-KOL,KN-FA-0001,Fashion,Quality not as expected,Resaleable,699.00
+RT000281,2025-07-07,KNN250600210,2025-06-01,North,App,WH-DEL,KN-EL-0010,Electronics,Changed mind,Resaleable,1899.05
+RT000282,2025-07-07,KNS250600306,2025-06-01,South,Website,WH-BLR,KN-FA-0001,Fashion,Changed mind,Resaleable,699.00
+RT000283,2025-07-07,KNS250600310,2025-06-01,South,Website,WH-BLR,KN-FA-0023,Fashion,Changed mind,Opened,1949.00
+RT000284,2025-07-07,KNW250600224,2025-06-01,West,App,WH-MUM,KN-FA-0004,Fashion,Size/fit issue,Resaleable,1197.00
+RT000285,2025-07-08,KNN250600246,2025-06-01,North,Website,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Opened,3014.10
+RT000286,2025-07-08,KNW250600215,2025-06-01,West,Website,WH-MUM,KN-EL-0009,Electronics,Wrong item delivered,Opened,2498.00
+RT000287,2025-07-08,KNE250600117,2025-06-01,East,App,WH-KOL,KN-EL-0021,Electronics,Changed mind,Resaleable,399.00
+RT000288,2025-07-08,KNS250600321,2025-06-01,South,Website,WH-BLR,KN-EL-0030,Electronics,Quality not as expected,Resaleable,1799.00
+RT000289,2025-07-08,KNW250600240,2025-06-01,West,App,WH-MUM,KN-SF-0030,Sports & Fitness,Changed mind,Opened,629.10
+RT000290,2025-07-08,KNW250600242,2025-06-01,West,Website,WH-MUM,KN-FA-0017,Fashion,Quality not as expected,Opened,934.15
+RT000291,2025-07-08,KNS250600334,2025-06-01,South,App,WH-BLR,KN-FA-0025,Fashion,Changed mind,Resaleable,1799.00
+RT000292,2025-07-08,KNW250600243,2025-06-01,West,App,WH-MUM,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1499.00
+RT000293,2025-07-08,KNN250600278,2025-06-01,North,Website,WH-DEL,KN-EL-0016,Electronics,Quality not as expected,Resaleable,2421.65
+RT000294,2025-07-10,KNW250600255,2025-06-01,West,Website,WH-MUM,KN-FA-0005,Fashion,Quality not as expected,Opened,250.00
+RT000295,2025-07-10,KNN250700010,2025-07-01,North,App,WH-DEL,KN-FA-0015,Fashion,Damaged in transit,Damaged,1589.00
+RT000296,2025-07-10,KNS250700023,2025-07-01,South,Website,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1049.30
+RT000297,2025-07-11,KNS250600342,2025-06-01,South,Website,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1299.00
+RT000298,2025-07-11,KNN250700002,2025-07-01,North,Website,WH-DEL,KN-EL-0016,Electronics,Late delivery,Resaleable,5698.00
+RT000299,2025-07-11,KNW250700019,2025-07-01,West,Website,WH-MUM,KN-HK-0012,Home & Kitchen,Changed mind,Resaleable,2658.10
+RT000300,2025-07-11,KNW250700023,2025-07-01,West,Website,WH-MUM,KN-SF-0028,Sports & Fitness,Wrong item delivered,Resaleable,1978.20
+RT000301,2025-07-11,KNS250700041,2025-07-01,South,App,WH-BLR,KN-FA-0003,Fashion,Quality not as expected,Resaleable,299.40
+RT000302,2025-07-11,KNN250700037,2025-07-01,North,Website,WH-DEL,KN-FA-0016,Fashion,Size/fit issue,Resaleable,1709.00
+RT000303,2025-07-12,KNS250600325,2025-06-01,South,Website,WH-BLR,KN-EL-0012,Electronics,Quality not as expected,Resaleable,2421.65
+RT000304,2025-07-12,KNW250700039,2025-07-01,West,App,WH-MUM,KN-HK-0030,Home & Kitchen,Quality not as expected,Resaleable,549.00
+RT000305,2025-07-12,KNS250700058,2025-07-01,South,Website,WH-BLR,KN-SF-0021,Sports & Fitness,Wrong item delivered,Resaleable,649.00
+RT000306,2025-07-13,KNW250700018,2025-07-01,West,Website,WH-MUM,KN-EL-0013,Electronics,Quality not as expected,Resaleable,5049.00
+RT000307,2025-07-13,KNW250700020,2025-07-01,West,Website,WH-MUM,KN-FA-0015,Fashion,Quality not as expected,Damaged,1589.40
+RT000308,2025-07-13,KNN250700038,2025-07-01,North,Website,WH-DEL,KN-FA-0027,Fashion,Wrong item delivered,Opened,874.30
+RT000309,2025-07-13,KNN250700046,2025-07-01,North,App,WH-DEL,KN-BP-0013,Beauty & Personal Care,Wrong item delivered,Opened,561.75
+RT000310,2025-07-13,KNN250700053,2025-07-01,North,Website,WH-DEL,KN-FA-0025,Fashion,Size/fit issue,Resaleable,3777.90
+RT000311,2025-07-13,KNN250700089,2025-07-01,North,App,WH-DEL,KN-GR-0015,Grocery & Gourmet,Quality not as expected,Resaleable,449.10
+RT000312,2025-07-13,KNS250700137,2025-07-01,South,App,WH-BLR,KN-FA-0027,Fashion,Quality not as expected,Resaleable,2622.90
+RT000313,2025-07-14,KNW250700009,2025-07-01,West,App,WH-MUM,KN-BP-0020,Beauty & Personal Care,Quality not as expected,Opened,1049.00
+RT000314,2025-07-14,KNW250700017,2025-07-01,West,App,WH-MUM,KN-FA-0019,Fashion,Quality not as expected,Resaleable,524.75
+RT000315,2025-07-14,KNW250700040,2025-07-01,West,Website,WH-MUM,KN-FA-0027,Fashion,Size/fit issue,Opened,874.30
+RT000316,2025-07-14,KNS250700045,2025-07-01,South,App,WH-BLR,KN-FA-0002,Fashion,Quality not as expected,Resaleable,749.50
+RT000317,2025-07-14,KNN250700041,2025-07-01,North,App,WH-DEL,KN-HK-0012,Home & Kitchen,Quality not as expected,Resaleable,1399.00
+RT000318,2025-07-15,KNW250700007,2025-07-01,West,App,WH-MUM,KN-BP-0013,Beauty & Personal Care,Changed mind,Opened,636.65
+RT000319,2025-07-15,KNW250700057,2025-07-01,West,Website,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Damaged,2344.30
+RT000320,2025-07-15,KNS250700098,2025-07-01,South,App,WH-BLR,KN-FA-0001,Fashion,Damaged in transit,Damaged,349.50
+RT000321,2025-07-16,KNW250700047,2025-07-01,West,Website,WH-MUM,KN-FA-0022,Fashion,Size/fit issue,Resaleable,824.45
+RT000322,2025-07-16,KNN250700082,2025-07-01,North,Website,WH-DEL,KN-BP-0005,Beauty & Personal Care,Changed mind,Resaleable,849.00
+RT000323,2025-07-18,KNW250700014,2025-07-01,West,Website,WH-MUM,KN-FA-0014,Fashion,Changed mind,Resaleable,939.60
+RT000324,2025-07-18,KNS250700075,2025-07-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Wrong item delivered,Damaged,2169.00
+RT000325,2025-07-18,KNE250700054,2025-07-01,East,Website,WH-KOL,KN-FA-0008,Fashion,Damaged in transit,Damaged,749.00
+RT000326,2025-07-18,KNN250700125,2025-07-01,North,App,WH-DEL,KN-EL-0007,Electronics,Late delivery,Resaleable,4047.00
+RT000327,2025-07-19,KNW250700042,2025-07-01,West,App,WH-MUM,KN-EL-0025,Electronics,Quality not as expected,Resaleable,1699.00
+RT000328,2025-07-19,KNN250700052,2025-07-01,North,App,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,934.45
+RT000329,2025-07-19,KNW250700104,2025-07-01,West,Website,WH-MUM,KN-FA-0023,Fashion,Changed mind,Damaged,1169.40
+RT000330,2025-07-20,KNN250700076,2025-07-01,North,Website,WH-DEL,KN-EL-0006,Electronics,Quality not as expected,Opened,10603.33
+RT000331,2025-07-20,KNS250700141,2025-07-01,South,App,WH-BLR,KN-FA-0011,Fashion,Changed mind,Resaleable,779.40
+RT000332,2025-07-21,KNS250700133,2025-07-01,South,Website,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,749.40
+RT000333,2025-07-22,KNE250700062,2025-07-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1049.30
+RT000334,2025-07-22,KNE250700062,2025-07-01,East,Website,WH-KOL,KN-FA-0023,Fashion,Wrong item delivered,Resaleable,2338.80
+RT000335,2025-07-22,KNS250700196,2025-07-01,South,App,WH-BLR,KN-GR-0019,Grocery & Gourmet,Quality not as expected,Resaleable,5696.00
+RT000336,2025-07-24,KNW250700142,2025-07-01,West,App,WH-MUM,KN-EL-0016,Electronics,Quality not as expected,Resaleable,2849.00
+RT000337,2025-07-24,KNE250700066,2025-07-01,East,App,WH-KOL,KN-FA-0020,Fashion,Size/fit issue,Opened,1138.80
+RT000338,2025-07-24,KNS250700200,2025-07-01,South,Website,WH-BLR,KN-FA-0017,Fashion,Wrong item delivered,Resaleable,769.00
+RT000339,2025-07-25,KNS250700169,2025-07-01,South,Website,WH-BLR,KN-FA-0016,Fashion,Size/fit issue,Opened,1424.00
+RT000340,2025-07-25,KNN250700173,2025-07-01,North,Website,WH-DEL,KN-FA-0019,Fashion,Size/fit issue,Resaleable,2938.60
+RT000341,2025-07-25,KNW250700212,2025-07-01,West,Website,WH-MUM,KN-FA-0017,Fashion,Size/fit issue,Opened,2307.90
+RT000342,2025-07-26,KNS250700151,2025-07-01,South,Website,WH-BLR,KN-FA-0030,Fashion,Quality not as expected,Resaleable,399.20
+RT000343,2025-07-26,KNW250700134,2025-07-01,West,Website,WH-MUM,KN-FA-0011,Fashion,Quality not as expected,Resaleable,649.50
+RT000344,2025-07-26,KNW250700205,2025-07-01,West,Website,WH-MUM,KN-FA-0001,Fashion,Size/fit issue,Resaleable,838.80
+RT000345,2025-07-26,KNS250700254,2025-07-01,South,Website,WH-BLR,KN-FA-0016,Fashion,Size/fit issue,Opened,2849.00
+RT000346,2025-07-27,KNW250700130,2025-07-01,West,App,WH-MUM,KN-FA-0012,Fashion,Size/fit issue,Opened,5578.00
+RT000347,2025-07-27,KNE250700062,2025-07-01,East,Website,WH-KOL,KN-HK-0013,Home & Kitchen,Damaged in transit,Damaged,1299.00
+RT000348,2025-07-27,KNS250700230,2025-07-01,South,App,WH-BLR,KN-FA-0022,Fashion,Quality not as expected,Damaged,824.45
+RT000349,2025-07-27,KNN250700181,2025-07-01,North,App,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,1339.60
+RT000350,2025-07-28,KNE250700082,2025-07-01,East,Website,WH-KOL,KN-FA-0009,Fashion,Size/fit issue,Opened,1674.50
+RT000351,2025-07-28,KNS250700234,2025-07-01,South,App,WH-BLR,KN-HK-0011,Home & Kitchen,Damaged in transit,Damaged,5698.00
+RT000352,2025-07-28,KNE250700104,2025-07-01,East,App,WH-KOL,KN-FA-0007,Fashion,Size/fit issue,Opened,374.50
+RT000353,2025-07-28,KNS250700265,2025-07-01,South,Website,WH-BLR,KN-HK-0022,Home & Kitchen,Quality not as expected,Opened,247.05
+RT000354,2025-07-28,KNS250700287,2025-07-01,South,Website,WH-BLR,KN-HK-0022,Home & Kitchen,Wrong item delivered,Resaleable,521.55
+RT000355,2025-07-29,KNN250700185,2025-07-01,North,Website,WH-DEL,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1748.60
+RT000356,2025-07-29,KNE250700116,2025-07-01,East,Website,WH-KOL,KN-FA-0030,Fashion,Size/fit issue,Resaleable,499.00
+RT000357,2025-07-30,KNS250700261,2025-07-01,South,Website,WH-BLR,KN-SF-0018,Sports & Fitness,Quality not as expected,Resaleable,10699.00
+RT000358,2025-07-30,KNS250700284,2025-07-01,South,App,WH-BLR,KN-SF-0028,Sports & Fitness,Wrong item delivered,Opened,934.15
+RT000359,2025-07-30,KNW250700259,2025-07-01,West,App,WH-MUM,KN-BS-0018,Books & Stationery,Changed mind,Resaleable,179.10
+RT000360,2025-07-30,KNS250700307,2025-07-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Damaged in transit,Damaged,499.00
+RT000361,2025-07-31,KNN250700167,2025-07-01,North,App,WH-DEL,KN-FA-0017,Fashion,Quality not as expected,Resaleable,769.30
+RT000362,2025-07-31,KNN250700168,2025-07-01,North,App,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,2009.00
+RT000363,2025-07-31,KNW250700184,2025-07-01,West,Website,WH-MUM,KN-EL-0009,Electronics,Quality not as expected,Resaleable,1124.10
+RT000364,2025-07-31,KNN250700192,2025-07-01,North,App,WH-DEL,KN-EL-0022,Electronics,Changed mind,Resaleable,1906.68
+RT000365,2025-07-31,KNS250700276,2025-07-01,South,Website,WH-BLR,KN-HK-0004,Home & Kitchen,Late delivery,Opened,988.20
+RT000366,2025-07-31,KNE250700124,2025-07-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Damaged in transit,Damaged,2998.00
+RT000367,2025-07-31,KNW250700273,2025-07-01,West,Website,WH-MUM,KN-EL-0028,Electronics,Quality not as expected,Resaleable,424.15
+RT000368,2025-07-31,KNW250700291,2025-07-01,West,Website,WH-MUM,KN-HK-0022,Home & Kitchen,Wrong item delivered,Damaged,549.00
+RT000369,2025-07-31,KNN250700261,2025-07-01,North,Website,WH-DEL,KN-FA-0030,Fashion,Size/fit issue,Resaleable,499.00
+RT000370,2025-08-01,KNS250700290,2025-07-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Opened,3099.00
+RT000371,2025-08-01,KNW250700282,2025-07-01,West,Website,WH-MUM,KN-FA-0011,Fashion,Size/fit issue,Opened,1104.00
+RT000372,2025-08-01,KNW250700310,2025-07-01,West,Website,WH-MUM,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,1318.00
+RT000373,2025-08-02,KNN250700200,2025-07-01,North,App,WH-DEL,KN-HK-0009,Home & Kitchen,Changed mind,Resaleable,1699.00
+RT000374,2025-08-02,KNS250700311,2025-07-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2789.10
+RT000375,2025-08-03,KNE250700094,2025-07-01,East,App,WH-KOL,KN-FA-0001,Fashion,Damaged in transit,Damaged,839.00
+RT000376,2025-08-03,KNS250700266,2025-07-01,South,App,WH-BLR,KN-FA-0017,Fashion,Quality not as expected,Resaleable,1099.00
+RT000377,2025-08-03,KNE250700123,2025-07-01,East,App,WH-KOL,KN-HK-0006,Home & Kitchen,Wrong item delivered,Resaleable,1869.00
+RT000378,2025-08-03,KNE250700130,2025-07-01,East,Website,WH-KOL,KN-FA-0018,Fashion,Size/fit issue,Opened,3149.10
+RT000379,2025-08-03,KNE250700146,2025-07-01,East,App,WH-KOL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1529.00
+RT000380,2025-08-03,KNN250700296,2025-07-01,North,App,WH-DEL,KN-FA-0015,Fashion,Size/fit issue,Opened,7152.30
+RT000381,2025-08-04,KNS250700295,2025-07-01,South,Website,WH-BLR,KN-TB-0030,Toys & Baby,Quality not as expected,Damaged,1376.55
+RT000382,2025-08-04,KNS250700311,2025-07-01,South,Website,WH-BLR,KN-BP-0001,Beauty & Personal Care,Quality not as expected,Damaged,224.10
+RT000383,2025-08-04,KNN250700265,2025-07-01,North,Website,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1349.10
+RT000384,2025-08-04,KNN250700304,2025-07-01,North,App,WH-DEL,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,494.10
+RT000385,2025-08-05,KNE250700136,2025-07-01,East,App,WH-KOL,KN-EL-0008,Electronics,Quality not as expected,Opened,550.00
+RT000386,2025-08-05,KNE250700155,2025-07-01,East,App,WH-KOL,KN-FA-0004,Fashion,Size/fit issue,Resaleable,359.10
+RT000387,2025-08-06,KNW250700250,2025-07-01,West,App,WH-MUM,KN-HK-0016,Home & Kitchen,Late delivery,Resaleable,427.00
+RT000388,2025-08-06,KNW250700264,2025-07-01,West,App,WH-MUM,KN-FA-0015,Fashion,Size/fit issue,Damaged,2252.00
+RT000389,2025-08-06,KNE250700130,2025-07-01,East,Website,WH-KOL,KN-FA-0023,Fashion,Changed mind,Opened,1949.00
+RT000390,2025-08-06,KNE250700132,2025-07-01,East,Website,WH-KOL,KN-FA-0023,Fashion,Size/fit issue,Resaleable,1852.00
+RT000391,2025-08-06,KNN250700283,2025-07-01,North,Website,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT000392,2025-08-06,KNN250800001,2025-08-01,North,Website,WH-DEL,KN-FA-0007,Fashion,Size/fit issue,Resaleable,749.00
+RT000393,2025-08-07,KNE250700126,2025-07-01,East,Website,WH-KOL,KN-TB-0021,Toys & Baby,Damaged in transit,Damaged,549.00
+RT000394,2025-08-07,KNE250700137,2025-07-01,East,Website,WH-KOL,KN-BP-0015,Beauty & Personal Care,Quality not as expected,Resaleable,1844.10
+RT000395,2025-08-07,KNS250700341,2025-07-01,South,App,WH-BLR,KN-FA-0006,Fashion,Changed mind,Resaleable,1169.10
+RT000396,2025-08-07,KNW250700315,2025-07-01,West,Website,WH-MUM,KN-FA-0026,Fashion,Wrong item delivered,Resaleable,1664.00
+RT000397,2025-08-08,KNW250800003,2025-08-01,West,Website,WH-MUM,KN-FA-0006,Fashion,Size/fit issue,Resaleable,1299.00
+RT000398,2025-08-09,KNS250700324,2025-07-01,South,App,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Damaged,1078.20
+RT000399,2025-08-09,KNS250800029,2025-08-01,South,Website,WH-BLR,KN-FA-0017,Fashion,Size/fit issue,Opened,989.10
+RT000400,2025-08-10,KNW250700331,2025-07-01,West,Website,WH-MUM,KN-SF-0022,Sports & Fitness,Damaged in transit,Damaged,1699.00
+RT000401,2025-08-10,KNW250700338,2025-07-01,West,App,WH-MUM,KN-HK-0022,Home & Kitchen,Changed mind,Opened,549.00
+RT000402,2025-08-10,KNS250800007,2025-08-01,South,App,WH-BLR,KN-SF-0020,Sports & Fitness,Damaged in transit,Damaged,3498.00
+RT000403,2025-08-10,KNE250800021,2025-08-01,East,Website,WH-KOL,KN-SF-0003,Sports & Fitness,Damaged in transit,Damaged,1849.00
+RT000404,2025-08-11,KNN250700315,2025-07-01,North,App,WH-DEL,KN-EL-0025,Electronics,Quality not as expected,Opened,1699.00
+RT000405,2025-08-13,KNE250700156,2025-07-01,East,Website,WH-KOL,KN-FA-0001,Fashion,Size/fit issue,Opened,664.05
+RT000406,2025-08-13,KNW250800049,2025-08-01,West,Website,WH-MUM,KN-FA-0001,Fashion,Quality not as expected,Resaleable,629.10
+RT000407,2025-08-13,KNN250800076,2025-08-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Opened,1529.10
+RT000408,2025-08-14,KNW250800012,2025-08-01,West,App,WH-MUM,KN-SF-0030,Sports & Fitness,Damaged in transit,Damaged,699.00
+RT000409,2025-08-14,KNS250800097,2025-08-01,South,Website,WH-BLR,KN-FA-0017,Fashion,Size/fit issue,Resaleable,1044.05
+RT000410,2025-08-15,KNN250800042,2025-08-01,North,App,WH-DEL,KN-HK-0001,Home & Kitchen,Wrong item delivered,Resaleable,854.10
+RT000411,2025-08-15,KNS250800056,2025-08-01,South,Website,WH-BLR,KN-FA-0007,Fashion,Size/fit issue,Opened,2247.00
+RT000412,2025-08-15,KNW250800057,2025-08-01,West,Website,WH-MUM,KN-EL-0029,Electronics,Quality not as expected,Opened,8498.00
+RT000413,2025-08-15,KNN250800088,2025-08-01,North,Website,WH-DEL,KN-EL-0010,Electronics,Changed mind,Opened,1799.10
+RT000414,2025-08-16,KNS250800070,2025-08-01,South,App,WH-BLR,KN-FA-0001,Fashion,Wrong item delivered,Resaleable,629.10
+RT000415,2025-08-17,KNN250800015,2025-08-01,North,Website,WH-DEL,KN-BP-0015,Beauty & Personal Care,Quality not as expected,Resaleable,3893.00
+RT000416,2025-08-17,KNW250800061,2025-08-01,West,Website,WH-MUM,KN-HK-0007,Home & Kitchen,Wrong item delivered,Opened,2099.00
+RT000417,2025-08-17,KNS250800136,2025-08-01,South,App,WH-BLR,KN-GR-0024,Grocery & Gourmet,Wrong item delivered,Resaleable,2996.00
+RT000418,2025-08-18,KNE250800019,2025-08-01,East,Website,WH-KOL,KN-FA-0007,Fashion,Damaged in transit,Damaged,712.00
+RT000419,2025-08-18,KNW250800039,2025-08-01,West,Website,WH-MUM,KN-TB-0005,Toys & Baby,Quality not as expected,Resaleable,1852.03
+RT000420,2025-08-18,KNS250800064,2025-08-01,South,App,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3181.55
+RT000421,2025-08-18,KNE250800039,2025-08-01,East,App,WH-KOL,KN-HK-0013,Home & Kitchen,Quality not as expected,Resaleable,1234.05
+RT000422,2025-08-18,KNN250800087,2025-08-01,North,App,WH-DEL,KN-FA-0012,Fashion,Size/fit issue,Damaged,2789.10
+RT000423,2025-08-18,KNW250800114,2025-08-01,West,App,WH-MUM,KN-FA-0002,Fashion,Size/fit issue,Resaleable,3822.45
+RT000424,2025-08-19,KNW250800029,2025-08-01,West,Website,WH-MUM,KN-FA-0014,Fashion,Size/fit issue,Resaleable,1996.65
+RT000425,2025-08-19,KNE250800048,2025-08-01,East,Website,WH-KOL,KN-FA-0011,Fashion,Size/fit issue,Opened,1299.00
+RT000426,2025-08-19,KNN250800098,2025-08-01,North,App,WH-DEL,KN-FA-0027,Fashion,Changed mind,Resaleable,2373.10
+RT000427,2025-08-19,KNN250800099,2025-08-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,3398.00
+RT000428,2025-08-19,KNW250800140,2025-08-01,West,Website,WH-MUM,KN-EL-0010,Electronics,Quality not as expected,Resaleable,849.58
+RT000429,2025-08-20,KNE250800024,2025-08-01,East,App,WH-KOL,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1664.00
+RT000430,2025-08-20,KNE250800061,2025-08-01,East,Website,WH-KOL,KN-HK-0012,Home & Kitchen,Damaged in transit,Damaged,1119.20
+RT000431,2025-08-21,KNN250800087,2025-08-01,North,App,WH-DEL,KN-FA-0020,Fashion,Size/fit issue,Damaged,854.10
+RT000432,2025-08-21,KNS250800104,2025-08-01,South,App,WH-BLR,KN-BP-0030,Beauty & Personal Care,Quality not as expected,Opened,1299.00
+RT000433,2025-08-22,KNW250800093,2025-08-01,West,App,WH-MUM,KN-FA-0030,Fashion,Size/fit issue,Damaged,374.25
+RT000434,2025-08-22,KNS250800127,2025-08-01,South,Website,WH-BLR,KN-GR-0016,Grocery & Gourmet,Wrong item delivered,Resaleable,1326.20
+RT000435,2025-08-22,KNS250800210,2025-08-01,South,Website,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Resaleable,539.10
+RT000436,2025-08-23,KNN250800085,2025-08-01,North,Website,WH-DEL,KN-FA-0003,Fashion,Size/fit issue,Resaleable,474.00
+RT000437,2025-08-24,KNW250800126,2025-08-01,West,App,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Resaleable,2679.00
+RT000438,2025-08-24,KNN250800186,2025-08-01,North,App,WH-DEL,KN-FA-0023,Fashion,Changed mind,Opened,1754.00
+RT000439,2025-08-25,KNN250800118,2025-08-01,North,Website,WH-DEL,KN-FA-0017,Fashion,Quality not as expected,Resaleable,1978.20
+RT000440,2025-08-25,KNS250800148,2025-08-01,South,Website,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Damaged,1274.15
+RT000441,2025-08-25,KNW250800130,2025-08-01,West,Website,WH-MUM,KN-FA-0021,Fashion,Changed mind,Resaleable,539.10
+RT000442,2025-08-26,KNE250800063,2025-08-01,East,Website,WH-KOL,KN-FA-0024,Fashion,Size/fit issue,Opened,999.20
+RT000443,2025-08-26,KNS250800211,2025-08-01,South,App,WH-BLR,KN-BS-0017,Books & Stationery,Changed mind,Resaleable,199.00
+RT000444,2025-08-26,KNS250800221,2025-08-01,South,App,WH-BLR,KN-EL-0019,Electronics,Quality not as expected,Opened,1798.00
+RT000445,2025-08-26,KNS250800253,2025-08-01,South,App,WH-BLR,KN-EL-0012,Electronics,Changed mind,Resaleable,2564.10
+RT000446,2025-08-26,KNS250800253,2025-08-01,South,App,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Resaleable,1078.20
+RT000447,2025-08-27,KNE250800060,2025-08-01,East,Website,WH-KOL,KN-SF-0009,Sports & Fitness,Damaged in transit,Damaged,314.10
+RT000448,2025-08-27,KNE250800086,2025-08-01,East,Website,WH-KOL,KN-FA-0005,Fashion,Changed mind,Damaged,998.00
+RT000449,2025-08-27,KNN250800184,2025-08-01,North,App,WH-DEL,KN-FA-0023,Fashion,Quality not as expected,Resaleable,1754.10
+RT000450,2025-08-27,KNS250800220,2025-08-01,South,Website,WH-BLR,KN-EL-0016,Electronics,Late delivery,Resaleable,2706.55
+RT000451,2025-08-27,KNW250800178,2025-08-01,West,App,WH-MUM,KN-FA-0001,Fashion,Changed mind,Resaleable,594.15
+RT000452,2025-08-27,KNW250800179,2025-08-01,West,Website,WH-MUM,KN-FA-0016,Fashion,Wrong item delivered,Resaleable,2564.10
+RT000453,2025-08-27,KNW250800212,2025-08-01,West,App,WH-MUM,KN-SF-0022,Sports & Fitness,Wrong item delivered,Resaleable,1699.00
+RT000454,2025-08-28,KNN250800124,2025-08-01,North,Website,WH-DEL,KN-FA-0014,Fashion,Size/fit issue,Resaleable,3993.30
+RT000455,2025-08-29,KNE250800066,2025-08-01,East,App,WH-KOL,KN-EL-0011,Electronics,Damaged in transit,Damaged,989.10
+RT000456,2025-08-29,KNS250800231,2025-08-01,South,Website,WH-BLR,KN-FA-0004,Fashion,Size/fit issue,Opened,359.10
+RT000457,2025-08-29,KNE250800098,2025-08-01,East,App,WH-KOL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,5578.20
+RT000458,2025-08-29,KNE250800125,2025-08-01,East,Website,WH-KOL,KN-HK-0012,Home & Kitchen,Changed mind,Resaleable,1399.00
+RT000459,2025-08-30,KNN250800198,2025-08-01,North,Website,WH-DEL,KN-FA-0012,Fashion,Changed mind,Resaleable,5578.20
+RT000460,2025-08-30,KNS250800248,2025-08-01,South,App,WH-BLR,KN-TB-0002,Toys & Baby,Changed mind,Resaleable,2421.55
+RT000461,2025-08-30,KNW250800224,2025-08-01,West,App,WH-MUM,KN-FA-0005,Fashion,Size/fit issue,Opened,898.20
+RT000462,2025-08-30,KNS250800266,2025-08-01,South,App,WH-BLR,KN-FA-0030,Fashion,Changed mind,Opened,499.00
+RT000463,2025-08-30,KNW250800251,2025-08-01,West,Website,WH-MUM,KN-EL-0022,Electronics,Quality not as expected,Resaleable,1199.00
+RT000464,2025-08-31,KNN250800198,2025-08-01,North,Website,WH-DEL,KN-FA-0016,Fashion,Size/fit issue,Resaleable,2849.00
+RT000465,2025-08-31,KNN250800230,2025-08-01,North,Website,WH-DEL,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,549.00
+RT000466,2025-08-31,KNW250800227,2025-08-01,West,App,WH-MUM,KN-EL-0022,Electronics,Quality not as expected,Damaged,1139.05
+RT000467,2025-08-31,KNW250800245,2025-08-01,West,Website,WH-MUM,KN-EL-0030,Electronics,Changed mind,Opened,1619.10
+RT000468,2025-08-31,KNW250800247,2025-08-01,West,App,WH-MUM,KN-FA-0020,Fashion,Wrong item delivered,Resaleable,2562.30
+RT000469,2025-09-02,KNW250800186,2025-08-01,West,App,WH-MUM,KN-FA-0006,Fashion,Size/fit issue,Opened,1234.00
+RT000470,2025-09-03,KNS250800261,2025-08-01,South,App,WH-BLR,KN-BP-0024,Beauty & Personal Care,Changed mind,Resaleable,449.00
+RT000471,2025-09-03,KNN250800236,2025-08-01,North,Website,WH-DEL,KN-FA-0014,Fashion,Quality not as expected,Resaleable,2231.55
+RT000472,2025-09-04,KNN250800226,2025-08-01,North,App,WH-DEL,KN-FA-0025,Fashion,Size/fit issue,Opened,3598.00
+RT000473,2025-09-04,KNW250800236,2025-08-01,West,Website,WH-MUM,KN-FA-0009,Fashion,Wrong item delivered,Resaleable,2846.65
+RT000474,2025-09-04,KNW250800236,2025-08-01,West,Website,WH-MUM,KN-BP-0010,Beauty & Personal Care,Damaged in transit,Damaged,902.00
+RT000475,2025-09-04,KNW250800238,2025-08-01,West,App,WH-MUM,KN-BS-0018,Books & Stationery,Late delivery,Resaleable,199.00
+RT000476,2025-09-04,KNE250800125,2025-08-01,East,Website,WH-KOL,KN-SF-0007,Sports & Fitness,Quality not as expected,Resaleable,1019.15
+RT000477,2025-09-04,KNS250800297,2025-08-01,South,App,WH-BLR,KN-EL-0016,Electronics,Quality not as expected,Resaleable,2849.00
+RT000478,2025-09-05,KNS250800263,2025-08-01,South,App,WH-BLR,KN-FA-0018,Fashion,Size/fit issue,Resaleable,2974.15
+RT000479,2025-09-05,KNS250800294,2025-08-01,South,App,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Resaleable,1018.30
+RT000480,2025-09-05,KNE250800139,2025-08-01,East,App,WH-KOL,KN-FA-0001,Fashion,Damaged in transit,Damaged,629.10
+RT000481,2025-09-05,KNN250800309,2025-08-01,North,App,WH-DEL,KN-TB-0020,Toys & Baby,Quality not as expected,Resaleable,599.00
+RT000482,2025-09-06,KNE250800120,2025-08-01,East,Website,WH-KOL,KN-FA-0009,Fashion,Damaged in transit,Damaged,3181.55
+RT000483,2025-09-06,KNN250800261,2025-08-01,North,App,WH-DEL,KN-FA-0011,Fashion,Size/fit issue,Damaged,2078.40
+RT000484,2025-09-06,KNN250800282,2025-08-01,North,Website,WH-DEL,KN-SF-0009,Sports & Fitness,Quality not as expected,Resaleable,148.32
+RT000485,2025-09-06,KNS250800328,2025-08-01,South,Website,WH-BLR,KN-SF-0022,Sports & Fitness,Wrong item delivered,Resaleable,3058.20
+RT000486,2025-09-06,KNS250800371,2025-08-01,South,Website,WH-BLR,KN-FA-0005,Fashion,Size/fit issue,Resaleable,424.15
+RT000487,2025-09-07,KNW250800246,2025-08-01,West,App,WH-MUM,KN-FA-0014,Fashion,Size/fit issue,Resaleable,1996.65
+RT000488,2025-09-07,KNS250800344,2025-08-01,South,Website,WH-BLR,KN-TB-0004,Toys & Baby,Quality not as expected,Resaleable,449.00
+RT000489,2025-09-07,KNE250800162,2025-08-01,East,App,WH-KOL,KN-FA-0002,Fashion,Changed mind,Resaleable,1349.10
+RT000490,2025-09-08,KNN250800325,2025-08-01,North,App,WH-DEL,KN-HK-0005,Home & Kitchen,Changed mind,Resaleable,599.00
+RT000491,2025-09-08,KNW250900019,2025-09-01,West,Website,WH-MUM,KN-FA-0027,Fashion,Quality not as expected,Resaleable,2498.00
+RT000492,2025-09-08,KNN250900031,2025-09-01,North,Website,WH-DEL,KN-FA-0006,Fashion,Changed mind,Damaged,974.25
+RT000493,2025-09-09,KNS250800352,2025-08-01,South,App,WH-BLR,KN-EL-0012,Electronics,Wrong item delivered,Resaleable,4558.40
+RT000494,2025-09-09,KNW250800294,2025-08-01,West,App,WH-MUM,KN-FA-0016,Fashion,Size/fit issue,Opened,2849.00
+RT000495,2025-09-09,KNN250800324,2025-08-01,North,Website,WH-DEL,KN-FA-0012,Fashion,Size/fit issue,Opened,8832.15
+RT000496,2025-09-09,KNS250900024,2025-09-01,South,Website,WH-BLR,KN-HK-0007,Home & Kitchen,Wrong item delivered,Resaleable,2099.00
+RT000497,2025-09-10,KNE250800145,2025-08-01,East,Website,WH-KOL,KN-BS-0027,Books & Stationery,Damaged in transit,Damaged,3143.30
+RT000498,2025-09-10,KNS250800345,2025-08-01,South,App,WH-BLR,KN-FA-0025,Fashion,Size/fit issue,Opened,1529.00
+RT000499,2025-09-10,KNS250800368,2025-08-01,South,Website,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Damaged,1299.00
+RT000500,2025-09-11,KNS250800366,2025-08-01,South,Website,WH-BLR,KN-SF-0003,Sports & Fitness,Changed mind,Resaleable,1849.00
+RT000501,2025-09-11,KNE250800162,2025-08-01,East,App,WH-KOL,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1849.00
+RT000502,2025-09-11,KNN250900011,2025-09-01,North,App,WH-DEL,KN-HK-0010,Home & Kitchen,Changed mind,Resaleable,8849.00
+RT000503,2025-09-11,KNN250900049,2025-09-01,North,Website,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1499.00
+RT000504,2025-09-11,KNN250900056,2025-09-01,North,Website,WH-DEL,KN-FA-0016,Fashion,Quality not as expected,Opened,5698.00
+RT000505,2025-09-12,KNN250800302,2025-08-01,North,App,WH-DEL,KN-FA-0023,Fashion,Size/fit issue,Damaged,3898.00
+RT000506,2025-09-12,KNN250800317,2025-08-01,North,App,WH-DEL,KN-FA-0021,Fashion,Quality not as expected,Resaleable,539.10
+RT000507,2025-09-12,KNS250900068,2025-09-01,South,Website,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Opened,1169.10
+RT000508,2025-09-13,KNN250900006,2025-09-01,North,App,WH-DEL,KN-FA-0022,Fashion,Size/fit issue,Resaleable,4497.00
+RT000509,2025-09-13,KNN250900015,2025-09-01,North,Website,WH-DEL,KN-HK-0012,Home & Kitchen,Quality not as expected,Opened,2798.00
+RT000510,2025-09-13,KNE250900021,2025-09-01,East,App,WH-KOL,KN-BP-0030,Beauty & Personal Care,Changed mind,Resaleable,1299.00
+RT000511,2025-09-13,KNN250900028,2025-09-01,North,Website,WH-DEL,KN-EL-0002,Electronics,Quality not as expected,Opened,21649.00
+RT000512,2025-09-13,KNN250900042,2025-09-01,North,App,WH-DEL,KN-FA-0004,Fashion,Damaged in transit,Damaged,339.15
+RT000513,2025-09-14,KNE250900009,2025-09-01,East,App,WH-KOL,KN-FA-0020,Fashion,Damaged in transit,Damaged,854.00
+RT000514,2025-09-14,KNW250900016,2025-09-01,West,Website,WH-MUM,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1664.10
+RT000515,2025-09-14,KNE250900021,2025-09-01,East,App,WH-KOL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT000516,2025-09-14,KNN250900074,2025-09-01,North,App,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1699.00
+RT000517,2025-09-15,KNW250900044,2025-09-01,West,Website,WH-MUM,KN-FA-0011,Fashion,Quality not as expected,Resaleable,1169.10
+RT000518,2025-09-15,KNE250900044,2025-09-01,East,App,WH-KOL,KN-BP-0022,Beauty & Personal Care,Quality not as expected,Resaleable,224.50
+RT000519,2025-09-15,KNN250900061,2025-09-01,North,Website,WH-DEL,KN-SF-0030,Sports & Fitness,Damaged in transit,Damaged,664.05
+RT000520,2025-09-15,KNW250900088,2025-09-01,West,App,WH-MUM,KN-FA-0008,Fashion,Size/fit issue,Resaleable,1249.00
+RT000521,2025-09-16,KNN250900020,2025-09-01,North,Website,WH-DEL,KN-BP-0023,Beauty & Personal Care,Changed mind,Resaleable,854.05
+RT000522,2025-09-16,KNE250900047,2025-09-01,East,Website,WH-KOL,KN-GR-0009,Grocery & Gourmet,Changed mind,Resaleable,498.00
+RT000523,2025-09-17,KNS250900011,2025-09-01,South,App,WH-BLR,KN-HK-0011,Home & Kitchen,Changed mind,Resaleable,5698.00
+RT000524,2025-09-17,KNW250900036,2025-09-01,West,App,WH-MUM,KN-FA-0003,Fashion,Changed mind,Damaged,1497.00
+RT000525,2025-09-17,KNN250900044,2025-09-01,North,App,WH-DEL,KN-FA-0022,Fashion,Changed mind,Resaleable,1499.00
+RT000526,2025-09-17,KNN250900072,2025-09-01,North,Website,WH-DEL,KN-EL-0024,Electronics,Quality not as expected,Resaleable,269.10
+RT000527,2025-09-17,KNE250900062,2025-09-01,East,App,WH-KOL,KN-HK-0012,Home & Kitchen,Wrong item delivered,Opened,1399.00
+RT000528,2025-09-17,KNN250900121,2025-09-01,North,App,WH-DEL,KN-BP-0002,Beauty & Personal Care,Changed mind,Resaleable,618.31
+RT000529,2025-09-18,KNE250900013,2025-09-01,East,Website,WH-KOL,KN-HK-0018,Home & Kitchen,Late delivery,Damaged,473.00
+RT000530,2025-09-18,KNS250900080,2025-09-01,South,App,WH-BLR,KN-HK-0022,Home & Kitchen,Changed mind,Resaleable,466.65
+RT000531,2025-09-18,KNN250900057,2025-09-01,North,Website,WH-DEL,KN-SF-0028,Sports & Fitness,Quality not as expected,Opened,1758.40
+RT000532,2025-09-18,KNW250900083,2025-09-01,West,App,WH-MUM,KN-FA-0023,Fashion,Size/fit issue,Resaleable,3313.30
+RT000533,2025-09-18,KNS250900136,2025-09-01,South,App,WH-BLR,KN-HK-0019,Home & Kitchen,Wrong item delivered,Resaleable,6267.00
+RT000534,2025-09-18,KNW250900137,2025-09-01,West,App,WH-MUM,KN-EL-0010,Electronics,Quality not as expected,Opened,1999.00
+RT000535,2025-09-18,KNN250900122,2025-09-01,North,App,WH-DEL,KN-HK-0025,Home & Kitchen,Late delivery,Opened,3328.20
+RT000536,2025-09-19,KNW250900038,2025-09-01,West,Website,WH-MUM,KN-HK-0008,Home & Kitchen,Quality not as expected,Opened,1399.00
+RT000537,2025-09-19,KNW250900082,2025-09-01,West,Website,WH-MUM,KN-EL-0001,Electronics,Quality not as expected,Opened,16106.65
+RT000538,2025-09-19,KNE250900064,2025-09-01,East,App,WH-KOL,KN-FA-0015,Fashion,Damaged in transit,Damaged,5033.10
+RT000539,2025-09-19,KNN250900112,2025-09-01,North,Website,WH-DEL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2944.05
+RT000540,2025-09-19,KNE250900083,2025-09-01,East,App,WH-KOL,KN-BP-0003,Beauty & Personal Care,Changed mind,Resaleable,878.40
+RT000541,2025-09-20,KNW250900095,2025-09-01,West,Website,WH-MUM,KN-FA-0011,Fashion,Size/fit issue,Resaleable,2598.00
+RT000542,2025-09-20,KNS250900179,2025-09-01,South,App,WH-BLR,KN-HK-0007,Home & Kitchen,Quality not as expected,Resaleable,1049.50
+RT000543,2025-09-21,KNW250900045,2025-09-01,West,Website,WH-MUM,KN-FA-0004,Fashion,Size/fit issue,Resaleable,399.00
+RT000544,2025-09-21,KNE250900037,2025-09-01,East,Website,WH-KOL,KN-FA-0003,Fashion,Size/fit issue,Resaleable,499.00
+RT000545,2025-09-21,KNW250900126,2025-09-01,West,App,WH-MUM,KN-FA-0001,Fashion,Wrong item delivered,Resaleable,699.00
+RT000546,2025-09-21,KNN250900115,2025-09-01,North,App,WH-DEL,KN-HK-0022,Home & Kitchen,Quality not as expected,Opened,549.00
+RT000547,2025-09-22,KNN250900101,2025-09-01,North,App,WH-DEL,KN-FA-0029,Fashion,Size/fit issue,Resaleable,1349.10
+RT000548,2025-09-23,KNE250900043,2025-09-01,East,Website,WH-KOL,KN-SF-0023,Sports & Fitness,Damaged in transit,Damaged,1118.40
+RT000549,2025-09-23,KNE250900058,2025-09-01,East,App,WH-KOL,KN-FA-0001,Fashion,Size/fit issue,Resaleable,629.10
+RT000550,2025-09-23,KNS250900140,2025-09-01,South,App,WH-BLR,KN-FA-0001,Fashion,Size/fit issue,Resaleable,1328.10
+RT000551,2025-09-24,KNE250900078,2025-09-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Changed mind,Resaleable,1499.00
+RT000552,2025-09-24,KNN250900147,2025-09-01,North,App,WH-DEL,KN-FA-0017,Fashion,Wrong item delivered,Resaleable,1044.05
+RT000553,2025-09-24,KNS250900190,2025-09-01,South,App,WH-BLR,KN-EL-0014,Electronics,Damaged in transit,Damaged,2699.00
+RT000554,2025-09-24,KNN250900161,2025-09-01,North,App,WH-DEL,KN-EL-0012,Electronics,Changed mind,Resaleable,2564.10
+RT000555,2025-09-24,KNS250900243,2025-09-01,South,App,WH-BLR,KN-TB-0021,Toys & Baby,Damaged in transit,Damaged,549.00
+RT000556,2025-09-25,KNE250900067,2025-09-01,East,Website,WH-KOL,KN-HK-0022,Home & Kitchen,Wrong item delivered,Resaleable,549.00
+RT000557,2025-09-25,KNS250900125,2025-09-01,South,Website,WH-BLR,KN-FA-0023,Fashion,Wrong item delivered,Opened,1949.00
+RT000558,2025-09-25,KNW250900106,2025-09-01,West,App,WH-MUM,KN-HK-0012,Home & Kitchen,Quality not as expected,Resaleable,1399.00
+RT000559,2025-09-25,KNN250900090,2025-09-01,North,App,WH-DEL,KN-FA-0025,Fashion,Size/fit issue,Damaged,1799.00
+RT000560,2025-09-25,KNS250900140,2025-09-01,South,App,WH-BLR,KN-EL-0029,Electronics,Wrong item delivered,Damaged,3824.10
+RT000561,2025-09-25,KNS250900217,2025-09-01,South,Website,WH-BLR,KN-TB-0010,Toys & Baby,Damaged in transit,Damaged,1359.00
+RT000562,2025-09-25,KNS250900236,2025-09-01,South,Website,WH-BLR,KN-FA-0024,Fashion,Changed mind,Resaleable,999.20
+RT000563,2025-09-26,KNS250900143,2025-09-01,South,App,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Damaged,1349.10
+RT000564,2025-09-26,KNE250900081,2025-09-01,East,Website,WH-KOL,KN-FA-0029,Fashion,Quality not as expected,Resaleable,1499.00
+RT000565,2025-09-26,KNS250900173,2025-09-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Wrong item delivered,Resaleable,474.05
+RT000566,2025-09-26,KNW250900147,2025-09-01,West,Website,WH-MUM,KN-GR-0022,Grocery & Gourmet,Late delivery,Resaleable,616.55
+RT000567,2025-09-27,KNE250900094,2025-09-01,East,Website,WH-KOL,KN-SF-0025,Sports & Fitness,Damaged in transit,Damaged,1401.65
+RT000568,2025-09-27,KNS250900193,2025-09-01,South,Website,WH-BLR,KN-FA-0001,Fashion,Size/fit issue,Resaleable,699.00
+RT000569,2025-09-28,KNE250900070,2025-09-01,East,Website,WH-KOL,KN-FA-0025,Fashion,Size/fit issue,Damaged,3418.10
+RT000570,2025-09-28,KNN250900135,2025-09-01,North,App,WH-DEL,KN-EL-0008,Electronics,Damaged in transit,Damaged,934.15
+RT000571,2025-09-28,KNE250900102,2025-09-01,East,App,WH-KOL,KN-FA-0021,Fashion,Wrong item delivered,Resaleable,479.20
+RT000572,2025-09-28,KNN250900178,2025-09-01,North,Website,WH-DEL,KN-FA-0023,Fashion,Size/fit issue,Resaleable,1949.00
+RT000573,2025-09-28,KNW250900200,2025-09-01,West,Website,WH-MUM,KN-FA-0022,Fashion,Damaged in transit,Damaged,1274.15
+RT000574,2025-09-28,KNN250900199,2025-09-01,North,Website,WH-DEL,KN-HK-0010,Home & Kitchen,Wrong item delivered,Resaleable,7964.00
+RT000575,2025-09-29,KNE250900086,2025-09-01,East,App,WH-KOL,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT000576,2025-09-30,KNE250900090,2025-09-01,East,App,WH-KOL,KN-HK-0022,Home & Kitchen,Changed mind,Resaleable,466.65
+RT000577,2025-09-30,KNE250900091,2025-09-01,East,App,WH-KOL,KN-FA-0026,Fashion,Quality not as expected,Resaleable,1849.00
+RT000578,2025-09-30,KNS250900203,2025-09-01,South,App,WH-BLR,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1756.55
+RT000579,2025-09-30,KNN250900204,2025-09-01,North,App,WH-DEL,KN-FA-0009,Fashion,Quality not as expected,Opened,1590.78
+RT000580,2025-09-30,KNW250900225,2025-09-01,West,App,WH-MUM,KN-EL-0022,Electronics,Damaged in transit,Damaged,2398.00
+RT000581,2025-09-30,KNS250900298,2025-09-01,South,Website,WH-BLR,KN-SF-0001,Sports & Fitness,Changed mind,Resaleable,3959.10
+RT000582,2025-10-01,KNN250900140,2025-09-01,North,App,WH-DEL,KN-BS-0022,Books & Stationery,Damaged in transit,Damaged,1044.05
+RT000583,2025-10-01,KNE250900096,2025-09-01,East,Website,WH-KOL,KN-EL-0014,Electronics,Quality not as expected,Damaged,2294.15
+RT000584,2025-10-01,KNW250900226,2025-09-01,West,App,WH-MUM,KN-FA-0020,Fashion,Size/fit issue,Opened,1803.10
+RT000585,2025-10-01,KNN250900220,2025-09-01,North,App,WH-DEL,KN-EL-0007,Electronics,Wrong item delivered,Opened,1214.10
+RT000586,2025-10-02,KNN250900155,2025-09-01,North,App,WH-DEL,KN-GR-0009,Grocery & Gourmet,Late delivery,Opened,448.00
+RT000587,2025-10-03,KNE250900095,2025-09-01,East,Website,WH-KOL,KN-FA-0014,Fashion,Size/fit issue,Opened,2349.00
+RT000588,2025-10-04,KNE250900126,2025-09-01,East,App,WH-KOL,KN-GR-0016,Grocery & Gourmet,Late delivery,Opened,349.00
+RT000589,2025-10-04,KNS250900283,2025-09-01,South,App,WH-BLR,KN-BS-0010,Books & Stationery,Changed mind,Opened,806.55
+RT000590,2025-10-04,KNN250900270,2025-09-01,North,Website,WH-DEL,KN-BS-0008,Books & Stationery,Wrong item delivered,Damaged,449.00
+RT000591,2025-10-05,KNS250900320,2025-09-01,South,App,WH-BLR,KN-EL-0006,Electronics,Damaged in transit,Damaged,24949.00
+RT000592,2025-10-05,KNS250900325,2025-09-01,South,App,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1499.00
+RT000593,2025-10-05,KNS251000010,2025-10-01,South,Website,WH-BLR,KN-EL-0019,Electronics,Late delivery,Resaleable,899.00
+RT000594,2025-10-06,KNE250900142,2025-09-01,East,App,WH-KOL,KN-SF-0014,Sports & Fitness,Damaged in transit,Damaged,3483.30
+RT000595,2025-10-06,KNW250900257,2025-09-01,West,Website,WH-MUM,KN-FA-0022,Fashion,Wrong item delivered,Resaleable,1274.15
+RT000596,2025-10-06,KNS250900350,2025-09-01,South,Website,WH-BLR,KN-EL-0011,Electronics,Changed mind,Opened,1099.00
+RT000597,2025-10-06,KNS250900361,2025-09-01,South,App,WH-BLR,KN-FA-0001,Fashion,Size/fit issue,Resaleable,699.00
+RT000598,2025-10-07,KNW250900276,2025-09-01,West,Website,WH-MUM,KN-FA-0001,Fashion,Size/fit issue,Opened,1188.30
+RT000599,2025-10-08,KNE250900124,2025-09-01,East,App,WH-KOL,KN-TB-0023,Toys & Baby,Quality not as expected,Opened,664.05
+RT000600,2025-10-08,KNN250900239,2025-09-01,North,App,WH-DEL,KN-HK-0022,Home & Kitchen,Wrong item delivered,Resaleable,1482.30
+RT000601,2025-10-09,KNS250900288,2025-09-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Opened,2944.05
+RT000602,2025-10-09,KNS250900315,2025-09-01,South,App,WH-BLR,KN-FA-0007,Fashion,Size/fit issue,Damaged,636.65
+RT000603,2025-10-09,KNE250900158,2025-09-01,East,App,WH-KOL,KN-EL-0021,Electronics,Late delivery,Opened,379.05
+RT000604,2025-10-09,KNW251000021,2025-10-01,West,Website,WH-MUM,KN-EL-0029,Electronics,Changed mind,Damaged,8498.00
+RT000605,2025-10-10,KNS250900316,2025-09-01,South,App,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Resaleable,1499.00
+RT000606,2025-10-10,KNN250900258,2025-09-01,North,App,WH-DEL,KN-FA-0001,Fashion,Size/fit issue,Opened,2097.00
+RT000607,2025-10-10,KNS250900358,2025-09-01,South,App,WH-BLR,KN-FA-0017,Fashion,Quality not as expected,Opened,1099.00
+RT000608,2025-10-10,KNN251000027,2025-10-01,North,Website,WH-DEL,KN-FA-0023,Fashion,Size/fit issue,Resaleable,1754.10
+RT000609,2025-10-10,KNN251000051,2025-10-01,North,Website,WH-DEL,KN-FA-0019,Fashion,Quality not as expected,Resaleable,944.55
+RT000610,2025-10-11,KNW250900258,2025-09-01,West,App,WH-MUM,KN-FA-0014,Fashion,Size/fit issue,Resaleable,2231.55
+RT000611,2025-10-11,KNE250900157,2025-09-01,East,App,WH-KOL,KN-SF-0022,Sports & Fitness,Damaged in transit,Damaged,1699.00
+RT000612,2025-10-05,KNS251000123,2025-10-01,South,App,WH-BLR,KN-BP-0016,Beauty & Personal Care,Damaged in transit,Damaged,449.10
+RT000613,2025-10-12,KNN250900238,2025-09-01,North,Website,WH-DEL,KN-FA-0018,Fashion,Size/fit issue,Opened,10497.00
+RT000614,2025-10-12,KNW250900262,2025-09-01,West,Website,WH-MUM,KN-EL-0018,Electronics,Changed mind,Resaleable,3449.00
+RT000615,2025-10-12,KNS250900341,2025-09-01,South,Website,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,999.20
+RT000616,2025-10-13,KNE250900143,2025-09-01,East,App,WH-KOL,KN-TB-0015,Toys & Baby,Damaged in transit,Damaged,521.55
+RT000617,2025-10-13,KNW251000073,2025-10-01,West,Website,WH-MUM,KN-FA-0029,Fashion,Changed mind,Damaged,2698.20
+RT000618,2025-10-13,KNW251000080,2025-10-01,West,Website,WH-MUM,KN-FA-0020,Fashion,Size/fit issue,Opened,854.10
+RT000619,2025-10-13,KNN251000055,2025-10-01,North,Website,WH-DEL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,4958.40
+RT000620,2025-10-13,KNS251000085,2025-10-01,South,Website,WH-BLR,KN-FA-0005,Fashion,Size/fit issue,Opened,948.10
+RT000621,2025-10-14,KNW251000176,2025-10-01,West,App,WH-MUM,KN-TB-0020,Toys & Baby,Damaged in transit,Damaged,539.10
+RT000622,2025-10-15,KNS251000079,2025-10-01,South,App,WH-BLR,KN-HK-0022,Home & Kitchen,Changed mind,Damaged,466.65
+RT000623,2025-10-15,KNS251000087,2025-10-01,South,App,WH-BLR,KN-BS-0018,Books & Stationery,Quality not as expected,Opened,199.00
+RT000624,2025-10-15,KNW251000099,2025-10-01,West,App,WH-MUM,KN-FA-0015,Fashion,Size/fit issue,Damaged,4768.00
+RT000625,2025-10-15,KNW251000118,2025-10-01,West,App,WH-MUM,KN-FA-0030,Fashion,Wrong item delivered,Resaleable,474.00
+RT000626,2025-10-15,KNW251000127,2025-10-01,West,App,WH-MUM,KN-HK-0002,Home & Kitchen,Damaged in transit,Damaged,3751.55
+RT000627,2025-10-15,KNW251000131,2025-10-01,West,App,WH-MUM,KN-FA-0027,Fashion,Size/fit issue,Resaleable,2123.30
+RT000628,2025-10-15,KNS251000140,2025-10-01,South,App,WH-BLR,KN-EL-0013,Electronics,Quality not as expected,Resaleable,4796.55
+RT000629,2025-10-16,KNE250900165,2025-09-01,East,Website,WH-KOL,KN-FA-0017,Fashion,Size/fit issue,Resaleable,824.25
+RT000630,2025-10-16,KNE251000013,2025-10-01,East,Website,WH-KOL,KN-EL-0030,Electronics,Late delivery,Opened,1799.00
+RT000631,2025-10-16,KNS251000040,2025-10-01,South,App,WH-BLR,KN-EL-0013,Electronics,Changed mind,Resaleable,15147.00
+RT000632,2025-10-16,KNS251000093,2025-10-01,South,App,WH-BLR,KN-HK-0012,Home & Kitchen,Wrong item delivered,Resaleable,1399.00
+RT000633,2025-10-16,KNE251000055,2025-10-01,East,App,WH-KOL,KN-EL-0023,Electronics,Quality not as expected,Opened,1518.10
+RT000634,2025-10-16,KNS251000120,2025-10-01,South,App,WH-BLR,KN-HK-0012,Home & Kitchen,Changed mind,Resaleable,1259.10
+RT000635,2025-10-16,KNS251000123,2025-10-01,South,App,WH-BLR,KN-EL-0025,Electronics,Quality not as expected,Resaleable,899.55
+RT000636,2025-10-16,KNW251000158,2025-10-01,West,Website,WH-MUM,KN-FA-0027,Fashion,Size/fit issue,Opened,1187.00
+RT000637,2025-10-16,KNW251000231,2025-10-01,West,Website,WH-MUM,KN-FA-0023,Fashion,Size/fit issue,Opened,1461.75
+RT000638,2025-10-17,KNS251000124,2025-10-01,South,Website,WH-BLR,KN-EL-0022,Electronics,Changed mind,Resaleable,2877.60
+RT000639,2025-10-17,KNS251000164,2025-10-01,South,Website,WH-BLR,KN-FA-0018,Fashion,Quality not as expected,Resaleable,3499.00
+RT000640,2025-10-17,KNW251000293,2025-10-01,West,App,WH-MUM,KN-EL-0030,Electronics,Damaged in transit,Damaged,1079.00
+RT000641,2025-10-18,KNE251000004,2025-10-01,East,Website,WH-KOL,KN-FA-0027,Fashion,Quality not as expected,Opened,1249.00
+RT000642,2025-10-18,KNE251000016,2025-10-01,East,App,WH-KOL,KN-EL-0027,Electronics,Wrong item delivered,Opened,3869.10
+RT000643,2025-10-18,KNE251000054,2025-10-01,East,Website,WH-KOL,KN-SF-0017,Sports & Fitness,Damaged in transit,Damaged,1699.00
+RT000644,2025-10-18,KNW251000143,2025-10-01,West,Website,WH-MUM,KN-FA-0008,Fashion,Size/fit issue,Resaleable,2498.00
+RT000645,2025-10-18,KNS251000172,2025-10-01,South,App,WH-BLR,KN-SF-0022,Sports & Fitness,Damaged in transit,Damaged,1529.00
+RT000646,2025-10-18,KNW251000194,2025-10-01,West,App,WH-MUM,KN-TB-0022,Toys & Baby,Damaged in transit,Damaged,3708.60
+RT000647,2025-10-18,KNS251000213,2025-10-01,South,Website,WH-BLR,KN-BP-0003,Beauty & Personal Care,Wrong item delivered,Resaleable,878.40
+RT000648,2025-10-18,KNS251000224,2025-10-01,South,Website,WH-BLR,KN-HK-0015,Home & Kitchen,Changed mind,Opened,3823.00
+RT000649,2025-10-18,KNN251000167,2025-10-01,North,Website,WH-DEL,KN-HK-0012,Home & Kitchen,Changed mind,Resaleable,1259.00
+RT000650,2025-10-18,KNW251000252,2025-10-01,West,App,WH-MUM,KN-HK-0020,Home & Kitchen,Late delivery,Resaleable,2028.60
+RT000651,2025-10-18,KNW251000268,2025-10-01,West,App,WH-MUM,KN-FA-0023,Fashion,Size/fit issue,Resaleable,1559.20
+RT000652,2025-10-18,KNW251000270,2025-10-01,West,Website,WH-MUM,KN-FA-0001,Fashion,Wrong item delivered,Opened,629.10
+RT000653,2025-10-19,KNE251000016,2025-10-01,East,App,WH-KOL,KN-FA-0027,Fashion,Damaged in transit,Damaged,1124.10
+RT000654,2025-10-19,KNN251000044,2025-10-01,North,App,WH-DEL,KN-BS-0009,Books & Stationery,Changed mind,Resaleable,599.00
+RT000655,2025-10-19,KNE251000069,2025-10-01,East,Website,WH-KOL,KN-HK-0025,Home & Kitchen,Damaged in transit,Damaged,1756.55
+RT000656,2025-10-19,KNS251000169,2025-10-01,South,Website,WH-BLR,KN-HK-0021,Home & Kitchen,Damaged in transit,Damaged,2798.00
+RT000657,2025-10-19,KNS251000267,2025-10-01,South,App,WH-BLR,KN-BS-0030,Books & Stationery,Wrong item delivered,Opened,139.30
+RT000658,2025-10-20,KNW251000133,2025-10-01,West,Website,WH-MUM,KN-EL-0001,Electronics,Changed mind,Resaleable,34108.20
+RT000659,2025-10-20,KNN251000097,2025-10-01,North,Website,WH-DEL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,6198.00
+RT000660,2025-10-20,KNS251000152,2025-10-01,South,App,WH-BLR,KN-FA-0010,Fashion,Size/fit issue,Resaleable,3228.10
+RT000661,2025-10-20,KNN251000103,2025-10-01,North,Website,WH-DEL,KN-FA-0023,Fashion,Size/fit issue,Opened,1949.00
+RT000662,2025-10-20,KNE251000078,2025-10-01,East,Website,WH-KOL,KN-FA-0022,Fashion,Changed mind,Damaged,1124.00
+RT000663,2025-10-20,KNS251000204,2025-10-01,South,Website,WH-BLR,KN-FA-0026,Fashion,Changed mind,Resaleable,1479.20
+RT000664,2025-10-20,KNN251000142,2025-10-01,North,App,WH-DEL,KN-EL-0013,Electronics,Damaged in transit,Damaged,7573.50
+RT000665,2025-10-20,KNN251000149,2025-10-01,North,App,WH-DEL,KN-FA-0009,Fashion,Quality not as expected,Resaleable,2679.20
+RT000666,2025-10-20,KNE251000095,2025-10-01,East,App,WH-KOL,KN-HK-0024,Home & Kitchen,Damaged in transit,Damaged,1589.40
+RT000667,2025-10-20,KNW251000290,2025-10-01,West,Website,WH-MUM,KN-SF-0028,Sports & Fitness,Wrong item delivered,Resaleable,879.20
+RT000668,2025-10-20,KNN251000210,2025-10-01,North,App,WH-DEL,KN-FA-0016,Fashion,Size/fit issue,Resaleable,2421.65
+RT000669,2025-10-20,KNW251000304,2025-10-01,West,Website,WH-MUM,KN-FA-0011,Fashion,Changed mind,Resaleable,1818.60
+RT000670,2025-10-21,KNW251000103,2025-10-01,West,App,WH-MUM,KN-TB-0011,Toys & Baby,Changed mind,Opened,1198.40
+RT000671,2025-10-21,KNS251000186,2025-10-01,South,Website,WH-BLR,KN-SF-0006,Sports & Fitness,Wrong item delivered,Resaleable,559.00
+RT000672,2025-10-21,KNS251000220,2025-10-01,South,App,WH-BLR,KN-EL-0023,Electronics,Wrong item delivered,Damaged,679.15
+RT000673,2025-10-21,KNS251000223,2025-10-01,South,App,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Resaleable,5144.02
+RT000674,2025-10-21,KNW251000326,2025-10-01,West,Website,WH-MUM,KN-TB-0015,Toys & Baby,Wrong item delivered,Resaleable,494.10
+RT000675,2025-10-22,KNW251000140,2025-10-01,West,App,WH-MUM,KN-BP-0002,Beauty & Personal Care,Damaged in transit,Damaged,224.10
+RT000676,2025-10-22,KNW251000171,2025-10-01,West,Website,WH-MUM,KN-EL-0023,Electronics,Late delivery,Damaged,599.25
+RT000677,2025-10-22,KNN251000130,2025-10-01,North,App,WH-DEL,KN-SF-0003,Sports & Fitness,Damaged in transit,Damaged,1294.30
+RT000678,2025-10-22,KNW251000231,2025-10-01,West,Website,WH-MUM,KN-HK-0006,Home & Kitchen,Damaged in transit,Damaged,3958.00
+RT000679,2025-10-22,KNS251000245,2025-10-01,South,App,WH-BLR,KN-FA-0025,Fashion,Quality not as expected,Resaleable,1349.25
+RT000680,2025-10-22,KNS251000302,2025-10-01,South,Website,WH-BLR,KN-HK-0028,Home & Kitchen,Wrong item delivered,Resaleable,149.25
+RT000681,2025-10-22,KNS251000338,2025-10-01,South,App,WH-BLR,KN-EL-0029,Electronics,Wrong item delivered,Resaleable,6373.50
+RT000682,2025-10-23,KNE251000069,2025-10-01,East,Website,WH-KOL,KN-FA-0026,Fashion,Quality not as expected,Resaleable,1849.00
+RT000683,2025-10-23,KNE251000076,2025-10-01,East,Website,WH-KOL,KN-EL-0028,Electronics,Damaged in transit,Damaged,424.15
+RT000684,2025-10-23,KNN251000127,2025-10-01,North,Website,WH-DEL,KN-HK-0010,Home & Kitchen,Quality not as expected,Resaleable,19910.00
+RT000685,2025-10-23,KNN251000156,2025-10-01,North,Website,WH-DEL,KN-SF-0010,Sports & Fitness,Quality not as expected,Resaleable,559.30
+RT000686,2025-10-23,KNN251000214,2025-10-01,North,Website,WH-DEL,KN-FA-0020,Fashion,Size/fit issue,Resaleable,759.20
+RT000687,2025-10-23,KNS251000293,2025-10-01,South,Website,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Resaleable,1617.30
+RT000688,2025-10-23,KNN251000239,2025-10-01,North,App,WH-DEL,KN-HK-0022,Home & Kitchen,Wrong item delivered,Resaleable,411.75
+RT000689,2025-10-23,KNN251000254,2025-10-01,North,App,WH-DEL,KN-FA-0017,Fashion,Quality not as expected,Resaleable,2967.30
+RT000690,2025-10-23,KNW251000367,2025-10-01,West,App,WH-MUM,KN-HK-0021,Home & Kitchen,Quality not as expected,Opened,559.60
+RT000691,2025-10-23,KNN251000357,2025-10-01,North,Website,WH-DEL,KN-BP-0030,Beauty & Personal Care,Quality not as expected,Resaleable,1169.10
+RT000692,2025-10-24,KNS251000230,2025-10-01,South,Website,WH-BLR,KN-FA-0018,Fashion,Size/fit issue,Resaleable,3149.10
+RT000693,2025-10-24,KNW251000271,2025-10-01,West,Website,WH-MUM,KN-EL-0002,Electronics,Wrong item delivered,Resaleable,18401.65
+RT000694,2025-10-24,KNE251000124,2025-10-01,East,Website,WH-KOL,KN-FA-0003,Fashion,Size/fit issue,Resaleable,424.15
+RT000695,2025-10-24,KNW251000303,2025-10-01,West,App,WH-MUM,KN-TB-0021,Toys & Baby,Late delivery,Resaleable,384.30
+RT000696,2025-10-24,KNE251000137,2025-10-01,East,App,WH-KOL,KN-SF-0021,Sports & Fitness,Damaged in transit,Damaged,519.00
+RT000697,2025-10-24,KNN251000247,2025-10-01,North,App,WH-DEL,KN-EL-0019,Electronics,Late delivery,Resaleable,719.20
+RT000698,2025-10-25,KNN251000138,2025-10-01,North,Website,WH-DEL,KN-HK-0022,Home & Kitchen,Wrong item delivered,Opened,467.00
+RT000699,2025-10-25,KNE251000089,2025-10-01,East,Website,WH-KOL,KN-FA-0025,Fashion,Size/fit issue,Resaleable,1349.25
+RT000700,2025-10-25,KNW251000213,2025-10-01,West,App,WH-MUM,KN-FA-0024,Fashion,Damaged in transit,Damaged,1124.10
+RT000701,2025-10-25,KNS251000220,2025-10-01,South,App,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Resaleable,2344.30
+RT000702,2025-10-25,KNN251000228,2025-10-01,North,App,WH-DEL,KN-FA-0026,Fashion,Damaged in transit,Damaged,1387.00
+RT000703,2025-10-25,KNW251000447,2025-10-01,West,Website,WH-MUM,KN-HK-0010,Home & Kitchen,Quality not as expected,Damaged,7079.20
+RT000704,2025-10-25,KNW251000494,2025-10-01,West,Website,WH-MUM,KN-EL-0011,Electronics,Quality not as expected,Resaleable,1758.40
+RT000705,2025-10-26,KNN251000151,2025-10-01,North,Website,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Damaged,1199.20
+RT000706,2025-10-26,KNW251000250,2025-10-01,West,Website,WH-MUM,KN-HK-0022,Home & Kitchen,Changed mind,Resaleable,439.20
+RT000707,2025-10-26,KNW251000375,2025-10-01,West,Website,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Opened,2846.65
+RT000708,2025-10-26,KNE251000174,2025-10-01,East,Website,WH-KOL,KN-FA-0027,Fashion,Size/fit issue,Resaleable,3184.95
+RT000709,2025-10-27,KNW251000269,2025-10-01,West,Website,WH-MUM,KN-BP-0004,Beauty & Personal Care,Changed mind,Resaleable,199.20
+RT000710,2025-10-27,KNW251000299,2025-10-01,West,App,WH-MUM,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1571.65
+RT000711,2025-10-27,KNW251000324,2025-10-01,West,Website,WH-MUM,KN-EL-0018,Electronics,Quality not as expected,Opened,5518.40
+RT000712,2025-10-27,KNE251000169,2025-10-01,East,Website,WH-KOL,KN-FA-0007,Fashion,Changed mind,Damaged,524.30
+RT000713,2025-10-27,KNN251000404,2025-10-01,North,Website,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Opened,5693.30
+RT000714,2025-10-28,KNW251000260,2025-10-01,West,Website,WH-MUM,KN-FA-0016,Fashion,Size/fit issue,Resaleable,2564.10
+RT000715,2025-10-28,KNS251000339,2025-10-01,South,Website,WH-BLR,KN-FA-0002,Fashion,Quality not as expected,Resaleable,1274.00
+RT000716,2025-10-28,KNS251000404,2025-10-01,South,App,WH-BLR,KN-FA-0030,Fashion,Size/fit issue,Damaged,224.55
+RT000717,2025-10-28,KNW251000411,2025-10-01,West,Website,WH-MUM,KN-EL-0022,Electronics,Quality not as expected,Damaged,719.40
+RT000718,2025-10-28,KNN251000328,2025-10-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1274.25
+RT000719,2025-10-28,KNN251000329,2025-10-01,North,Website,WH-DEL,KN-FA-0001,Fashion,Quality not as expected,Opened,594.15
+RT000720,2025-10-28,KNW251000517,2025-10-01,West,App,WH-MUM,KN-FA-0030,Fashion,Quality not as expected,Resaleable,898.00
+RT000721,2025-10-28,KNW251000540,2025-10-01,West,Website,WH-MUM,KN-EL-0023,Electronics,Late delivery,Resaleable,639.20
+RT000722,2025-10-30,KNW251000356,2025-10-01,West,Website,WH-MUM,KN-EL-0012,Electronics,Late delivery,Resaleable,2564.10
+RT000723,2025-10-30,KNS251000413,2025-10-01,South,App,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Resaleable,1274.00
+RT000724,2025-10-30,KNS251000437,2025-10-01,South,Website,WH-BLR,KN-EL-0011,Electronics,Late delivery,Opened,824.25
+RT000725,2025-10-30,KNS251000452,2025-10-01,South,App,WH-BLR,KN-HK-0025,Home & Kitchen,Late delivery,Resaleable,1664.00
+RT000726,2025-10-30,KNS251000460,2025-10-01,South,Website,WH-BLR,KN-HK-0026,Home & Kitchen,Damaged in transit,Damaged,111.75
+RT000727,2025-10-30,KNS251000463,2025-10-01,South,Website,WH-BLR,KN-EL-0012,Electronics,Quality not as expected,Resaleable,3418.80
+RT000728,2025-10-30,KNN251000425,2025-10-01,North,App,WH-DEL,KN-FA-0018,Fashion,Size/fit issue,Resaleable,2624.25
+RT000729,2025-10-31,KNS251000385,2025-10-01,South,Website,WH-BLR,KN-EL-0014,Electronics,Damaged in transit,Damaged,1889.30
+RT000730,2025-11-01,KNN251000251,2025-10-01,North,App,WH-DEL,KN-FA-0002,Fashion,Changed mind,Resaleable,974.35
+RT000731,2025-11-01,KNS251000399,2025-10-01,South,Website,WH-BLR,KN-FA-0007,Fashion,Changed mind,Resaleable,449.40
+RT000732,2025-11-01,KNN251000393,2025-10-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1189.30
+RT000733,2025-11-01,KNN251000428,2025-10-01,North,App,WH-DEL,KN-FA-0012,Fashion,Quality not as expected,Resaleable,4958.40
+RT000734,2025-11-02,KNW251000395,2025-10-01,West,App,WH-MUM,KN-FA-0002,Fashion,Wrong item delivered,Opened,899.40
+RT000735,2025-11-02,KNW251000500,2025-10-01,West,App,WH-MUM,KN-EL-0014,Electronics,Quality not as expected,Resaleable,2159.20
+RT000736,2025-11-02,KNN251000455,2025-10-01,North,App,WH-DEL,KN-SF-0003,Sports & Fitness,Damaged in transit,Damaged,1664.10
+RT000737,2025-11-02,KNE251000254,2025-10-01,East,Website,WH-KOL,KN-EL-0030,Electronics,Quality not as expected,Opened,1799.00
+RT000738,2025-11-03,KNN251000345,2025-10-01,North,Website,WH-DEL,KN-HK-0030,Home & Kitchen,Damaged in transit,Damaged,878.00
+RT000739,2025-11-03,KNE251000192,2025-10-01,East,Website,WH-KOL,KN-FA-0027,Fashion,Damaged in transit,Damaged,999.20
+RT000740,2025-11-03,KNE251000193,2025-10-01,East,Website,WH-KOL,KN-FA-0017,Fashion,Size/fit issue,Opened,1318.80
+RT000741,2025-11-03,KNE251000215,2025-10-01,East,App,WH-KOL,KN-SF-0028,Sports & Fitness,Changed mind,Opened,879.20
+RT000742,2025-11-03,KNS251000509,2025-10-01,South,Website,WH-BLR,KN-GR-0025,Grocery & Gourmet,Changed mind,Opened,1078.00
+RT000743,2025-11-03,KNS251000551,2025-10-01,South,App,WH-BLR,KN-HK-0018,Home & Kitchen,Changed mind,Resaleable,473.10
+RT000744,2025-11-03,KNS251000579,2025-10-01,South,Website,WH-BLR,KN-EL-0019,Electronics,Wrong item delivered,Resaleable,899.00
+RT000745,2025-11-03,KNW251000602,2025-10-01,West,App,WH-MUM,KN-EL-0013,Electronics,Damaged in transit,Damaged,5049.00
+RT000746,2025-11-03,KNS251000621,2025-10-01,South,App,WH-BLR,KN-FA-0001,Fashion,Damaged in transit,Damaged,699.00
+RT000747,2025-11-04,KNW251000424,2025-10-01,West,Website,WH-MUM,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1529.10
+RT000748,2025-11-04,KNS251000458,2025-10-01,South,App,WH-BLR,KN-FA-0030,Fashion,Quality not as expected,Opened,349.00
+RT000749,2025-11-04,KNN251000388,2025-10-01,North,Website,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,2248.50
+RT000750,2025-11-04,KNS251000482,2025-10-01,South,App,WH-BLR,KN-EL-0016,Electronics,Damaged in transit,Damaged,5099.00
+RT000751,2025-10-21,KNW251000537,2025-10-01,West,Website,WH-MUM,KN-FA-0001,Fashion,Size/fit issue,Opened,524.25
+RT000752,2025-11-04,KNW251000541,2025-10-01,West,App,WH-MUM,KN-FA-0001,Fashion,Quality not as expected,Resaleable,244.65
+RT000753,2025-11-04,KNS251000571,2025-10-01,South,Website,WH-BLR,KN-EL-0028,Electronics,Quality not as expected,Resaleable,898.20
+RT000754,2025-11-04,KNS251000589,2025-10-01,South,App,WH-BLR,KN-SF-0029,Sports & Fitness,Damaged in transit,Damaged,521.55
+RT000755,2025-11-04,KNS251000615,2025-10-01,South,App,WH-BLR,KN-EL-0016,Electronics,Wrong item delivered,Resaleable,2706.55
+RT000756,2025-11-04,KNW251000659,2025-10-01,West,App,WH-MUM,KN-FA-0011,Fashion,Size/fit issue,Damaged,1234.05
+RT000757,2025-11-05,KNN251000336,2025-10-01,North,App,WH-DEL,KN-FA-0019,Fashion,Size/fit issue,Damaged,1679.20
+RT000758,2025-11-05,KNN251000392,2025-10-01,North,App,WH-DEL,KN-FA-0018,Fashion,Quality not as expected,Resaleable,4898.60
+RT000759,2025-11-05,KNS251000492,2025-10-01,South,Website,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Opened,1124.25
+RT000760,2025-11-05,KNN251000409,2025-10-01,North,Website,WH-DEL,KN-EL-0014,Electronics,Changed mind,Resaleable,4048.50
+RT000761,2025-11-05,KNS251000503,2025-10-01,South,Website,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,937.00
+RT000762,2025-11-05,KNW251000563,2025-10-01,West,App,WH-MUM,KN-FA-0026,Fashion,Size/fit issue,Resaleable,3328.20
+RT000763,2025-11-05,KNS251000602,2025-10-01,South,App,WH-BLR,KN-HK-0020,Home & Kitchen,Quality not as expected,Resaleable,1159.20
+RT000764,2025-11-05,KNS251000635,2025-10-01,South,Website,WH-BLR,KN-EL-0025,Electronics,Damaged in transit,Damaged,3398.30
+RT000765,2025-11-05,KNN251000517,2025-10-01,North,App,WH-DEL,KN-TB-0015,Toys & Baby,Damaged in transit,Damaged,549.00
+RT000766,2025-11-06,KNS251000564,2025-10-01,South,Website,WH-BLR,KN-EL-0026,Electronics,Changed mind,Resaleable,7598.00
+RT000767,2025-11-06,KNS251000580,2025-10-01,South,Website,WH-BLR,KN-FA-0002,Fashion,Quality not as expected,Resaleable,2998.00
+RT000768,2025-11-06,KNS251000660,2025-10-01,South,App,WH-BLR,KN-FA-0007,Fashion,Size/fit issue,Resaleable,674.10
+RT000769,2025-11-06,KNS251000660,2025-10-01,South,App,WH-BLR,KN-SF-0022,Sports & Fitness,Damaged in transit,Damaged,3398.00
+RT000770,2025-11-07,KNS251000515,2025-10-01,South,App,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Opened,1349.10
+RT000771,2025-11-07,KNW251000548,2025-10-01,West,Website,WH-MUM,KN-EL-0013,Electronics,Quality not as expected,Damaged,9593.10
+RT000772,2025-11-07,KNS251000613,2025-10-01,South,App,WH-BLR,KN-FA-0017,Fashion,Size/fit issue,Damaged,989.10
+RT000773,2025-11-07,KNS251000634,2025-10-01,South,Website,WH-BLR,KN-FA-0014,Fashion,Size/fit issue,Damaged,2349.00
+RT000774,2025-11-07,KNS251100052,2025-11-01,South,App,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Resaleable,1018.30
+RT000775,2025-11-08,KNW251000521,2025-10-01,West,Website,WH-MUM,KN-EL-0008,Electronics,Late delivery,Opened,824.25
+RT000776,2025-11-08,KNS251000527,2025-10-01,South,Website,WH-BLR,KN-FA-0025,Fashion,Changed mind,Resaleable,1259.30
+RT000777,2025-11-08,KNN251000435,2025-10-01,North,App,WH-DEL,KN-EL-0008,Electronics,Changed mind,Opened,879.20
+RT000778,2025-11-08,KNN251000470,2025-10-01,North,Website,WH-DEL,KN-EL-0001,Electronics,Changed mind,Opened,18001.55
+RT000779,2025-11-08,KNS251100007,2025-11-01,South,Website,WH-BLR,KN-HK-0025,Home & Kitchen,Quality not as expected,Resaleable,3513.10
+RT000780,2025-11-09,KNE251000240,2025-10-01,East,Website,WH-KOL,KN-EL-0029,Electronics,Damaged in transit,Damaged,6798.40
+RT000781,2025-11-09,KNS251000558,2025-10-01,South,App,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Resaleable,4497.00
+RT000782,2025-11-09,KNW251000592,2025-10-01,West,App,WH-MUM,KN-FA-0029,Fashion,Size/fit issue,Opened,1274.15
+RT000783,2025-11-10,KNE251000226,2025-10-01,East,App,WH-KOL,KN-EL-0003,Electronics,Damaged in transit,Damaged,10224.50
+RT000784,2025-11-10,KNS251000649,2025-10-01,South,Website,WH-BLR,KN-EL-0010,Electronics,Damaged in transit,Damaged,1999.00
+RT000785,2025-11-10,KNW251100007,2025-11-01,West,Website,WH-MUM,KN-BP-0028,Beauty & Personal Care,Quality not as expected,Resaleable,189.05
+RT000786,2025-11-10,KNN251100027,2025-11-01,North,App,WH-DEL,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1249.00
+RT000787,2025-11-10,KNN251100031,2025-11-01,North,App,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Opened,3014.10
+RT000788,2025-11-11,KNS251000574,2025-10-01,South,Website,WH-BLR,KN-HK-0003,Home & Kitchen,Wrong item delivered,Opened,2399.00
+RT000789,2025-11-11,KNE251000256,2025-10-01,East,App,WH-KOL,KN-FA-0023,Fashion,Wrong item delivered,Opened,3508.20
+RT000790,2025-11-11,KNN251100034,2025-11-01,North,App,WH-DEL,KN-TB-0011,Toys & Baby,Damaged in transit,Damaged,712.00
+RT000791,2025-11-12,KNN251000501,2025-10-01,North,Website,WH-DEL,KN-FA-0029,Fashion,Size/fit issue,Resaleable,1499.00
+RT000792,2025-11-12,KNE251100002,2025-11-01,East,App,WH-KOL,KN-EL-0013,Electronics,Changed mind,Opened,4544.10
+RT000793,2025-11-12,KNN251100005,2025-11-01,North,App,WH-DEL,KN-EL-0008,Electronics,Damaged in transit,Damaged,1978.20
+RT000794,2025-11-12,KNE251100005,2025-11-01,East,Website,WH-KOL,KN-FA-0011,Fashion,Size/fit issue,Opened,1169.10
+RT000795,2025-11-12,KNS251100066,2025-11-01,South,Website,WH-BLR,KN-FA-0023,Fashion,Size/fit issue,Resaleable,1949.00
+RT000796,2025-11-13,KNN251000492,2025-10-01,North,Website,WH-DEL,KN-FA-0008,Fashion,Changed mind,Opened,1249.00
+RT000797,2025-11-13,KNE251000281,2025-10-01,East,App,WH-KOL,KN-FA-0024,Fashion,Changed mind,Opened,1124.10
+RT000798,2025-11-13,KNN251100032,2025-11-01,North,App,WH-DEL,KN-SF-0010,Sports & Fitness,Quality not as expected,Opened,799.00
+RT000799,2025-11-13,KNE251100042,2025-11-01,East,App,WH-KOL,KN-FA-0014,Fashion,Wrong item delivered,Damaged,2114.10
+RT000800,2025-11-13,KNW251100087,2025-11-01,West,App,WH-MUM,KN-HK-0012,Home & Kitchen,Damaged in transit,Damaged,1329.05
+RT000801,2025-11-13,KNN251100069,2025-11-01,North,App,WH-DEL,KN-TB-0018,Toys & Baby,Quality not as expected,Resaleable,1664.10
+RT000802,2025-11-13,KNS251100112,2025-11-01,South,Website,WH-BLR,KN-BP-0009,Beauty & Personal Care,Quality not as expected,Resaleable,314.00
+RT000803,2025-11-14,KNE251000269,2025-10-01,East,App,WH-KOL,KN-FA-0016,Fashion,Size/fit issue,Resaleable,2706.55
+RT000804,2025-11-14,KNE251100009,2025-11-01,East,App,WH-KOL,KN-FA-0029,Fashion,Changed mind,Resaleable,1274.15
+RT000805,2025-11-14,KNS251100055,2025-11-01,South,App,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT000806,2025-11-14,KNS251100067,2025-11-01,South,Website,WH-BLR,KN-FA-0030,Fashion,Changed mind,Resaleable,499.00
+RT000807,2025-11-14,KNW251100131,2025-11-01,West,App,WH-MUM,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1299.00
+RT000808,2025-11-15,KNE251000264,2025-10-01,East,App,WH-KOL,KN-BS-0017,Books & Stationery,Wrong item delivered,Resaleable,179.10
+RT000809,2025-11-15,KNE251100004,2025-11-01,East,App,WH-KOL,KN-FA-0011,Fashion,Size/fit issue,Opened,1169.10
+RT000810,2025-11-15,KNS251100013,2025-11-01,South,App,WH-BLR,KN-FA-0015,Fashion,Size/fit issue,Resaleable,2384.10
+RT000811,2025-11-15,KNS251100019,2025-11-01,South,App,WH-BLR,KN-FA-0020,Fashion,Size/fit issue,Resaleable,854.10
+RT000812,2025-11-15,KNS251100028,2025-11-01,South,Website,WH-BLR,KN-SF-0011,Sports & Fitness,Quality not as expected,Opened,6694.65
+RT000813,2025-11-15,KNE251100013,2025-11-01,East,App,WH-KOL,KN-FA-0016,Fashion,Damaged in transit,Damaged,5413.10
+RT000814,2025-11-15,KNN251100043,2025-11-01,North,App,WH-DEL,KN-HK-0012,Home & Kitchen,Damaged in transit,Damaged,1399.00
+RT000815,2025-11-15,KNW251100069,2025-11-01,West,Website,WH-MUM,KN-SF-0028,Sports & Fitness,Changed mind,Opened,2198.00
+RT000816,2025-11-15,KNN251100056,2025-11-01,North,Website,WH-DEL,KN-FA-0029,Fashion,Size/fit issue,Resaleable,1499.00
+RT000817,2025-11-15,KNW251100103,2025-11-01,West,Website,WH-MUM,KN-FA-0008,Fashion,Size/fit issue,Opened,1186.55
+RT000818,2025-11-15,KNS251100147,2025-11-01,South,App,WH-BLR,KN-FA-0018,Fashion,Size/fit issue,Opened,3499.00
+RT000819,2025-11-16,KNE251100008,2025-11-01,East,Website,WH-KOL,KN-FA-0004,Fashion,Quality not as expected,Resaleable,359.10
+RT000820,2025-11-16,KNE251100027,2025-11-01,East,App,WH-KOL,KN-GR-0021,Grocery & Gourmet,Quality not as expected,Opened,5664.60
+RT000821,2025-11-16,KNN251100036,2025-11-01,North,Website,WH-DEL,KN-FA-0003,Fashion,Size/fit issue,Resaleable,1347.30
+RT000822,2025-11-16,KNS251100056,2025-11-01,South,App,WH-BLR,KN-HK-0006,Home & Kitchen,Quality not as expected,Resaleable,1869.15
+RT000823,2025-11-16,KNS251100058,2025-11-01,South,App,WH-BLR,KN-EL-0024,Electronics,Late delivery,Resaleable,299.00
+RT000824,2025-11-16,KNW251100107,2025-11-01,West,Website,WH-MUM,KN-EL-0027,Electronics,Quality not as expected,Resaleable,4299.00
+RT000825,2025-11-16,KNS251100096,2025-11-01,South,App,WH-BLR,KN-FA-0015,Fashion,Size/fit issue,Opened,5298.00
+RT000826,2025-11-17,KNE251100021,2025-11-01,East,Website,WH-KOL,KN-HK-0012,Home & Kitchen,Wrong item delivered,Resaleable,1329.00
+RT000827,2025-11-17,KNE251100039,2025-11-01,East,Website,WH-KOL,KN-FA-0015,Fashion,Size/fit issue,Opened,2516.55
+RT000828,2025-11-17,KNE251100058,2025-11-01,East,App,WH-KOL,KN-EL-0014,Electronics,Changed mind,Resaleable,2699.00
+RT000829,2025-11-17,KNW251100149,2025-11-01,West,App,WH-MUM,KN-EL-0016,Electronics,Changed mind,Damaged,2849.00
+RT000830,2025-11-18,KNE251100018,2025-11-01,East,App,WH-KOL,KN-TB-0022,Toys & Baby,Wrong item delivered,Resaleable,1987.00
+RT000831,2025-11-18,KNS251100050,2025-11-01,South,Website,WH-BLR,KN-HK-0013,Home & Kitchen,Damaged in transit,Damaged,1169.10
+RT000832,2025-11-18,KNW251100158,2025-11-01,West,Website,WH-MUM,KN-EL-0025,Electronics,Quality not as expected,Opened,1599.00
+RT000833,2025-11-18,KNN251100105,2025-11-01,North,App,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT000834,2025-11-18,KNE251100083,2025-11-01,East,App,WH-KOL,KN-SF-0012,Sports & Fitness,Quality not as expected,Resaleable,593.30
+RT000835,2025-11-19,KNN251100042,2025-11-01,North,Website,WH-DEL,KN-FA-0019,Fashion,Damaged in transit,Damaged,2099.00
+RT000836,2025-11-19,KNW251100073,2025-11-01,West,Website,WH-MUM,KN-EL-0007,Electronics,Quality not as expected,Resaleable,1214.10
+RT000837,2025-11-19,KNS251100085,2025-11-01,South,Website,WH-BLR,KN-FA-0029,Fashion,Quality not as expected,Resaleable,712.02
+RT000838,2025-11-19,KNW251100213,2025-11-01,West,App,WH-MUM,KN-FA-0026,Fashion,Quality not as expected,Resaleable,1571.65
+RT000839,2025-11-20,KNE251100054,2025-11-01,East,App,WH-KOL,KN-EL-0002,Electronics,Quality not as expected,Resaleable,18401.65
+RT000840,2025-11-20,KNN251100072,2025-11-01,North,App,WH-DEL,KN-FA-0011,Fashion,Quality not as expected,Resaleable,1169.10
+RT000841,2025-11-20,KNW251100203,2025-11-01,West,App,WH-MUM,KN-FA-0018,Fashion,Damaged in transit,Damaged,3499.00
+RT000842,2025-11-21,KNE251100019,2025-11-01,East,Website,WH-KOL,KN-FA-0017,Fashion,Size/fit issue,Opened,1099.00
+RT000843,2025-11-21,KNW251100132,2025-11-01,West,Website,WH-MUM,KN-BS-0030,Books & Stationery,Changed mind,Opened,199.00
+RT000844,2025-11-21,KNW251100137,2025-11-01,West,App,WH-MUM,KN-EL-0019,Electronics,Wrong item delivered,Resaleable,899.00
+RT000845,2025-11-21,KNW251100150,2025-11-01,West,Website,WH-MUM,KN-FA-0002,Fashion,Damaged in transit,Damaged,1199.20
+RT000846,2025-11-21,KNE251100084,2025-11-01,East,Website,WH-KOL,KN-FA-0023,Fashion,Size/fit issue,Resaleable,1559.20
+RT000847,2025-11-21,KNS251100170,2025-11-01,South,App,WH-BLR,KN-EL-0003,Electronics,Damaged in transit,Damaged,20449.00
+RT000848,2025-11-22,KNW251100147,2025-11-01,West,Website,WH-MUM,KN-TB-0021,Toys & Baby,Quality not as expected,Resaleable,878.00
+RT000849,2025-11-22,KNW251100163,2025-11-01,West,Website,WH-MUM,KN-FA-0012,Fashion,Damaged in transit,Damaged,2634.15
+RT000850,2025-11-22,KNW251100199,2025-11-01,West,App,WH-MUM,KN-SF-0006,Sports & Fitness,Damaged in transit,Damaged,664.05
+RT000851,2025-11-22,KNS251100165,2025-11-01,South,App,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Resaleable,6698.00
+RT000852,2025-11-23,KNN251100080,2025-11-01,North,Website,WH-DEL,KN-SF-0029,Sports & Fitness,Damaged in transit,Damaged,1098.00
+RT000853,2025-11-23,KNE251100086,2025-11-01,East,App,WH-KOL,KN-HK-0007,Home & Kitchen,Changed mind,Resaleable,1889.10
+RT000854,2025-11-23,KNW251100236,2025-11-01,West,Website,WH-MUM,KN-FA-0007,Fashion,Size/fit issue,Opened,2022.00
+RT000855,2025-11-23,KNE251100097,2025-11-01,East,App,WH-KOL,KN-EL-0004,Electronics,Damaged in transit,Damaged,36398.00
+RT000856,2025-11-23,KNN251100165,2025-11-01,North,Website,WH-DEL,KN-TB-0029,Toys & Baby,Quality not as expected,Opened,269.00
+RT000857,2025-11-23,KNS251100235,2025-11-01,South,App,WH-BLR,KN-HK-0013,Home & Kitchen,Changed mind,Resaleable,1299.00
+RT000858,2025-11-24,KNS251100097,2025-11-01,South,Website,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT000859,2025-11-24,KNS251100164,2025-11-01,South,App,WH-BLR,KN-FA-0023,Fashion,Changed mind,Resaleable,3898.00
+RT000860,2025-11-24,KNS251100165,2025-11-01,South,App,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT000861,2025-11-24,KNN251100204,2025-11-01,North,Website,WH-DEL,KN-EL-0020,Electronics,Wrong item delivered,Resaleable,349.00
+RT000862,2025-11-25,KNS251100210,2025-11-01,South,Website,WH-BLR,KN-TB-0010,Toys & Baby,Damaged in transit,Damaged,3228.10
+RT000863,2025-11-16,KNW251100265,2025-11-01,West,Website,WH-MUM,KN-TB-0013,Toys & Baby,Damaged in transit,Damaged,349.00
+RT000864,2025-11-25,KNS251100270,2025-11-01,South,App,WH-BLR,KN-EL-0027,Electronics,Damaged in transit,Damaged,7738.20
+RT000865,2025-11-25,KNW251100328,2025-11-01,West,App,WH-MUM,KN-EL-0010,Electronics,Quality not as expected,Opened,1799.10
+RT000866,2025-11-25,KNW251100330,2025-11-01,West,Website,WH-MUM,KN-TB-0012,Toys & Baby,Damaged in transit,Damaged,849.15
+RT000867,2025-11-25,KNW251100349,2025-11-01,West,App,WH-MUM,KN-BP-0006,Beauty & Personal Care,Damaged in transit,Damaged,474.05
+RT000868,2025-11-26,KNW251100205,2025-11-01,West,App,WH-MUM,KN-FA-0006,Fashion,Size/fit issue,Damaged,1169.10
+RT000869,2025-11-26,KNS251100170,2025-11-01,South,App,WH-BLR,KN-FA-0004,Fashion,Size/fit issue,Damaged,339.00
+RT000870,2025-11-26,KNS251100176,2025-11-01,South,App,WH-BLR,KN-EL-0030,Electronics,Changed mind,Resaleable,1529.15
+RT000871,2025-11-26,KNW251100223,2025-11-01,West,App,WH-MUM,KN-FA-0027,Fashion,Quality not as expected,Opened,1249.00
+RT000872,2025-11-26,KNS251100216,2025-11-01,South,Website,WH-BLR,KN-FA-0009,Fashion,Quality not as expected,Damaged,3349.00
+RT000873,2025-11-26,KNN251100181,2025-11-01,North,Website,WH-DEL,KN-FA-0004,Fashion,Wrong item delivered,Opened,1017.45
+RT000874,2025-11-26,KNS251100243,2025-11-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Size/fit issue,Resaleable,1422.15
+RT000875,2025-11-26,KNE251100115,2025-11-01,East,Website,WH-KOL,KN-FA-0029,Fashion,Changed mind,Resaleable,1499.00
+RT000876,2025-11-27,KNW251100217,2025-11-01,West,App,WH-MUM,KN-FA-0026,Fashion,Wrong item delivered,Resaleable,1664.10
+RT000877,2025-11-27,KNS251100223,2025-11-01,South,Website,WH-BLR,KN-EL-0023,Electronics,Late delivery,Resaleable,799.00
+RT000878,2025-11-27,KNW251100288,2025-11-01,West,Website,WH-MUM,KN-EL-0025,Electronics,Quality not as expected,Resaleable,1999.00
+RT000879,2025-11-27,KNW251100293,2025-11-01,West,App,WH-MUM,KN-FA-0027,Fashion,Changed mind,Resaleable,1249.00
+RT000880,2025-11-28,KNN251100186,2025-11-01,North,Website,WH-DEL,KN-FA-0008,Fashion,Size/fit issue,Resaleable,1249.00
+RT000881,2025-11-28,KNW251100315,2025-11-01,West,App,WH-MUM,KN-BS-0026,Books & Stationery,Damaged in transit,Damaged,799.00
+RT000882,2025-11-28,KNS251100287,2025-11-01,South,App,WH-BLR,KN-FA-0027,Fashion,Wrong item delivered,Resaleable,1249.00
+RT000883,2025-11-29,KNW251100237,2025-11-01,West,App,WH-MUM,KN-TB-0014,Toys & Baby,Changed mind,Resaleable,359.10
+RT000884,2025-11-29,KNS251100216,2025-11-01,South,Website,WH-BLR,KN-SF-0022,Sports & Fitness,Changed mind,Opened,1699.00
+RT000885,2025-11-29,KNS251100222,2025-11-01,South,App,WH-BLR,KN-FA-0010,Fashion,Changed mind,Resaleable,3228.10
+RT000886,2025-11-29,KNN251100178,2025-11-01,North,App,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,2998.00
+RT000887,2025-11-29,KNW251100363,2025-11-01,West,App,WH-MUM,KN-HK-0014,Home & Kitchen,Wrong item delivered,Resaleable,899.00
+RT000888,2025-11-30,KNE251100104,2025-11-01,East,Website,WH-KOL,KN-HK-0024,Home & Kitchen,Damaged in transit,Damaged,2384.00
+RT000889,2025-11-30,KNN251100180,2025-11-01,North,App,WH-DEL,KN-FA-0015,Fashion,Quality not as expected,Opened,1324.50
+RT000890,2025-11-30,KNS251100248,2025-11-01,South,App,WH-BLR,KN-FA-0002,Fashion,Quality not as expected,Resaleable,750.00
+RT000891,2025-11-30,KNS251100252,2025-11-01,South,App,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT000892,2025-11-30,KNN251100203,2025-11-01,North,App,WH-DEL,KN-EL-0024,Electronics,Changed mind,Resaleable,254.15
+RT000893,2025-11-30,KNS251100313,2025-11-01,South,App,WH-BLR,KN-FA-0026,Fashion,Quality not as expected,Resaleable,1757.00
+RT000894,2025-11-30,KNW251100385,2025-11-01,West,Website,WH-MUM,KN-EL-0015,Electronics,Late delivery,Resaleable,2499.00
+RT000895,2025-12-01,KNE251100097,2025-11-01,East,App,WH-KOL,KN-FA-0021,Fashion,Size/fit issue,Resaleable,599.00
+RT000896,2025-12-01,KNS251100216,2025-11-01,South,Website,WH-BLR,KN-FA-0029,Fashion,Damaged in transit,Damaged,1424.00
+RT000897,2025-12-01,KNW251100268,2025-11-01,West,App,WH-MUM,KN-FA-0001,Fashion,Size/fit issue,Resaleable,699.00
+RT000898,2025-12-01,KNW251100269,2025-11-01,West,App,WH-MUM,KN-TB-0021,Toys & Baby,Quality not as expected,Resaleable,274.00
+RT000899,2025-12-01,KNE251100113,2025-11-01,East,App,WH-KOL,KN-SF-0028,Sports & Fitness,Damaged in transit,Damaged,989.10
+RT000900,2025-12-01,KNN251100227,2025-11-01,North,App,WH-DEL,KN-EL-0020,Electronics,Late delivery,Resaleable,314.00
+RT000901,2025-12-02,KNE251100146,2025-11-01,East,App,WH-KOL,KN-EL-0023,Electronics,Damaged in transit,Damaged,759.05
+RT000902,2025-12-02,KNE251100149,2025-11-01,East,App,WH-KOL,KN-EL-0024,Electronics,Changed mind,Resaleable,299.00
+RT000903,2025-12-02,KNS251100331,2025-11-01,South,Website,WH-BLR,KN-FA-0004,Fashion,Quality not as expected,Opened,399.00
+RT000904,2025-12-02,KNW251100414,2025-11-01,West,App,WH-MUM,KN-FA-0012,Fashion,Size/fit issue,Resaleable,3099.00
+RT000905,2025-12-03,KNS251100270,2025-11-01,South,App,WH-BLR,KN-EL-0016,Electronics,Late delivery,Resaleable,2706.55
+RT000906,2025-12-03,KNW251100322,2025-11-01,West,App,WH-MUM,KN-FA-0007,Fashion,Size/fit issue,Damaged,749.00
+RT000907,2025-12-04,KNS251100248,2025-11-01,South,App,WH-BLR,KN-EL-0024,Electronics,Damaged in transit,Damaged,598.00
+RT000908,2025-12-04,KNW251100355,2025-11-01,West,Website,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Opened,3014.00
+RT000909,2025-12-04,KNE251100156,2025-11-01,East,App,WH-KOL,KN-FA-0001,Fashion,Quality not as expected,Resaleable,559.00
+RT000910,2025-12-04,KNE251100168,2025-11-01,East,App,WH-KOL,KN-FA-0020,Fashion,Size/fit issue,Resaleable,949.00
+RT000911,2025-12-04,KNS251100392,2025-11-01,South,App,WH-BLR,KN-FA-0027,Fashion,Changed mind,Resaleable,1998.40
+RT000912,2025-12-04,KNS251100397,2025-11-01,South,App,WH-BLR,KN-FA-0011,Fashion,Changed mind,Resaleable,2338.20
+RT000913,2025-12-05,KNW251100343,2025-11-01,West,App,WH-MUM,KN-EL-0021,Electronics,Quality not as expected,Damaged,339.15
+RT000914,2025-12-05,KNW251100347,2025-11-01,West,App,WH-MUM,KN-FA-0027,Fashion,Changed mind,Resaleable,2248.20
+RT000915,2025-12-05,KNE251100148,2025-11-01,East,App,WH-KOL,KN-EL-0023,Electronics,Changed mind,Resaleable,759.05
+RT000916,2025-12-05,KNS251100324,2025-11-01,South,Website,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Opened,1349.10
+RT000917,2025-12-05,KNE251100168,2025-11-01,East,App,WH-KOL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3014.10
+RT000918,2025-12-05,KNW251100436,2025-11-01,West,App,WH-MUM,KN-GR-0001,Grocery & Gourmet,Quality not as expected,Resaleable,249.00
+RT000919,2025-12-05,KNE251100176,2025-11-01,East,App,WH-KOL,KN-FA-0002,Fashion,Size/fit issue,Opened,1499.00
+RT000920,2025-12-05,KNW251100452,2025-11-01,West,App,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3014.10
+RT000921,2025-12-06,KNE251100118,2025-11-01,East,Website,WH-KOL,KN-EL-0016,Electronics,Damaged in transit,Damaged,2849.00
+RT000922,2025-12-06,KNS251100318,2025-11-01,South,App,WH-BLR,KN-EL-0020,Electronics,Wrong item delivered,Resaleable,698.00
+RT000923,2025-12-06,KNW251100426,2025-11-01,West,Website,WH-MUM,KN-EL-0018,Electronics,Quality not as expected,Resaleable,2759.20
+RT000924,2025-12-06,KNW251200031,2025-12-01,West,App,WH-MUM,KN-FA-0019,Fashion,Damaged in transit,Damaged,3988.10
+RT000925,2025-12-07,KNW251100389,2025-11-01,West,Website,WH-MUM,KN-FA-0001,Fashion,Size/fit issue,Opened,629.10
+RT000926,2025-12-07,KNN251100258,2025-11-01,North,App,WH-DEL,KN-EL-0013,Electronics,Changed mind,Opened,4796.55
+RT000927,2025-12-07,KNW251100451,2025-11-01,West,Website,WH-MUM,KN-FA-0002,Fashion,Size/fit issue,Opened,1349.00
+RT000928,2025-12-07,KNN251100291,2025-11-01,North,App,WH-DEL,KN-EL-0025,Electronics,Quality not as expected,Opened,3998.00
+RT000929,2025-12-07,KNN251100303,2025-11-01,North,Website,WH-DEL,KN-EL-0011,Electronics,Quality not as expected,Resaleable,1099.00
+RT000930,2025-12-07,KNW251200010,2025-12-01,West,Website,WH-MUM,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2634.15
+RT000931,2025-12-07,KNW251200029,2025-12-01,West,App,WH-MUM,KN-HK-0006,Home & Kitchen,Changed mind,Opened,2199.00
+RT000932,2025-12-08,KNE251100140,2025-11-01,East,Website,WH-KOL,KN-FA-0012,Fashion,Size/fit issue,Opened,2944.05
+RT000933,2025-12-08,KNW251100458,2025-11-01,West,Website,WH-MUM,KN-FA-0028,Fashion,Size/fit issue,Opened,1484.10
+RT000934,2025-12-08,KNN251100298,2025-11-01,North,App,WH-DEL,KN-FA-0001,Fashion,Wrong item delivered,Resaleable,699.00
+RT000935,2025-12-09,KNE251100147,2025-11-01,East,Website,WH-KOL,KN-FA-0023,Fashion,Size/fit issue,Resaleable,1949.00
+RT000936,2025-12-09,KNE251100164,2025-11-01,East,Website,WH-KOL,KN-FA-0030,Fashion,Changed mind,Resaleable,449.10
+RT000937,2025-12-09,KNW251100433,2025-11-01,West,Website,WH-MUM,KN-BP-0006,Beauty & Personal Care,Damaged in transit,Damaged,449.10
+RT000938,2025-12-09,KNW251100485,2025-11-01,West,Website,WH-MUM,KN-HK-0012,Home & Kitchen,Quality not as expected,Resaleable,1399.00
+RT000939,2025-12-10,KNN251100241,2025-11-01,North,Website,WH-DEL,KN-HK-0022,Home & Kitchen,Wrong item delivered,Opened,1399.95
+RT000940,2025-12-10,KNS251200041,2025-12-01,South,Website,WH-BLR,KN-EL-0026,Electronics,Damaged in transit,Damaged,3799.00
+RT000941,2025-12-11,KNS251100340,2025-11-01,South,Website,WH-BLR,KN-EL-0015,Electronics,Damaged in transit,Damaged,2249.10
+RT000942,2025-12-11,KNE251100198,2025-11-01,East,App,WH-KOL,KN-SF-0019,Sports & Fitness,Quality not as expected,Opened,2397.00
+RT000943,2025-12-11,KNW251100484,2025-11-01,West,App,WH-MUM,KN-FA-0009,Fashion,Damaged in transit,Damaged,3014.10
+RT000944,2025-12-11,KNN251200002,2025-12-01,North,Website,WH-DEL,KN-FA-0029,Fashion,Size/fit issue,Resaleable,1499.00
+RT000945,2025-12-11,KNW251200027,2025-12-01,West,App,WH-MUM,KN-EL-0025,Electronics,Quality not as expected,Resaleable,1999.00
+RT000946,2025-12-11,KNN251200022,2025-12-01,North,App,WH-DEL,KN-FA-0009,Fashion,Quality not as expected,Opened,2679.00
+RT000947,2025-12-11,KNE251200031,2025-12-01,East,Website,WH-KOL,KN-GR-0025,Grocery & Gourmet,Quality not as expected,Damaged,1078.20
+RT000948,2025-12-12,KNE251100192,2025-11-01,East,Website,WH-KOL,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT000949,2025-12-12,KNN251100298,2025-11-01,North,App,WH-DEL,KN-BP-0028,Beauty & Personal Care,Damaged in transit,Damaged,179.10
+RT000950,2025-12-12,KNW251200064,2025-12-01,West,Website,WH-MUM,KN-HK-0028,Home & Kitchen,Quality not as expected,Opened,199.00
+RT000951,2025-12-12,KNS251200111,2025-12-01,South,Website,WH-BLR,KN-HK-0010,Home & Kitchen,Damaged in transit,Damaged,8849.00
+RT000952,2025-12-13,KNS251100352,2025-11-01,South,App,WH-BLR,KN-HK-0022,Home & Kitchen,Late delivery,Resaleable,933.30
+RT000953,2025-12-13,KNN251100295,2025-11-01,North,App,WH-DEL,KN-TB-0001,Toys & Baby,Changed mind,Resaleable,806.65
+RT000954,2025-12-13,KNS251100394,2025-11-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Wrong item delivered,Resaleable,499.00
+RT000955,2025-12-13,KNN251200017,2025-12-01,North,Website,WH-DEL,KN-HK-0010,Home & Kitchen,Damaged in transit,Damaged,8849.00
+RT000956,2025-12-13,KNN251200033,2025-12-01,North,App,WH-DEL,KN-FA-0007,Fashion,Size/fit issue,Resaleable,599.00
+RT000957,2025-12-13,KNN251200041,2025-12-01,North,App,WH-DEL,KN-HK-0007,Home & Kitchen,Changed mind,Resaleable,1784.15
+RT000958,2025-12-13,KNW251200087,2025-12-01,West,Website,WH-MUM,KN-FA-0002,Fashion,Wrong item delivered,Resaleable,1349.10
+RT000959,2025-12-14,KNW251200012,2025-12-01,West,App,WH-MUM,KN-EL-0024,Electronics,Quality not as expected,Resaleable,142.00
+RT000960,2025-12-14,KNS251200021,2025-12-01,South,App,WH-BLR,KN-FA-0001,Fashion,Size/fit issue,Resaleable,1188.30
+RT000961,2025-12-14,KNS251200043,2025-12-01,South,Website,WH-BLR,KN-EL-0029,Electronics,Quality not as expected,Opened,3611.65
+RT000962,2025-12-14,KNE251200024,2025-12-01,East,Website,WH-KOL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT000963,2025-12-14,KNE251200026,2025-12-01,East,Website,WH-KOL,KN-FA-0010,Fashion,Changed mind,Resaleable,1614.05
+RT000964,2025-12-14,KNW251200072,2025-12-01,West,App,WH-MUM,KN-EL-0008,Electronics,Changed mind,Damaged,1099.00
+RT000965,2025-12-14,KNW251200073,2025-12-01,West,App,WH-MUM,KN-EL-0015,Electronics,Quality not as expected,Resaleable,2374.05
+RT000966,2025-12-15,KNN251200026,2025-12-01,North,App,WH-DEL,KN-FA-0023,Fashion,Changed mind,Resaleable,3508.20
+RT000967,2025-12-15,KNE251200034,2025-12-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Damaged in transit,Damaged,1499.00
+RT000968,2025-12-15,KNW251200104,2025-12-01,West,App,WH-MUM,KN-FA-0002,Fashion,Changed mind,Opened,1499.00
+RT000969,2025-12-15,KNW251200116,2025-12-01,West,App,WH-MUM,KN-HK-0029,Home & Kitchen,Damaged in transit,Damaged,1146.65
+RT000970,2025-12-15,KNN251200095,2025-12-01,North,App,WH-DEL,KN-FA-0020,Fashion,Size/fit issue,Opened,1708.00
+RT000971,2025-12-16,KNS251200043,2025-12-01,South,Website,WH-BLR,KN-BS-0013,Books & Stationery,Changed mind,Opened,399.00
+RT000972,2025-12-16,KNE251200053,2025-12-01,East,App,WH-KOL,KN-SF-0003,Sports & Fitness,Damaged in transit,Damaged,1849.00
+RT000973,2025-12-17,KNW251200030,2025-12-01,West,App,WH-MUM,KN-FA-0026,Fashion,Size/fit issue,Opened,1849.00
+RT000974,2025-12-17,KNS251200089,2025-12-01,South,Website,WH-BLR,KN-FA-0014,Fashion,Size/fit issue,Opened,2231.55
+RT000975,2025-12-17,KNW251200094,2025-12-01,West,Website,WH-MUM,KN-FA-0023,Fashion,Quality not as expected,Resaleable,1852.00
+RT000976,2025-12-18,KNN251200066,2025-12-01,North,Website,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT000977,2025-12-18,KNN251200067,2025-12-01,North,Website,WH-DEL,KN-FA-0018,Fashion,Size/fit issue,Resaleable,6998.00
+RT000978,2025-12-01,KNS251200047,2025-12-01,South,App,WH-BLR,KN-FA-0015,Fashion,Size/fit issue,Opened,2384.10
+RT000979,2025-12-19,KNS251200081,2025-12-01,South,Website,WH-BLR,KN-BP-0024,Beauty & Personal Care,Changed mind,Opened,1347.00
+RT000980,2025-12-19,KNW251200099,2025-12-01,West,Website,WH-MUM,KN-FA-0023,Fashion,Size/fit issue,Opened,1754.10
+RT000981,2025-12-19,KNS251200109,2025-12-01,South,App,WH-BLR,KN-EL-0021,Electronics,Quality not as expected,Resaleable,359.00
+RT000982,2025-12-19,KNS251200122,2025-12-01,South,App,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Opened,1061.65
+RT000983,2025-12-19,KNS251200136,2025-12-01,South,App,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Resaleable,2848.10
+RT000984,2025-12-19,KNW251200146,2025-12-01,West,App,WH-MUM,KN-EL-0014,Electronics,Wrong item delivered,Resaleable,2699.00
+RT000985,2025-12-19,KNW251200155,2025-12-01,West,App,WH-MUM,KN-EL-0026,Electronics,Quality not as expected,Opened,6458.00
+RT000986,2025-12-19,KNS251200168,2025-12-01,South,App,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1499.00
+RT000987,2025-12-20,KNS251200091,2025-12-01,South,App,WH-BLR,KN-SF-0004,Sports & Fitness,Changed mind,Resaleable,2517.60
+RT000988,2025-12-20,KNN251200095,2025-12-01,North,App,WH-DEL,KN-FA-0007,Fashion,Size/fit issue,Resaleable,712.00
+RT000989,2025-12-20,KNN251200097,2025-12-01,North,Website,WH-DEL,KN-FA-0002,Fashion,Damaged in transit,Damaged,1274.15
+RT000990,2025-12-20,KNS251200144,2025-12-01,South,App,WH-BLR,KN-FA-0005,Fashion,Size/fit issue,Resaleable,474.05
+RT000991,2025-12-21,KNE251200037,2025-12-01,East,App,WH-KOL,KN-FA-0019,Fashion,Changed mind,Resaleable,3988.10
+RT000992,2025-12-21,KNE251200049,2025-12-01,East,App,WH-KOL,KN-FA-0016,Fashion,Size/fit issue,Resaleable,2849.00
+RT000993,2025-12-22,KNN251200124,2025-12-01,North,Website,WH-DEL,KN-FA-0030,Fashion,Size/fit issue,Opened,449.10
+RT000994,2025-12-22,KNE251200107,2025-12-01,East,Website,WH-KOL,KN-FA-0008,Fashion,Wrong item delivered,Resaleable,1186.55
+RT000995,2025-12-22,KNS251200191,2025-12-01,South,App,WH-BLR,KN-BP-0023,Beauty & Personal Care,Quality not as expected,Opened,1798.00
+RT000996,2025-12-22,KNE251200112,2025-12-01,East,Website,WH-KOL,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,549.00
+RT000997,2025-12-23,KNE251200068,2025-12-01,East,Website,WH-KOL,KN-HK-0022,Home & Kitchen,Changed mind,Resaleable,494.10
+RT000998,2025-12-23,KNE251200071,2025-12-01,East,App,WH-KOL,KN-EL-0007,Electronics,Damaged in transit,Damaged,1349.00
+RT000999,2025-12-23,KNE251200080,2025-12-01,East,App,WH-KOL,KN-FA-0027,Fashion,Size/fit issue,Opened,1249.00
+RT001000,2025-12-23,KNW251200155,2025-12-01,West,App,WH-MUM,KN-FA-0002,Fashion,Damaged in transit,Damaged,1349.10
+RT001001,2025-12-23,KNW251200195,2025-12-01,West,App,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT001002,2025-12-24,KNE251200104,2025-12-01,East,Website,WH-KOL,KN-FA-0011,Fashion,Damaged in transit,Damaged,1234.00
+RT001003,2025-12-25,KNE251200043,2025-12-01,East,App,WH-KOL,KN-FA-0001,Fashion,Quality not as expected,Resaleable,664.05
+RT001004,2025-12-25,KNE251200078,2025-12-01,East,App,WH-KOL,KN-FA-0017,Fashion,Damaged in transit,Damaged,1044.05
+RT001005,2025-12-25,KNW251200155,2025-12-01,West,App,WH-MUM,KN-SF-0003,Sports & Fitness,Damaged in transit,Damaged,1849.00
+RT001006,2025-12-25,KNW251200185,2025-12-01,West,App,WH-MUM,KN-FA-0018,Fashion,Size/fit issue,Opened,3324.05
+RT001007,2025-12-25,KNS251200201,2025-12-01,South,App,WH-BLR,KN-GR-0006,Grocery & Gourmet,Late delivery,Resaleable,549.00
+RT001008,2025-12-25,KNN251200138,2025-12-01,North,App,WH-DEL,KN-FA-0002,Fashion,Quality not as expected,Resaleable,1499.00
+RT001009,2025-12-26,KNE251200075,2025-12-01,East,Website,WH-KOL,KN-EL-0003,Electronics,Damaged in transit,Damaged,18404.10
+RT001010,2025-12-26,KNS251200160,2025-12-01,South,Website,WH-BLR,KN-EL-0010,Electronics,Quality not as expected,Resaleable,999.50
+RT001011,2025-12-26,KNW251200184,2025-12-01,West,App,WH-MUM,KN-FA-0005,Fashion,Size/fit issue,Opened,399.20
+RT001012,2025-12-26,KNS251200181,2025-12-01,South,App,WH-BLR,KN-FA-0019,Fashion,Size/fit issue,Resaleable,1994.05
+RT001013,2025-12-27,KNE251200060,2025-12-01,East,App,WH-KOL,KN-FA-0013,Fashion,Size/fit issue,Resaleable,4049.00
+RT001014,2025-12-27,KNE251200103,2025-12-01,East,Website,WH-KOL,KN-EL-0030,Electronics,Damaged in transit,Damaged,1709.05
+RT001015,2025-12-27,KNE251200116,2025-12-01,East,Website,WH-KOL,KN-FA-0005,Fashion,Size/fit issue,Opened,424.15
+RT001016,2025-12-27,KNN251200158,2025-12-01,North,Website,WH-DEL,KN-FA-0001,Fashion,Size/fit issue,Resaleable,2097.00
+RT001017,2025-12-27,KNW251200225,2025-12-01,West,Website,WH-MUM,KN-FA-0003,Fashion,Changed mind,Damaged,449.10
+RT001018,2025-12-27,KNN251200184,2025-12-01,North,Website,WH-DEL,KN-HK-0017,Home & Kitchen,Quality not as expected,Resaleable,179.10
+RT001019,2025-12-27,KNS251200267,2025-12-01,South,App,WH-BLR,KN-EL-0030,Electronics,Changed mind,Damaged,3418.10
+RT001020,2025-12-28,KNW251200153,2025-12-01,West,App,WH-MUM,KN-FA-0024,Fashion,Size/fit issue,Resaleable,1249.00
+RT001021,2025-12-28,KNW251200199,2025-12-01,West,App,WH-MUM,KN-FA-0019,Fashion,Changed mind,Resaleable,1994.05
+RT001022,2025-12-29,KNS251200300,2025-12-01,South,App,WH-BLR,KN-BP-0030,Beauty & Personal Care,Quality not as expected,Resaleable,1299.00
+RT001023,2025-12-30,KNE251200124,2025-12-01,East,App,WH-KOL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1349.10
+RT001024,2025-12-30,KNS251200251,2025-12-01,South,Website,WH-BLR,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,988.20
+RT001025,2025-12-30,KNW251200254,2025-12-01,West,App,WH-MUM,KN-FA-0015,Fashion,Quality not as expected,Resaleable,3576.15
+RT001026,2025-12-30,KNW251200259,2025-12-01,West,App,WH-MUM,KN-HK-0009,Home & Kitchen,Wrong item delivered,Opened,1444.15
+RT001027,2025-12-30,KNS251200292,2025-12-01,South,App,WH-BLR,KN-FA-0028,Fashion,Quality not as expected,Opened,1649.00
+RT001028,2025-12-31,KNN251200196,2025-12-01,North,Website,WH-DEL,KN-EL-0010,Electronics,Late delivery,Damaged,1999.00
+RT001029,2025-12-31,KNS251200267,2025-12-01,South,App,WH-BLR,KN-FA-0026,Fashion,Size/fit issue,Resaleable,3513.10
+RT001030,2025-12-31,KNW251200282,2025-12-01,West,Website,WH-MUM,KN-FA-0016,Fashion,Changed mind,Opened,8120.00
+RT001031,2025-12-31,KNW251200286,2025-12-01,West,App,WH-MUM,KN-SF-0015,Sports & Fitness,Wrong item delivered,Opened,9198.00
+RT001032,2025-12-31,KNS251200307,2025-12-01,South,App,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Opened,1424.05
+RT001033,2025-12-31,KNE251200182,2025-12-01,East,App,WH-KOL,KN-FA-0005,Fashion,Size/fit issue,Resaleable,1347.30
+RT001034,2025-12-31,KNN251200243,2025-12-01,North,Website,WH-DEL,KN-EL-0021,Electronics,Damaged in transit,Damaged,359.10
+RT001035,2026-01-01,KNE251200111,2025-12-01,East,Website,WH-KOL,KN-FA-0030,Fashion,Damaged in transit,Damaged,449.10
+RT001036,2026-01-01,KNN251200190,2025-12-01,North,Website,WH-DEL,KN-FA-0008,Fashion,Changed mind,Resaleable,1061.65
+RT001037,2026-01-01,KNE251200182,2025-12-01,East,App,WH-KOL,KN-FA-0002,Fashion,Damaged in transit,Damaged,1199.20
+RT001038,2026-01-02,KNS251200285,2025-12-01,South,Website,WH-BLR,KN-FA-0023,Fashion,Changed mind,Resaleable,1754.10
+RT001039,2026-01-02,KNS251200322,2025-12-01,South,App,WH-BLR,KN-FA-0024,Fashion,Size/fit issue,Resaleable,2373.10
+RT001040,2026-01-02,KNN251200279,2025-12-01,North,Website,WH-DEL,KN-FA-0012,Fashion,Quality not as expected,Opened,3099.00
+RT001041,2026-01-02,KNW251200349,2025-12-01,West,App,WH-MUM,KN-BP-0016,Beauty & Personal Care,Changed mind,Damaged,399.20
+RT001042,2026-01-03,KNE251200152,2025-12-01,East,Website,WH-KOL,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1299.00
+RT001043,2026-01-03,KNW251200285,2025-12-01,West,App,WH-MUM,KN-FA-0018,Fashion,Damaged in transit,Damaged,3149.10
+RT001044,2026-01-03,KNW251200321,2025-12-01,West,App,WH-MUM,KN-SF-0028,Sports & Fitness,Late delivery,Resaleable,1978.20
+RT001045,2026-01-04,KNE251200156,2025-12-01,East,Website,WH-KOL,KN-BP-0028,Beauty & Personal Care,Wrong item delivered,Resaleable,398.00
+RT001046,2026-01-05,KNE251200142,2025-12-01,East,Website,WH-KOL,KN-SF-0022,Sports & Fitness,Late delivery,Opened,1529.10
+RT001047,2026-01-05,KNE251200157,2025-12-01,East,App,WH-KOL,KN-FA-0015,Fashion,Damaged in transit,Damaged,2119.20
+RT001048,2026-01-05,KNN251200217,2025-12-01,North,App,WH-DEL,KN-FA-0001,Fashion,Quality not as expected,Resaleable,559.20
+RT001049,2026-01-05,KNS251200312,2025-12-01,South,Website,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1424.05
+RT001050,2026-01-05,KNN251200238,2025-12-01,North,App,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,2998.00
+RT001051,2026-01-05,KNW251200321,2025-12-01,West,App,WH-MUM,KN-EL-0013,Electronics,Wrong item delivered,Resaleable,4544.10
+RT001052,2026-01-05,KNS260100008,2026-01-01,South,App,WH-BLR,KN-HK-0012,Home & Kitchen,Damaged in transit,Damaged,1399.00
+RT001053,2026-01-06,KNE251200163,2025-12-01,East,Website,WH-KOL,KN-FA-0027,Fashion,Changed mind,Opened,3747.00
+RT001054,2026-01-06,KNN251200219,2025-12-01,North,App,WH-DEL,KN-FA-0006,Fashion,Size/fit issue,Opened,2598.00
+RT001055,2026-01-07,KNN251200222,2025-12-01,North,App,WH-DEL,KN-FA-0009,Fashion,Changed mind,Opened,3014.10
+RT001056,2026-01-07,KNS260100001,2026-01-01,South,App,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Resaleable,1499.00
+RT001057,2026-01-07,KNS260100019,2026-01-01,South,App,WH-BLR,KN-FA-0007,Fashion,Quality not as expected,Resaleable,674.10
+RT001058,2026-01-07,KNS260100035,2026-01-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Size/fit issue,Resaleable,499.00
+RT001059,2026-01-08,KNS251200296,2025-12-01,South,Website,WH-BLR,KN-HK-0030,Home & Kitchen,Damaged in transit,Damaged,494.10
+RT001060,2026-01-08,KNN251200288,2025-12-01,North,Website,WH-DEL,KN-FA-0021,Fashion,Size/fit issue,Resaleable,539.10
+RT001061,2026-01-09,KNE251200191,2025-12-01,East,Website,WH-KOL,KN-FA-0001,Fashion,Size/fit issue,Damaged,1398.00
+RT001062,2026-01-09,KNW251200320,2025-12-01,West,Website,WH-MUM,KN-FA-0018,Fashion,Changed mind,Opened,2799.00
+RT001063,2026-01-09,KNW251200324,2025-12-01,West,Website,WH-MUM,KN-FA-0012,Fashion,Quality not as expected,Opened,2944.05
+RT001064,2026-01-09,KNN251200263,2025-12-01,North,Website,WH-DEL,KN-BP-0001,Beauty & Personal Care,Late delivery,Resaleable,249.00
+RT001065,2026-01-09,KNN251200271,2025-12-01,North,Website,WH-DEL,KN-EL-0005,Electronics,Damaged in transit,Damaged,18944.10
+RT001066,2026-01-09,KNN260100044,2026-01-01,North,Website,WH-DEL,KN-FA-0002,Fashion,Quality not as expected,Resaleable,2848.10
+RT001067,2026-01-10,KNN251200286,2025-12-01,North,App,WH-DEL,KN-FA-0023,Fashion,Size/fit issue,Opened,3703.10
+RT001068,2026-01-10,KNE260100006,2026-01-01,East,Website,WH-KOL,KN-FA-0014,Fashion,Damaged in transit,Damaged,1879.20
+RT001069,2026-01-10,KNN260100017,2026-01-01,North,Website,WH-DEL,KN-EL-0018,Electronics,Damaged in transit,Damaged,8794.95
+RT001070,2026-01-11,KNE251200177,2025-12-01,East,Website,WH-KOL,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1249.00
+RT001071,2026-01-11,KNE251200206,2025-12-01,East,App,WH-KOL,KN-FA-0012,Fashion,Size/fit issue,Opened,5578.20
+RT001072,2026-01-11,KNW251200363,2025-12-01,West,Website,WH-MUM,KN-FA-0012,Fashion,Size/fit issue,Resaleable,5578.20
+RT001073,2026-01-11,KNS260100006,2026-01-01,South,Website,WH-BLR,KN-FA-0024,Fashion,Size/fit issue,Resaleable,2498.00
+RT001074,2026-01-11,KNE260100003,2026-01-01,East,Website,WH-KOL,KN-FA-0006,Fashion,Quality not as expected,Resaleable,1104.15
+RT001075,2026-01-11,KNE260100012,2026-01-01,East,Website,WH-KOL,KN-FA-0006,Fashion,Size/fit issue,Resaleable,1299.00
+RT001076,2026-01-12,KNS260100021,2026-01-01,South,Website,WH-BLR,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,494.10
+RT001077,2026-01-13,KNS251200363,2025-12-01,South,Website,WH-BLR,KN-BP-0019,Beauty & Personal Care,Damaged in transit,Damaged,549.00
+RT001078,2026-01-13,KNW251200348,2025-12-01,West,Website,WH-MUM,KN-HK-0004,Home & Kitchen,Changed mind,Resaleable,549.00
+RT001079,2026-01-13,KNE251200221,2025-12-01,East,App,WH-KOL,KN-FA-0021,Fashion,Size/fit issue,Resaleable,569.05
+RT001080,2026-01-13,KNW260100049,2026-01-01,West,Website,WH-MUM,KN-SF-0021,Sports & Fitness,Damaged in transit,Damaged,1168.20
+RT001081,2026-01-13,KNN260100065,2026-01-01,North,App,WH-DEL,KN-FA-0005,Fashion,Size/fit issue,Opened,898.20
+RT001082,2026-01-13,KNS260100154,2026-01-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Quality not as expected,Resaleable,3099.00
+RT001083,2026-01-14,KNE251200206,2025-12-01,East,App,WH-KOL,KN-FA-0012,Fashion,Damaged in transit,Damaged,2789.10
+RT001084,2026-01-14,KNN260100011,2026-01-01,North,App,WH-DEL,KN-FA-0002,Fashion,Changed mind,Opened,1274.15
+RT001085,2026-01-14,KNS260100153,2026-01-01,South,App,WH-BLR,KN-HK-0022,Home & Kitchen,Wrong item delivered,Opened,549.00
+RT001086,2026-01-15,KNE260100013,2026-01-01,East,App,WH-KOL,KN-FA-0017,Fashion,Size/fit issue,Resaleable,2088.00
+RT001087,2026-01-15,KNS260100044,2026-01-01,South,App,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2944.05
+RT001088,2026-01-15,KNW260100047,2026-01-01,West,App,WH-MUM,KN-HK-0017,Home & Kitchen,Quality not as expected,Opened,179.10
+RT001089,2026-01-15,KNE260100055,2026-01-01,East,Website,WH-KOL,KN-BP-0006,Beauty & Personal Care,Quality not as expected,Damaged,499.00
+RT001090,2026-01-15,KNW260100101,2026-01-01,West,App,WH-MUM,KN-FA-0027,Fashion,Size/fit issue,Damaged,1061.65
+RT001091,2026-01-16,KNE251200228,2025-12-01,East,Website,WH-KOL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,8832.15
+RT001092,2026-01-16,KNS260100038,2026-01-01,South,App,WH-BLR,KN-FA-0005,Fashion,Damaged in transit,Damaged,499.00
+RT001093,2026-01-16,KNN260100035,2026-01-01,North,Website,WH-DEL,KN-HK-0013,Home & Kitchen,Quality not as expected,Opened,1299.00
+RT001094,2026-01-16,KNS260100069,2026-01-01,South,Website,WH-BLR,KN-FA-0029,Fashion,Changed mind,Resaleable,1349.10
+RT001095,2026-01-16,KNS260100081,2026-01-01,South,Website,WH-BLR,KN-FA-0001,Fashion,Size/fit issue,Resaleable,629.10
+RT001096,2026-01-16,KNN260100075,2026-01-01,North,App,WH-DEL,KN-FA-0013,Fashion,Size/fit issue,Damaged,3441.65
+RT001097,2026-01-17,KNE260100007,2026-01-01,East,Website,WH-KOL,KN-EL-0020,Electronics,Damaged in transit,Damaged,349.00
+RT001098,2026-01-17,KNW260100052,2026-01-01,West,App,WH-MUM,KN-HK-0022,Home & Kitchen,Changed mind,Opened,521.55
+RT001099,2026-01-18,KNS260100061,2026-01-01,South,Website,WH-BLR,KN-BS-0030,Books & Stationery,Wrong item delivered,Opened,199.00
+RT001100,2026-01-18,KNS260100132,2026-01-01,South,App,WH-BLR,KN-FA-0021,Fashion,Size/fit issue,Resaleable,599.00
+RT001101,2026-01-18,KNE260100076,2026-01-01,East,Website,WH-KOL,KN-FA-0010,Fashion,Size/fit issue,Opened,1359.20
+RT001102,2026-01-18,KNE260100080,2026-01-01,East,App,WH-KOL,KN-FA-0013,Fashion,Size/fit issue,Resaleable,4049.00
+RT001103,2026-01-18,KNN260100109,2026-01-01,North,App,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Opened,2698.20
+RT001104,2026-01-19,KNE260100030,2026-01-01,East,Website,WH-KOL,KN-SF-0001,Sports & Fitness,Changed mind,Opened,4399.00
+RT001105,2026-01-19,KNE260100051,2026-01-01,East,App,WH-KOL,KN-FA-0018,Fashion,Size/fit issue,Resaleable,10497.00
+RT001106,2026-01-19,KNW260100099,2026-01-01,West,Website,WH-MUM,KN-HK-0026,Home & Kitchen,Wrong item delivered,Resaleable,134.10
+RT001107,2026-01-20,KNE260100003,2026-01-01,East,Website,WH-KOL,KN-EL-0026,Electronics,Damaged in transit,Damaged,3229.15
+RT001108,2026-01-20,KNW260100108,2026-01-01,West,Website,WH-MUM,KN-HK-0025,Home & Kitchen,Late delivery,Resaleable,1479.20
+RT001109,2026-01-20,KNW260100110,2026-01-01,West,App,WH-MUM,KN-FA-0003,Fashion,Size/fit issue,Resaleable,499.00
+RT001110,2026-01-20,KNS260100202,2026-01-01,South,App,WH-BLR,KN-FA-0018,Fashion,Size/fit issue,Opened,3149.10
+RT001111,2026-01-21,KNS260100104,2026-01-01,South,App,WH-BLR,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1699.00
+RT001112,2026-01-21,KNW260100127,2026-01-01,West,Website,WH-MUM,KN-FA-0012,Fashion,Size/fit issue,Damaged,2479.20
+RT001113,2026-01-21,KNN260100123,2026-01-01,North,App,WH-DEL,KN-SF-0007,Sports & Fitness,Quality not as expected,Resaleable,1079.10
+RT001114,2026-01-21,KNS260100205,2026-01-01,South,Website,WH-BLR,KN-FA-0007,Fashion,Quality not as expected,Opened,749.00
+RT001115,2026-01-22,KNE260100072,2026-01-01,East,App,WH-KOL,KN-FA-0028,Fashion,Size/fit issue,Damaged,2968.20
+RT001116,2026-01-22,KNN260100147,2026-01-01,North,Website,WH-DEL,KN-FA-0029,Fashion,Size/fit issue,Opened,1499.00
+RT001117,2026-01-22,KNE260100127,2026-01-01,East,App,WH-KOL,KN-FA-0019,Fashion,Size/fit issue,Resaleable,1889.10
+RT001118,2026-01-22,KNW260100196,2026-01-01,West,Website,WH-MUM,KN-BP-0028,Beauty & Personal Care,Damaged in transit,Damaged,199.00
+RT001119,2026-01-23,KNW260100125,2026-01-01,West,Website,WH-MUM,KN-FA-0017,Fashion,Size/fit issue,Damaged,989.10
+RT001120,2026-01-23,KNS260100173,2026-01-01,South,Website,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT001121,2026-01-23,KNE260100098,2026-01-01,East,Website,WH-KOL,KN-FA-0007,Fashion,Size/fit issue,Resaleable,1423.10
+RT001122,2026-01-23,KNN260100149,2026-01-01,North,Website,WH-DEL,KN-HK-0006,Home & Kitchen,Late delivery,Damaged,2089.05
+RT001123,2026-01-24,KNW260100124,2026-01-01,West,Website,WH-MUM,KN-FA-0012,Fashion,Changed mind,Resaleable,6198.00
+RT001124,2026-01-24,KNE260100115,2026-01-01,East,Website,WH-KOL,KN-FA-0016,Fashion,Quality not as expected,Resaleable,4273.50
+RT001125,2026-01-25,KNE260100064,2026-01-01,East,Website,WH-KOL,KN-EL-0013,Electronics,Damaged in transit,Damaged,5049.00
+RT001126,2026-01-25,KNN260100108,2026-01-01,North,Website,WH-DEL,KN-FA-0018,Fashion,Quality not as expected,Resaleable,3499.00
+RT001127,2026-01-25,KNW260100152,2026-01-01,West,App,WH-MUM,KN-FA-0003,Fashion,Size/fit issue,Resaleable,474.05
+RT001128,2026-01-25,KNE260100114,2026-01-01,East,App,WH-KOL,KN-FA-0020,Fashion,Size/fit issue,Resaleable,1898.00
+RT001129,2026-01-25,KNW260100172,2026-01-01,West,Website,WH-MUM,KN-TB-0003,Toys & Baby,Changed mind,Opened,2099.00
+RT001130,2026-01-25,KNE260100119,2026-01-01,East,Website,WH-KOL,KN-FA-0006,Fashion,Size/fit issue,Damaged,1104.15
+RT001131,2026-01-25,KNW260100180,2026-01-01,West,App,WH-MUM,KN-FA-0015,Fashion,Size/fit issue,Resaleable,2649.00
+RT001132,2026-01-25,KNS260100245,2026-01-01,South,App,WH-BLR,KN-FA-0030,Fashion,Changed mind,Damaged,1272.45
+RT001133,2026-01-26,KNN260100127,2026-01-01,North,App,WH-DEL,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1664.10
+RT001134,2026-01-26,KNS260100199,2026-01-01,South,App,WH-BLR,KN-FA-0016,Fashion,Size/fit issue,Resaleable,2564.10
+RT001135,2026-01-26,KNW260100159,2026-01-01,West,Website,WH-MUM,KN-FA-0024,Fashion,Changed mind,Resaleable,1124.10
+RT001136,2026-01-26,KNW260100200,2026-01-01,West,Website,WH-MUM,KN-FA-0001,Fashion,Wrong item delivered,Resaleable,1118.40
+RT001137,2026-01-26,KNS260100292,2026-01-01,South,App,WH-BLR,KN-TB-0005,Toys & Baby,Changed mind,Resaleable,2144.45
+RT001138,2026-01-27,KNE260100099,2026-01-01,East,App,WH-KOL,KN-FA-0029,Fashion,Size/fit issue,Resaleable,1424.05
+RT001139,2026-01-27,KNS260100222,2026-01-01,South,App,WH-BLR,KN-TB-0024,Toys & Baby,Quality not as expected,Opened,1889.00
+RT001140,2026-01-27,KNW260100173,2026-01-01,West,App,WH-MUM,KN-HK-0012,Home & Kitchen,Late delivery,Resaleable,2798.00
+RT001141,2026-01-13,KNS260100230,2026-01-01,South,App,WH-BLR,KN-FA-0024,Fashion,Size/fit issue,Damaged,1124.10
+RT001142,2026-01-27,KNN260100179,2026-01-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,1699.00
+RT001143,2026-01-27,KNS260100281,2026-01-01,South,App,WH-BLR,KN-BS-0007,Books & Stationery,Quality not as expected,Resaleable,898.20
+RT001144,2026-01-27,KNS260100290,2026-01-01,South,App,WH-BLR,KN-FA-0014,Fashion,Damaged in transit,Damaged,2114.10
+RT001145,2026-01-28,KNE260100090,2026-01-01,East,App,WH-KOL,KN-EL-0014,Electronics,Damaged in transit,Damaged,2699.00
+RT001146,2026-01-28,KNS260100190,2026-01-01,South,Website,WH-BLR,KN-FA-0025,Fashion,Size/fit issue,Opened,5397.00
+RT001147,2026-01-28,KNN260100150,2026-01-01,North,Website,WH-DEL,KN-TB-0016,Toys & Baby,Quality not as expected,Resaleable,1851.55
+RT001148,2026-01-28,KNS260100224,2026-01-01,South,App,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3181.55
+RT001149,2026-01-28,KNN260100178,2026-01-01,North,Website,WH-DEL,KN-FA-0011,Fashion,Changed mind,Resaleable,1299.00
+RT001150,2026-01-28,KNS260100250,2026-01-01,South,Website,WH-BLR,KN-EL-0023,Electronics,Quality not as expected,Resaleable,799.00
+RT001151,2026-01-28,KNN260100196,2026-01-01,North,Website,WH-DEL,KN-EL-0028,Electronics,Damaged in transit,Damaged,898.20
+RT001152,2026-01-29,KNN260100159,2026-01-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Size/fit issue,Resaleable,3058.00
+RT001153,2026-01-29,KNE260100124,2026-01-01,East,App,WH-KOL,KN-FA-0018,Fashion,Size/fit issue,Resaleable,3499.00
+RT001154,2026-01-29,KNW260100187,2026-01-01,West,App,WH-MUM,KN-SF-0004,Sports & Fitness,Changed mind,Resaleable,944.10
+RT001155,2026-01-29,KNE260100155,2026-01-01,East,App,WH-KOL,KN-FA-0019,Fashion,Wrong item delivered,Resaleable,1679.20
+RT001156,2026-01-29,KNW260100270,2026-01-01,West,App,WH-MUM,KN-FA-0020,Fashion,Size/fit issue,Opened,569.40
+RT001157,2026-01-29,KNW260100283,2026-01-01,West,Website,WH-MUM,KN-SF-0024,Sports & Fitness,Changed mind,Resaleable,806.65
+RT001158,2026-01-29,KNN260100255,2026-01-01,North,App,WH-DEL,KN-BS-0028,Books & Stationery,Changed mind,Resaleable,594.30
+RT001159,2026-01-30,KNN260100172,2026-01-01,North,Website,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1274.15
+RT001160,2026-01-30,KNW260100189,2026-01-01,West,App,WH-MUM,KN-SF-0003,Sports & Fitness,Wrong item delivered,Resaleable,1849.00
+RT001161,2026-01-30,KNE260100187,2026-01-01,East,Website,WH-KOL,KN-FA-0013,Fashion,Size/fit issue,Opened,3644.10
+RT001162,2026-01-31,KNS260100242,2026-01-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Size/fit issue,Resaleable,399.20
+RT001163,2026-01-31,KNE260100128,2026-01-01,East,App,WH-KOL,KN-FA-0014,Fashion,Damaged in transit,Damaged,3993.00
+RT001164,2026-01-31,KNE260100138,2026-01-01,East,Website,WH-KOL,KN-FA-0025,Fashion,Damaged in transit,Damaged,3598.00
+RT001165,2026-01-31,KNE260100164,2026-01-01,East,Website,WH-KOL,KN-FA-0011,Fashion,Size/fit issue,Opened,2208.30
+RT001166,2026-01-31,KNS260100312,2026-01-01,South,App,WH-BLR,KN-EL-0015,Electronics,Late delivery,Resaleable,4498.20
+RT001167,2026-01-31,KNE260100183,2026-01-01,East,Website,WH-KOL,KN-EL-0011,Electronics,Quality not as expected,Resaleable,769.30
+RT001168,2026-01-31,KNW260100239,2026-01-01,West,App,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Resaleable,2009.40
+RT001169,2026-01-31,KNW260100249,2026-01-01,West,Website,WH-MUM,KN-HK-0012,Home & Kitchen,Damaged in transit,Damaged,1119.20
+RT001170,2026-01-31,KNW260100274,2026-01-01,West,App,WH-MUM,KN-FA-0008,Fashion,Quality not as expected,Resaleable,749.40
+RT001171,2026-02-01,KNE260100123,2026-01-01,East,Website,WH-KOL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,3099.00
+RT001172,2026-02-01,KNE260100160,2026-01-01,East,Website,WH-KOL,KN-BP-0005,Beauty & Personal Care,Damaged in transit,Damaged,721.65
+RT001173,2026-02-01,KNW260100242,2026-01-01,West,Website,WH-MUM,KN-FA-0003,Fashion,Size/fit issue,Opened,449.10
+RT001174,2026-02-01,KNS260100365,2026-01-01,South,App,WH-BLR,KN-FA-0020,Fashion,Size/fit issue,Opened,664.30
+RT001175,2026-02-01,KNS260100383,2026-01-01,South,Website,WH-BLR,KN-FA-0025,Fashion,Changed mind,Damaged,1439.20
+RT001176,2026-02-02,KNE260100183,2026-01-01,East,Website,WH-KOL,KN-SF-0028,Sports & Fitness,Quality not as expected,Resaleable,2967.30
+RT001177,2026-02-02,KNW260100284,2026-01-01,West,App,WH-MUM,KN-FA-0009,Fashion,Size/fit issue,Opened,2679.20
+RT001178,2026-02-02,KNN260100285,2026-01-01,North,App,WH-DEL,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT001179,2026-02-02,KNS260100409,2026-01-01,South,App,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2944.05
+RT001180,2026-02-03,KNE260100126,2026-01-01,East,App,WH-KOL,KN-FA-0027,Fashion,Damaged in transit,Damaged,1061.65
+RT001181,2026-02-03,KNS260100287,2026-01-01,South,Website,WH-BLR,KN-SF-0020,Sports & Fitness,Wrong item delivered,Resaleable,3148.20
+RT001182,2026-02-03,KNS260100409,2026-01-01,South,App,WH-BLR,KN-FA-0002,Fashion,Size/fit issue,Resaleable,1199.20
+RT001183,2026-02-04,KNE260100149,2026-01-01,East,App,WH-KOL,KN-FA-0009,Fashion,Size/fit issue,Opened,3349.00
+RT001184,2026-02-04,KNN260100246,2026-01-01,North,Website,WH-DEL,KN-FA-0011,Fashion,Damaged in transit,Damaged,3507.30
+RT001185,2026-02-04,KNW260100312,2026-01-01,West,Website,WH-MUM,KN-FA-0014,Fashion,Quality not as expected,Damaged,939.60
+RT001186,2026-02-04,KNE260100249,2026-01-01,East,App,WH-KOL,KN-EL-0008,Electronics,Damaged in transit,Damaged,934.00
+RT001187,2026-02-05,KNE260100167,2026-01-01,East,App,WH-KOL,KN-BP-0030,Beauty & Personal Care,Changed mind,Opened,1039.20
+RT001188,2026-02-05,KNE260100249,2026-01-01,East,App,WH-KOL,KN-EL-0013,Electronics,Changed mind,Resaleable,4797.00
+RT001189,2026-02-05,KNN260100312,2026-01-01,North,App,WH-DEL,KN-FA-0001,Fashion,Size/fit issue,Resaleable,629.10
+RT001190,2026-02-05,KNS260100436,2026-01-01,South,App,WH-BLR,KN-EL-0022,Electronics,Quality not as expected,Opened,1019.15
+RT001191,2026-02-05,KNS260200003,2026-02-01,South,App,WH-BLR,KN-FA-0012,Fashion,Quality not as expected,Opened,1394.55
+RT001192,2026-02-06,KNS260100372,2026-01-01,South,Website,WH-BLR,KN-EL-0029,Electronics,Late delivery,Opened,8922.90
+RT001193,2026-02-06,KNS260100386,2026-01-01,South,App,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1039.20
+RT001194,2026-02-06,KNW260100354,2026-01-01,West,Website,WH-MUM,KN-SF-0007,Sports & Fitness,Wrong item delivered,Resaleable,1199.00
+RT001195,2026-02-06,KNW260200026,2026-02-01,West,App,WH-MUM,KN-HK-0005,Home & Kitchen,Late delivery,Opened,599.00
+RT001196,2026-02-07,KNS260100382,2026-01-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2789.10
+RT001197,2026-02-07,KNW260100330,2026-01-01,West,App,WH-MUM,KN-FA-0009,Fashion,Quality not as expected,Resaleable,1674.50
+RT001198,2026-02-07,KNW260100346,2026-01-01,West,Website,WH-MUM,KN-EL-0025,Electronics,Damaged in transit,Damaged,1799.10
+RT001199,2026-02-08,KNE260100181,2026-01-01,East,App,WH-KOL,KN-EL-0026,Electronics,Damaged in transit,Damaged,3419.10
+RT001200,2026-02-08,KNS260100364,2026-01-01,South,App,WH-BLR,KN-FA-0003,Fashion,Size/fit issue,Resaleable,798.40
+RT001201,2026-02-08,KNS260100365,2026-01-01,South,App,WH-BLR,KN-HK-0021,Home & Kitchen,Quality not as expected,Resaleable,1119.20
+RT001202,2026-02-08,KNW260100293,2026-01-01,West,App,WH-MUM,KN-FA-0010,Fashion,Size/fit issue,Opened,1189.30
+RT001203,2026-02-08,KNE260100233,2026-01-01,East,App,WH-KOL,KN-EL-0011,Electronics,Damaged in transit,Damaged,1099.00
+RT001204,2026-02-08,KNN260200012,2026-02-01,North,App,WH-DEL,KN-EL-0013,Electronics,Quality not as expected,Resaleable,5049.00
+RT001205,2026-02-08,KNW260200041,2026-02-01,West,Website,WH-MUM,KN-GR-0018,Grocery & Gourmet,Quality not as expected,Resaleable,199.00
+RT001206,2026-02-09,KNE260100182,2026-01-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Damaged in transit,Damaged,1349.10
+RT001207,2026-02-09,KNE260100228,2026-01-01,East,App,WH-KOL,KN-FA-0001,Fashion,Size/fit issue,Resaleable,1258.20
+RT001208,2026-02-09,KNS260100413,2026-01-01,South,App,WH-BLR,KN-FA-0009,Fashion,Changed mind,Resaleable,10047.00
+RT001209,2026-02-09,KNW260100341,2026-01-01,West,Website,WH-MUM,KN-EL-0024,Electronics,Late delivery,Resaleable,538.20
+RT001210,2026-02-09,KNS260200035,2026-02-01,South,App,WH-BLR,KN-FA-0002,Fashion,Quality not as expected,Opened,1499.00
+RT001211,2026-02-10,KNS260100437,2026-01-01,South,App,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Opened,1299.00
+RT001212,2026-02-10,KNN260100337,2026-01-01,North,App,WH-DEL,KN-EL-0008,Electronics,Wrong item delivered,Opened,1868.30
+RT001213,2026-02-10,KNS260100460,2026-01-01,South,App,WH-BLR,KN-FA-0009,Fashion,Size/fit issue,Resaleable,3349.00
+RT001214,2026-02-10,KNS260100471,2026-01-01,South,App,WH-BLR,KN-GR-0016,Grocery & Gourmet,Quality not as expected,Resaleable,296.65
+RT001215,2026-02-11,KNS260100403,2026-01-01,South,Website,WH-BLR,KN-FA-0026,Fashion,Size/fit issue,Resaleable,1756.55
+RT001216,2026-02-11,KNN260100327,2026-01-01,North,Website,WH-DEL,KN-EL-0030,Electronics,Late delivery,Opened,1709.00
+RT001217,2026-02-11,KNN260200018,2026-02-01,North,Website,WH-DEL,KN-BP-0028,Beauty & Personal Care,Changed mind,Resaleable,318.40
+RT001218,2026-02-11,KNN260200028,2026-02-01,North,App,WH-DEL,KN-SF-0024,Sports & Fitness,Quality not as expected,Opened,474.50
+RT001219,2026-02-11,KNN260200033,2026-02-01,North,Website,WH-DEL,KN-EL-0022,Electronics,Quality not as expected,Resaleable,1918.40
+RT001220,2026-02-12,KNE260100259,2026-01-01,East,App,WH-KOL,KN-FA-0026,Fashion,Wrong item delivered,Damaged,1664.10
+RT001221,2026-02-12,KNW260200048,2026-02-01,West,App,WH-MUM,KN-FA-0006,Fashion,Changed mind,Opened,2468.10
+RT001222,2026-02-13,KNE260200029,2026-02-01,East,Website,WH-KOL,KN-FA-0013,Fashion,Damaged in transit,Damaged,3644.10
+RT001223,2026-02-13,KNN260200028,2026-02-01,North,App,WH-DEL,KN-BP-0006,Beauty & Personal Care,Damaged in transit,Damaged,499.00
+RT001224,2026-02-14,KNE260100265,2026-01-01,East,Website,WH-KOL,KN-FA-0001,Fashion,Quality not as expected,Opened,594.15
+RT001225,2026-02-14,KNE260200014,2026-02-01,East,App,WH-KOL,KN-FA-0028,Fashion,Quality not as expected,Opened,1649.00
+RT001226,2026-02-14,KNE260200022,2026-02-01,East,Website,WH-KOL,KN-FA-0008,Fashion,Damaged in transit,Damaged,1187.00
+RT001227,2026-02-14,KNE260200023,2026-02-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Size/fit issue,Opened,1349.00
+RT001228,2026-02-14,KNN260200016,2026-02-01,North,Website,WH-DEL,KN-FA-0001,Fashion,Size/fit issue,Opened,699.00
+RT001229,2026-02-15,KNS260100448,2026-01-01,South,App,WH-BLR,KN-FA-0015,Fashion,Changed mind,Damaged,2516.55
+RT001230,2026-02-15,KNN260200034,2026-02-01,North,App,WH-DEL,KN-FA-0010,Fashion,Changed mind,Resaleable,1614.05
+RT001231,2026-02-16,KNW260200002,2026-02-01,West,App,WH-MUM,KN-GR-0001,Grocery & Gourmet,Changed mind,Damaged,249.00
+RT001232,2026-02-16,KNS260200006,2026-02-01,South,App,WH-BLR,KN-HK-0022,Home & Kitchen,Changed mind,Resaleable,494.00
+RT001233,2026-02-16,KNS260200032,2026-02-01,South,App,WH-BLR,KN-FA-0012,Fashion,Changed mind,Opened,2944.05
+RT001234,2026-02-16,KNW260200065,2026-02-01,West,App,WH-MUM,KN-FA-0021,Fashion,Size/fit issue,Opened,539.00
+RT001235,2026-02-17,KNE260200044,2026-02-01,East,Website,WH-KOL,KN-EL-0022,Electronics,Late delivery,Resaleable,1918.40
+RT001236,2026-02-18,KNE260200021,2026-02-01,East,Website,WH-KOL,KN-HK-0012,Home & Kitchen,Damaged in transit,Damaged,1189.15
+RT001237,2026-02-18,KNN260200039,2026-02-01,North,Website,WH-DEL,KN-BP-0006,Beauty & Personal Care,Changed mind,Resaleable,499.00
+RT001238,2026-02-18,KNN260200076,2026-02-01,North,Website,WH-DEL,KN-FA-0029,Fashion,Size/fit issue,Opened,1349.10
+RT001239,2026-02-18,KNS260200087,2026-02-01,South,App,WH-BLR,KN-HK-0012,Home & Kitchen,Quality not as expected,Resaleable,594.58
+RT001240,2026-02-19,KNW260200054,2026-02-01,West,App,WH-MUM,KN-HK-0020,Home & Kitchen,Changed mind,Resaleable,1304.10
+RT001241,2026-02-19,KNN260200069,2026-02-01,North,App,WH-DEL,KN-FA-0001,Fashion,Size/fit issue,Resaleable,664.05
+RT001242,2026-02-19,KNS260200090,2026-02-01,South,App,WH-BLR,KN-FA-0013,Fashion,Size/fit issue,Resaleable,8098.00
+RT001243,2026-02-19,KNW260200090,2026-02-01,West,App,WH-MUM,KN-FA-0007,Fashion,Changed mind,Resaleable,749.00
+RT001244,2026-02-19,KNN260200115,2026-02-01,North,Website,WH-DEL,KN-EL-0007,Electronics,Changed mind,Resaleable,1349.00
+RT001245,2026-02-19,KNN260200139,2026-02-01,North,Website,WH-DEL,KN-FA-0025,Fashion,Size/fit issue,Resaleable,1799.00
+RT001246,2026-02-20,KNW260200031,2026-02-01,West,App,WH-MUM,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2944.00
+RT001247,2026-02-20,KNN260200106,2026-02-01,North,Website,WH-DEL,KN-EL-0012,Electronics,Damaged in transit,Damaged,2564.10
+RT001248,2026-02-20,KNS260200121,2026-02-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Quality not as expected,Resaleable,1497.00
+RT001249,2026-02-20,KNS260200127,2026-02-01,South,Website,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Opened,1499.00
+RT001250,2026-02-21,KNN260200100,2026-02-01,North,Website,WH-DEL,KN-FA-0012,Fashion,Quality not as expected,Damaged,3099.00
+RT001251,2026-02-21,KNW260200128,2026-02-01,West,Website,WH-MUM,KN-EL-0013,Electronics,Damaged in transit,Damaged,4544.10
+RT001252,2026-02-22,KNS260200083,2026-02-01,South,Website,WH-BLR,KN-FA-0025,Fashion,Size/fit issue,Resaleable,1799.00
+RT001253,2026-02-22,KNE260200075,2026-02-01,East,Website,WH-KOL,KN-EL-0014,Electronics,Damaged in transit,Damaged,4858.20
+RT001254,2026-02-22,KNN260200114,2026-02-01,North,Website,WH-DEL,KN-FA-0010,Fashion,Quality not as expected,Resaleable,764.55
+RT001255,2026-02-22,KNS260200118,2026-02-01,South,Website,WH-BLR,KN-FA-0003,Fashion,Size/fit issue,Resaleable,499.00
+RT001256,2026-02-22,KNW260200112,2026-02-01,West,App,WH-MUM,KN-HK-0030,Home & Kitchen,Quality not as expected,Opened,466.65
+RT001257,2026-02-22,KNE260200108,2026-02-01,East,App,WH-KOL,KN-TB-0007,Toys & Baby,Quality not as expected,Resaleable,299.00
+RT001258,2026-02-23,KNS260200139,2026-02-01,South,Website,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1249.00
+RT001259,2026-02-23,KNW260200142,2026-02-01,West,App,WH-MUM,KN-BP-0030,Beauty & Personal Care,Changed mind,Damaged,1299.00
+RT001260,2026-02-23,KNE260200116,2026-02-01,East,Website,WH-KOL,KN-EL-0024,Electronics,Damaged in transit,Damaged,762.45
+RT001261,2026-02-24,KNS260200107,2026-02-01,South,App,WH-BLR,KN-FA-0023,Fashion,Damaged in transit,Damaged,1754.10
+RT001262,2026-02-24,KNS260200117,2026-02-01,South,Website,WH-BLR,KN-GR-0007,Grocery & Gourmet,Damaged in transit,Damaged,44.10
+RT001263,2026-02-24,KNW260200153,2026-02-01,West,App,WH-MUM,KN-FA-0025,Fashion,Size/fit issue,Opened,1709.05
+RT001264,2026-02-25,KNE260200052,2026-02-01,East,App,WH-KOL,KN-EL-0002,Electronics,Wrong item delivered,Resaleable,21649.00
+RT001265,2026-02-25,KNS260200163,2026-02-01,South,App,WH-BLR,KN-FA-0005,Fashion,Size/fit issue,Opened,499.00
+RT001266,2026-02-25,KNN260200180,2026-02-01,North,App,WH-DEL,KN-FA-0029,Fashion,Size/fit issue,Opened,1424.05
+RT001267,2026-02-26,KNN260200133,2026-02-01,North,Website,WH-DEL,KN-BS-0009,Books & Stationery,Quality not as expected,Resaleable,509.15
+RT001268,2026-02-26,KNW260200130,2026-02-01,West,Website,WH-MUM,KN-FA-0016,Fashion,Size/fit issue,Resaleable,2849.00
+RT001269,2026-02-26,KNW260200168,2026-02-01,West,Website,WH-MUM,KN-FA-0011,Fashion,Size/fit issue,Resaleable,2468.00
+RT001270,2026-02-26,KNW260200212,2026-02-01,West,App,WH-MUM,KN-FA-0009,Fashion,Quality not as expected,Resaleable,3349.00
+RT001271,2026-02-26,KNN260200206,2026-02-01,North,Website,WH-DEL,KN-EL-0011,Electronics,Late delivery,Opened,3297.00
+RT001272,2026-02-27,KNS260200113,2026-02-01,South,App,WH-BLR,KN-FA-0005,Fashion,Changed mind,Resaleable,449.00
+RT001273,2026-02-27,KNW260200114,2026-02-01,West,Website,WH-MUM,KN-HK-0013,Home & Kitchen,Wrong item delivered,Resaleable,2078.40
+RT001274,2026-02-27,KNW260200143,2026-02-01,West,App,WH-MUM,KN-FA-0005,Fashion,Size/fit issue,Resaleable,449.10
+RT001275,2026-02-27,KNW260200156,2026-02-01,West,Website,WH-MUM,KN-HK-0017,Home & Kitchen,Wrong item delivered,Opened,169.15
+RT001276,2026-02-28,KNW260200138,2026-02-01,West,App,WH-MUM,KN-FA-0024,Fashion,Changed mind,Resaleable,1124.10
+RT001277,2026-02-28,KNE260200129,2026-02-01,East,Website,WH-KOL,KN-FA-0024,Fashion,Size/fit issue,Opened,1061.65
+RT001278,2026-02-28,KNE260200135,2026-02-01,East,Website,WH-KOL,KN-HK-0003,Home & Kitchen,Damaged in transit,Damaged,4798.00
+RT001279,2026-03-01,KNN260200125,2026-02-01,North,Website,WH-DEL,KN-FA-0028,Fashion,Size/fit issue,Opened,3133.10
+RT001280,2026-03-01,KNE260200093,2026-02-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Damaged in transit,Damaged,1424.05
+RT001281,2026-03-01,KNS260200138,2026-02-01,South,App,WH-BLR,KN-SF-0024,Sports & Fitness,Damaged in transit,Damaged,854.10
+RT001282,2026-03-01,KNN260200173,2026-02-01,North,App,WH-DEL,KN-FA-0002,Fashion,Size/fit issue,Damaged,1274.15
+RT001283,2026-03-01,KNW260200192,2026-02-01,West,App,WH-MUM,KN-EL-0020,Electronics,Quality not as expected,Opened,314.10
+RT001284,2026-03-02,KNW260200197,2026-02-01,West,Website,WH-MUM,KN-FA-0015,Fashion,Size/fit issue,Resaleable,2649.00
+RT001285,2026-03-02,KNW260200227,2026-02-01,West,Website,WH-MUM,KN-HK-0001,Home & Kitchen,Quality not as expected,Resaleable,854.10
+RT001286,2026-03-02,KNE260200161,2026-02-01,East,App,WH-KOL,KN-SF-0028,Sports & Fitness,Wrong item delivered,Opened,1099.00
+RT001287,2026-03-04,KNW260200233,2026-02-01,West,App,WH-MUM,KN-FA-0002,Fashion,Quality not as expected,Resaleable,2998.00
+RT001288,2026-03-04,KNE260200154,2026-02-01,East,App,WH-KOL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,3099.00
+RT001289,2026-03-05,KNE260200134,2026-02-01,East,Website,WH-KOL,KN-FA-0015,Fashion,Size/fit issue,Resaleable,4238.40
+RT001290,2026-03-05,KNN260200226,2026-02-01,North,App,WH-DEL,KN-EL-0014,Electronics,Quality not as expected,Damaged,2429.10
+RT001291,2026-03-06,KNN260200170,2026-02-01,North,Website,WH-DEL,KN-GR-0019,Grocery & Gourmet,Quality not as expected,Resaleable,5996.00
+RT001292,2026-03-06,KNS260200223,2026-02-01,South,App,WH-BLR,KN-HK-0022,Home & Kitchen,Wrong item delivered,Damaged,549.00
+RT001293,2026-03-06,KNW260200239,2026-02-01,West,Website,WH-MUM,KN-SF-0004,Sports & Fitness,Changed mind,Opened,996.55
+RT001294,2026-03-06,KNN260200232,2026-02-01,North,Website,WH-DEL,KN-FA-0005,Fashion,Quality not as expected,Opened,474.05
+RT001295,2026-03-07,KNW260200220,2026-02-01,West,App,WH-MUM,KN-TB-0030,Toys & Baby,Quality not as expected,Opened,1329.05
+RT001296,2026-03-07,KNE260200148,2026-02-01,East,App,WH-KOL,KN-FA-0016,Fashion,Quality not as expected,Resaleable,2422.00
+RT001297,2026-03-07,KNS260200272,2026-02-01,South,Website,WH-BLR,KN-FA-0010,Fashion,Quality not as expected,Resaleable,1699.00
+RT001298,2026-03-07,KNN260200248,2026-02-01,North,App,WH-DEL,KN-SF-0027,Sports & Fitness,Damaged in transit,Damaged,1349.00
+RT001299,2026-03-07,KNN260200250,2026-02-01,North,Website,WH-DEL,KN-EL-0028,Electronics,Damaged in transit,Damaged,449.10
+RT001300,2026-03-09,KNE260200132,2026-02-01,East,App,WH-KOL,KN-SF-0012,Sports & Fitness,Changed mind,Opened,1047.00
+RT001301,2026-03-09,KNE260200157,2026-02-01,East,App,WH-KOL,KN-FA-0030,Fashion,Size/fit issue,Resaleable,424.15
+RT001302,2026-03-09,KNW260300018,2026-03-01,West,App,WH-MUM,KN-FA-0011,Fashion,Size/fit issue,Opened,1104.15
+RT001303,2026-03-10,KNW260200256,2026-02-01,West,App,WH-MUM,KN-FA-0030,Fashion,Size/fit issue,Opened,499.00
+RT001304,2026-03-10,KNE260200182,2026-02-01,East,Website,WH-KOL,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1186.55
+RT001305,2026-03-10,KNW260300007,2026-03-01,West,App,WH-MUM,KN-FA-0010,Fashion,Size/fit issue,Opened,1699.00
+RT001306,2026-03-11,KNE260200154,2026-02-01,East,App,WH-KOL,KN-EL-0016,Electronics,Quality not as expected,Opened,2849.00
+RT001307,2026-03-11,KNN260200228,2026-02-01,North,Website,WH-DEL,KN-EL-0025,Electronics,Damaged in transit,Damaged,1999.00
+RT001308,2026-03-11,KNE260200182,2026-02-01,East,Website,WH-KOL,KN-EL-0010,Electronics,Quality not as expected,Resaleable,1799.00
+RT001309,2026-03-11,KNW260300016,2026-03-01,West,Website,WH-MUM,KN-FA-0020,Fashion,Size/fit issue,Resaleable,1898.00
+RT001310,2026-03-12,KNE260300022,2026-03-01,East,Website,WH-KOL,KN-FA-0012,Fashion,Changed mind,Resaleable,3099.00
+RT001311,2026-03-12,KNW260300033,2026-03-01,West,Website,WH-MUM,KN-EL-0025,Electronics,Wrong item delivered,Opened,3798.00
+RT001312,2026-03-12,KNS260300061,2026-03-01,South,Website,WH-BLR,KN-BP-0020,Beauty & Personal Care,Quality not as expected,Damaged,1049.00
+RT001313,2026-03-12,KNW260300099,2026-03-01,West,App,WH-MUM,KN-EL-0027,Electronics,Changed mind,Opened,3439.20
+RT001314,2026-03-13,KNS260200265,2026-02-01,South,App,WH-BLR,KN-FA-0025,Fashion,Size/fit issue,Resaleable,1439.20
+RT001315,2026-03-13,KNW260300022,2026-03-01,West,Website,WH-MUM,KN-FA-0001,Fashion,Size/fit issue,Resaleable,2097.00
+RT001316,2026-03-13,KNW260300030,2026-03-01,West,Website,WH-MUM,KN-FA-0015,Fashion,Size/fit issue,Resaleable,2649.00
+RT001317,2026-03-13,KNE260300027,2026-03-01,East,Website,WH-KOL,KN-GR-0018,Grocery & Gourmet,Damaged in transit,Damaged,796.00
+RT001318,2026-03-14,KNS260300061,2026-03-01,South,Website,WH-BLR,KN-TB-0025,Toys & Baby,Changed mind,Opened,249.00
+RT001319,2026-03-15,KNN260300047,2026-03-01,North,Website,WH-DEL,KN-FA-0006,Fashion,Changed mind,Damaged,1299.00
+RT001320,2026-03-15,KNE260300047,2026-03-01,East,Website,WH-KOL,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2789.10
+RT001321,2026-03-15,KNW260300069,2026-03-01,West,App,WH-MUM,KN-FA-0002,Fashion,Size/fit issue,Damaged,1499.00
+RT001322,2026-03-16,KNS260200275,2026-02-01,South,App,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,2498.00
+RT001323,2026-03-16,KNN260300006,2026-03-01,North,App,WH-DEL,KN-FA-0024,Fashion,Size/fit issue,Resaleable,1249.00
+RT001324,2026-03-16,KNE260300027,2026-03-01,East,Website,WH-KOL,KN-FA-0006,Fashion,Changed mind,Resaleable,1039.20
+RT001325,2026-03-16,KNW260300070,2026-03-01,West,App,WH-MUM,KN-SF-0023,Sports & Fitness,Damaged in transit,Damaged,664.05
+RT001326,2026-03-16,KNS260300084,2026-03-01,South,App,WH-BLR,KN-SF-0009,Sports & Fitness,Changed mind,Resaleable,942.30
+RT001327,2026-03-17,KNS260300003,2026-03-01,South,Website,WH-BLR,KN-FA-0010,Fashion,Size/fit issue,Opened,1444.00
+RT001328,2026-03-17,KNS260300009,2026-03-01,South,App,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,2498.00
+RT001329,2026-03-17,KNE260300008,2026-03-01,East,Website,WH-KOL,KN-HK-0018,Home & Kitchen,Damaged in transit,Damaged,236.55
+RT001330,2026-03-17,KNE260300036,2026-03-01,East,App,WH-KOL,KN-FA-0020,Fashion,Quality not as expected,Resaleable,949.00
+RT001331,2026-03-17,KNE260300041,2026-03-01,East,App,WH-KOL,KN-HK-0013,Home & Kitchen,Damaged in transit,Damaged,1234.05
+RT001332,2026-03-17,KNS260300113,2026-03-01,South,App,WH-BLR,KN-SF-0028,Sports & Fitness,Changed mind,Opened,989.10
+RT001333,2026-03-18,KNW260300069,2026-03-01,West,App,WH-MUM,KN-HK-0022,Home & Kitchen,Quality not as expected,Resaleable,522.00
+RT001334,2026-03-18,KNS260300068,2026-03-01,South,App,WH-BLR,KN-BS-0025,Books & Stationery,Late delivery,Resaleable,237.00
+RT001335,2026-03-18,KNS260300111,2026-03-01,South,Website,WH-BLR,KN-HK-0017,Home & Kitchen,Changed mind,Resaleable,199.00
+RT001336,2026-03-18,KNS260300112,2026-03-01,South,Website,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Opened,2498.00
+RT001337,2026-03-18,KNW260300147,2026-03-01,West,App,WH-MUM,KN-FA-0008,Fashion,Size/fit issue,Resaleable,1186.55
+RT001338,2026-03-19,KNN260300055,2026-03-01,North,App,WH-DEL,KN-EL-0015,Electronics,Wrong item delivered,Damaged,2124.15
+RT001339,2026-03-19,KNS260300100,2026-03-01,South,Website,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1299.00
+RT001340,2026-03-19,KNW260300115,2026-03-01,West,App,WH-MUM,KN-EL-0015,Electronics,Wrong item delivered,Resaleable,2499.00
+RT001341,2026-03-19,KNE260300076,2026-03-01,East,Website,WH-KOL,KN-FA-0002,Fashion,Size/fit issue,Opened,1424.05
+RT001342,2026-03-19,KNE260300094,2026-03-01,East,App,WH-KOL,KN-EL-0025,Electronics,Quality not as expected,Opened,1999.00
+RT001343,2026-03-20,KNW260300074,2026-03-01,West,Website,WH-MUM,KN-SF-0025,Sports & Fitness,Quality not as expected,Resaleable,1566.55
+RT001344,2026-03-20,KNS260300083,2026-03-01,South,Website,WH-BLR,KN-SF-0028,Sports & Fitness,Changed mind,Opened,934.15
+RT001345,2026-03-20,KNN260300090,2026-03-01,North,App,WH-DEL,KN-EL-0018,Electronics,Quality not as expected,Resaleable,3104.10
+RT001346,2026-03-20,KNS260300128,2026-03-01,South,Website,WH-BLR,KN-BP-0004,Beauty & Personal Care,Late delivery,Resaleable,249.00
+RT001347,2026-03-21,KNN260300073,2026-03-01,North,Website,WH-DEL,KN-BP-0030,Beauty & Personal Care,Quality not as expected,Resaleable,1299.00
+RT001348,2026-03-21,KNS260300090,2026-03-01,South,App,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Resaleable,3099.00
+RT001349,2026-03-22,KNS260300065,2026-03-01,South,Website,WH-BLR,KN-FA-0012,Fashion,Size/fit issue,Resaleable,2634.15
+RT001350,2026-03-22,KNS260300069,2026-03-01,South,App,WH-BLR,KN-HK-0026,Home & Kitchen,Late delivery,Resaleable,134.10
+RT001351,2026-03-22,KNS260300078,2026-03-01,South,App,WH-BLR,KN-FA-0013,Fashion,Size/fit issue,Resaleable,3846.55
+RT001352,2026-03-22,KNN260300080,2026-03-01,North,Website,WH-DEL,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,549.00
+RT001353,2026-03-22,KNW260300116,2026-03-01,West,Website,WH-MUM,KN-FA-0015,Fashion,Size/fit issue,Resaleable,2252.00
+RT001354,2026-03-22,KNW260300122,2026-03-01,West,Website,WH-MUM,KN-BS-0023,Books & Stationery,Damaged in transit,Damaged,799.00
+RT001355,2026-03-22,KNS260300132,2026-03-01,South,App,WH-BLR,KN-EL-0024,Electronics,Changed mind,Resaleable,299.00
+RT001356,2026-03-23,KNE260300060,2026-03-01,East,App,WH-KOL,KN-FA-0021,Fashion,Size/fit issue,Opened,569.05
+RT001357,2026-03-24,KNE260300097,2026-03-01,East,App,WH-KOL,KN-FA-0005,Fashion,Wrong item delivered,Resaleable,499.00
+RT001358,2026-03-24,KNN260300137,2026-03-01,North,Website,WH-DEL,KN-HK-0022,Home & Kitchen,Quality not as expected,Damaged,494.00
+RT001359,2026-03-24,KNS260300190,2026-03-01,South,App,WH-BLR,KN-FA-0008,Fashion,Size/fit issue,Resaleable,2373.10
+RT001360,2026-03-25,KNE260300061,2026-03-01,East,App,WH-KOL,KN-FA-0026,Fashion,Size/fit issue,Opened,1849.00
+RT001361,2026-03-25,KNW260300185,2026-03-01,West,Website,WH-MUM,KN-FA-0026,Fashion,Size/fit issue,Resaleable,3698.00
+RT001362,2026-03-25,KNW260300200,2026-03-01,West,Website,WH-MUM,KN-TB-0030,Toys & Baby,Changed mind,Opened,1329.05
+RT001363,2026-03-25,KNW260300200,2026-03-01,West,Website,WH-MUM,KN-EL-0027,Electronics,Wrong item delivered,Resaleable,3654.15
+RT001364,2026-03-26,KNS260300181,2026-03-01,South,App,WH-BLR,KN-FA-0011,Fashion,Size/fit issue,Resaleable,1169.10
+RT001365,2026-03-26,KNS260300208,2026-03-01,South,App,WH-BLR,KN-SF-0009,Sports & Fitness,Changed mind,Opened,331.55
+RT001366,2026-03-26,KNW260300216,2026-03-01,West,App,WH-MUM,KN-FA-0011,Fashion,Changed mind,Resaleable,1299.00
+RT001367,2026-03-26,KNS260300218,2026-03-01,South,App,WH-BLR,KN-SF-0029,Sports & Fitness,Quality not as expected,Resaleable,549.00
+RT001368,2026-03-27,KNE260300068,2026-03-01,East,Website,WH-KOL,KN-TB-0003,Toys & Baby,Damaged in transit,Damaged,2099.00
+RT001369,2026-03-27,KNE260300075,2026-03-01,East,App,WH-KOL,KN-FA-0027,Fashion,Size/fit issue,Damaged,1249.00
+RT001370,2026-03-27,KNW260300129,2026-03-01,West,Website,WH-MUM,KN-EL-0030,Electronics,Wrong item delivered,Resaleable,1799.00
+RT001371,2026-03-27,KNW260300178,2026-03-01,West,App,WH-MUM,KN-FA-0011,Fashion,Wrong item delivered,Resaleable,3897.00
+RT001372,2026-03-27,KNE260300142,2026-03-01,East,App,WH-KOL,KN-BS-0008,Books & Stationery,Damaged in transit,Damaged,763.30
+RT001373,2026-03-28,KNW260300195,2026-03-01,West,App,WH-MUM,KN-FA-0020,Fashion,Quality not as expected,Opened,949.00
+RT001374,2026-03-28,KNN260300148,2026-03-01,North,App,WH-DEL,KN-FA-0029,Fashion,Quality not as expected,Damaged,1199.20
+RT001375,2026-03-28,KNS260300241,2026-03-01,South,App,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,1061.65
+RT001376,2026-03-29,KNW260300179,2026-03-01,West,Website,WH-MUM,KN-HK-0012,Home & Kitchen,Quality not as expected,Resaleable,2378.30
+RT001377,2026-03-29,KNS260300183,2026-03-01,South,App,WH-BLR,KN-FA-0029,Fashion,Size/fit issue,Resaleable,4497.00
+RT001378,2026-03-29,KNS260300215,2026-03-01,South,App,WH-BLR,KN-FA-0027,Fashion,Size/fit issue,Resaleable,2498.00
+RT001379,2026-03-29,KNW260300280,2026-03-01,West,App,WH-MUM,KN-EL-0025,Electronics,Damaged in transit,Damaged,1999.00
+RT001380,2026-03-30,KNE260300124,2026-03-01,East,App,WH-KOL,KN-TB-0030,Toys & Baby,Quality not as expected,Resaleable,1329.05
+RT001381,2026-03-30,KNN260300198,2026-03-01,North,Website,WH-DEL,KN-EL-0013,Electronics,Wrong item delivered,Resaleable,5049.00
+RT001382,2026-03-30,KNS260300292,2026-03-01,South,App,WH-BLR,KN-SF-0012,Sports & Fitness,Late delivery,Opened,296.65
+RT001383,2026-03-31,KNE260300154,2026-03-01,East,Website,WH-KOL,KN-HK-0022,Home & Kitchen,Damaged in transit,Damaged,1043.10

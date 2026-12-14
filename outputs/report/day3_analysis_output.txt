@@ -1,0 +1,185 @@
+net_sales_lakh	orders	aov_inr	units	gross_margin_pct
+468.75	14141	3315	32092	19.7
+month_start	net_sales_lakh	avg_month_lakh	x_average	rnk
+2025-04-01	29.82	39.06	0.76	11
+2025-05-01	27.67	39.06	0.71	12
+2025-06-01	34.9	39.06	0.89	7
+2025-07-01	33.71	39.06	0.86	9
+2025-08-01	36.14	39.06	0.93	6
+2025-09-01	33.13	39.06	0.85	10
+2025-10-01	68.7	39.06	1.76	1
+2025-11-01	47.05	39.06	1.20	2
+2025-12-01	41.75	39.06	1.07	4
+2026-01-01	45.12	39.06	1.16	3
+2026-02-01	33.92	39.06	0.87	8
+2026-03-01	36.85	39.06	0.94	5
+region	h1_lakh	h2_lakh	growth_pct
+East	24.72	43.21	74.8
+North	54.99	64.77	17.8
+South	62.87	81.44	29.5
+West	52.78	83.97	59.1
+NULL	195.36	273.39	39.9
+region	fy_target_lakh	fy_actual_lakh	fy_achievement_pct	months_missed	worst_month_pct
+East	56.33	60.91	108.1	0	105.2
+North	123.66	111.63	90.3	12	77.0
+South	137.13	136.26	99.4	9	97.1
+West	125.08	129.6	103.6	10	94.6
+NULL	442.2	438.4	99.1	31	77.0
+fiscal_quarter	app_pct	website_pct	store_pct
+Q1	33.0	43.2	23.8
+Q2	39.6	37.3	23.2
+Q3	38.9	37.9	23.3
+Q4	43.6	38.0	18.5
+NULL	39.0	38.8	22.2
+sku	product_name	category	net_lakh	units	rank_sales	rank_units	in_both
+KN-EL-0002	Zentro A15 5G (256GB)	Electronics	34.01	170	1	66	0
+KN-EL-0013	Voltix Fit 3 Smartwatch	Electronics	19.05	411	2	10	1
+KN-HK-0010	Brewmate Induction Cooktop	Home & Kitchen	16.33	202	3	47	0
+KN-FA-0009	UrbanThread Women's Skinny Jeans	Fashion	15.96	535	4	5	1
+KN-FA-0012	UrbanThread Women's Blazer	Fashion	13.89	502	5	6	1
+KN-EL-0003	Zentro M33 Pro 5G	Electronics	11.37	62	6	149	0
+KN-EL-0001	Zentro A15 5G (128GB)	Electronics	11.12	64	7	145	0
+KN-EL-0006	Voltix Edge 12 Pro 5G	Electronics	9.54	41	8	194	0
+KN-EL-0016	Zentro Orbit Smartwatch	Electronics	9.39	362	9	14	0
+KN-HK-0012	Kavya Home Sandwich Maker	Home & Kitchen	8.75	677	10	2	1
+KN-FA-0002	UrbanThread Men's Slim Fit Jeans	Fashion	6.64	494	15	7	0
+KN-BP-0030	Glowveda Makeup Brush Set	Beauty & Personal Care	5.89	487	18	8	0
+KN-HK-0022	Aangan Table Lamp	Home & Kitchen	3.48	687	36	1	0
+KN-GR-0016	Chai Bagh Masala Chai Mix	Grocery & Gourmet	1.82	573	68	4	0
+KN-GR-0001	Annapurna Farms Basmati Rice 5kg	Grocery & Gourmet	1.48	636	83	3	0
+KN-BP-0028	Glowveda Foundation	Beauty & Personal Care	0.81	442	115	9	0
+category	net_sales_lakh	sales_share_pct	gross_margin_lakh	margin_share_pct	margin_pct
+Fashion	101.05	21.6	40.02	45.6	41.4
+Home & Kitchen	62.74	13.4	11.47	13.1	24.7
+Beauty & Personal Care	22.2	4.7	10.78	12.3	48.6
+Sports & Fitness	38.18	8.1	8.96	10.2	25.5
+Electronics	185.27	39.5	7.65	8.7	4.1
+Toys & Baby	16.47	3.5	4.95	5.6	30.1
+Grocery & Gourmet	35.27	7.5	2.57	2.9	7.3
+Books & Stationery	7.58	1.6	1.42	1.6	18.8
+category	lines_below_cost	loss_inr	avg_discount_pct
+Beauty & Personal Care	2	19	50.0
+Books & Stationery	51	2046	30.3
+Electronics	1432	497798	19.6
+Fashion	108	20157	53.2
+Grocery & Gourmet	576	52784	20.8
+Home & Kitchen	48	5486	36.8
+Sports & Fitness	26	3899	35.8
+Toys & Baby	12	728	39.6
+NULL	2255	582917	22.5
+month	lines_below_cost	loss_inr	avg_discount_pct
+2025-04	98	16924	16.7
+2025-05	92	14833	17.1
+2025-06	99	16030	16.4
+2025-07	194	30180	36.1
+2025-08	149	21705	17.1
+2025-09	93	12478	16.3
+2025-10	789	307474	25.4
+2025-11	120	20868	16.0
+2025-12	106	9851	16.0
+2026-01	326	110251	24.6
+2026-02	90	12586	16.7
+2026-03	99	9738	15.7
+NULL	2255	582917	22.5
+discount_band	order_lines	net_sales_lakh	margin_pct
+0	8524	189.74	26.3
+01-10	7518	147.39	20.5
+11-20	4589	84.69	11.1
+21-30	949	16.23	-1.8
+31-40	335	4.39	-9.0
+41+	216	2.66	-34.0
+NULL	22131	445.1	19.7
+decile	customers	revenue_lakh	share_pct	cumulative_pct	avg_orders
+1	479	190.2	41.9	41.9	7.9
+2	479	85.72	18.9	60.8	4.7
+3	478	54.74	12.1	72.9	3.6
+4	478	38.83	8.6	81.5	2.8
+5	478	28.53	6.3	87.8	2.3
+6	478	21.36	4.7	92.5	2.0
+7	478	15.28	3.4	95.8	1.7
+8	478	10.22	2.3	98.1	1.5
+9	478	6.2	1.4	99.5	1.2
+10	478	2.44	0.5	100.0	1.0
+tier	customers	orders_per_customer	aov_inr	revenue_per_customer	share_pct
+Platinum	320	7.47	3166	23654	16.7
+Gold	813	4.21	3275	13776	24.7
+Silver	1527	2.59	3424	8860	29.8
+None	2026	1.93	3291	6361	28.4
+Not in CRM	96	1.02	1689	1724	0.4
+customers	repeat_customers	repeat_rate_pct	repeat_revenue_share_pct
+4782	2962	61.9	86.9
+first_order_month	North	South	East	West	total_new
+2025-04	217	264	86	207	774
+2025-05	173	172	53	170	568
+2025-06	133	174	66	122	495
+2025-07	115	138	70	139	462
+2025-08	96	131	52	103	382
+2025-09	76	114	48	91	329
+2025-10	120	165	96	170	551
+2025-11	61	79	44	90	274
+2025-12	43	75	51	76	245
+2026-01	59	89	62	59	269
+2026-02	52	50	35	41	178
+2026-03	66	87	37	65	255
+NULL	1211	1538	700	1333	4782
+category	delivered_lines	returned_lines	return_rate_pct	reason_1	reason_2
+Fashion	3893	764	19.6	Size/fit issue (61%)	Quality not as expected (14%)
+Sports & Fitness	1202	94	7.8	Damaged in transit (38%)	Changed mind (22%)
+Electronics	3433	238	6.9	Quality not as expected (34%)	Damaged in transit (26%)
+Home & Kitchen	2595	148	5.7	Damaged in transit (26%)	Changed mind (23%)
+Toys & Baby	1021	49	4.8	Quality not as expected (33%)	Damaged in transit (29%)
+Beauty & Personal Care	2081	54	2.6	Changed mind (33%)	Quality not as expected (30%)
+Books & Stationery	1040	24	2.3	Changed mind (29%)	Damaged in transit (25%)
+Grocery & Gourmet	2398	23	1.0	Quality not as expected (36%)	Late delivery (27%)
+warehouse	returns	damaged_pct	size_fit_pct	quality_pct	changed_mind_pct	wrong_item_pct	late_pct
+WH-BLR	396	12.4	36.9	18.4	17.9	9.3	5.1
+WH-DEL	327	13.1	33.6	24.5	16.8	6.7	5.2
+WH-KOL	295	29.8	32.9	14.2	13.2	7.5	2.4
+WH-MUM	365	13.4	31.0	22.7	16.7	10.7	5.5
+NULL	1383	16.6	33.7	20.1	16.3	8.7	4.6
+region	delivered_lines	damaged_returns	damaged_per_100_deliveries	damaged_refunds_inr
+South	5494	49	0.89	139080
+West	5082	49	0.96	91281
+North	4504	43	0.95	112914
+East	2583	88	3.41	247229
+payment_mode	orders	placed_lakh	cancelled_pct	rto_pct	failed_pct	lost_lakh
+COD	2225	64.13	9.2	10.9	20.1	12.87
+EMI	402	27.95	4.0	1.9	5.9	1.64
+Debit Card	1225	37.79	4.2	1.0	5.2	1.97
+UPI	4936	151.52	4.0	0.5	4.5	6.77
+Wallet	490	13.74	3.5	0.4	3.9	0.53
+Credit Card	2148	76.23	3.6	0.2	3.8	2.9
+Net Banking	555	20.6	1.5	0.3	1.8	0.37
+region	avg_days	website_days	app_days	pct_over_7_days
+East	6.11	6.05	6.16	23.6
+North	4.10	4.11	4.09	0.0
+South	4.08	4.10	4.06	0.0
+West	4.09	4.11	4.07	0.0
+NULL	4.38	4.39	4.37	3.4
+region	net_sales_lakh	refunds_lakh	refund_pct
+East	67.92	7.02	10.33
+North	119.76	8.13	6.79
+South	144.31	8.05	5.58
+West	136.76	7.15	5.23
+NULL	468.75	30.36	6.48
+month_start	net_lakh	mom_growth_pct	moving_avg_3m_lakh
+2025-04-01	29.82	NULL	29.82
+2025-05-01	27.67	-7.2	28.74
+2025-06-01	34.9	26.1	30.79
+2025-07-01	33.71	-3.4	32.09
+2025-08-01	36.14	7.2	34.91
+2025-09-01	33.13	-8.3	34.33
+2025-10-01	68.7	107.4	45.99
+2025-11-01	47.05	-31.5	49.63
+2025-12-01	41.75	-11.3	52.5
+2026-01-01	45.12	8.1	44.64
+2026-02-01	33.92	-24.8	40.26
+2026-03-01	36.85	8.7	38.63
+segment	customers	avg_recency_days	avg_orders	revenue_lakh	pct_revenue
+Champions	885	32	6.5	209.14	46.1
+Loyal	648	77	4.2	76.58	16.9
+At risk (high value)	379	173	3.7	53.82	11.9
+Need attention	820	74	1.7	37.58	8.3
+Lost	1104	229	1.0	34.61	7.6
+Hibernating	431	189	2.0	24.33	5.4
+New / promising	515	34	1.1	17.47	3.9
