@@ -116,6 +116,7 @@ def build():
 
     # ------------------------------------------------------------------ Dashboard: filters + KPI cards
     d = wb["Dashboard"]
+    d._charts = []                  # rebuild-safe: drop charts from a previous run instead of stacking duplicates
     for rng in ["B3:Y3", "B10:M24", "N10:Y24", "B26:I40", "J26:Q40", "R26:Y40"]:
         if rng in [str(m) for m in d.merged_cells.ranges]:
             d.unmerge_cells(rng)
@@ -322,10 +323,29 @@ def build():
     for s_, colr in zip(ch5.series, palette):
         s_.graphicalProperties.solidFill = colr
 
+    # Readability: openpyxl >= 3.1 hides axes by default and smooths lines; switch both off.
+    # Category charts (2, 4) show the % as markers only - a line between categories would suggest a trend.
+    for ln, markers_only in [(ln1, False), (ln2, True), (ln4, True)]:
+        for s_ in ln.series:
+            s_.smooth = False
+            if markers_only:
+                s_.graphicalProperties.line.solidFill = None   # a line may have noFill OR solidFill, never both
+                s_.graphicalProperties.line.noFill = True
+                s_.marker.symbol, s_.marker.size = "circle", 8
+                s_.marker.graphicalProperties.solidFill = ORANGE
+                s_.marker.graphicalProperties.line.solidFill = ORANGE
+    for chart in (ch1, ch2, ch3, ch4, ch5, ln1, ln2, ln4):
+        chart.x_axis.delete = False
+        chart.y_axis.delete = False
+    ch1.y_axis.number_format = ch2.y_axis.number_format = ch4.y_axis.number_format = "#,##0"
+    ch3.x_axis.title = "Fiscal quarter"
+    ch5.x_axis.title = None
     for chart, anchor, w, h in [(ch1, "B10", 21, 8), (ch2, "N10", 21, 8),
                                 (ch3, "B26", 14, 8.5), (ch4, "J26", 14, 8.5), (ch5, "R26", 14, 8.5)]:
         chart.width, chart.height = w, h
         chart.legend.position = "b"
+        chart.legend.overlay = False
+        chart.title.overlay = False
         d.add_chart(chart, anchor)
 
     d["B42"] = ("1) Net sales ₹468.8 L, 99.1% of target after refunds – North's ₹12 L gap is the whole miss.  "
