@@ -15,8 +15,16 @@ Responsible-AI rule for this project: **Copilot suggests, you decide.** Log ever
 | 9 | 3 | Chat | "Q4 … can this query be simplified?" | 5-CTE version, then a 3-step `UNION ALL` (+sales / −refunds) version | Kept the simpler one; refunds joined on line 1 of the order so an order with the same SKU twice is not double-counted | Both versions give identical results (99.1 %, North 12 months missed) |
 | 10 | 3 | Chat | Q11 / Q13 | Customer queries with window functions | **Two Copilot errors caught:** (a) CTE named `lines` failed – reserved word in MySQL → renamed `sales`; (b) Q13 used only `line_no = 1` and returned 4,746 people instead of 4,782 (36 orders had line 1 cancelled) | Every customer query reconciled to 4,782 people / Rs 453.5 L |
 | 11 | 3 | Chat | "i want to complete rest of the day 3" | 4 views, `export_views.py`, formula-driven `build_dashboard.py`, notebook | openpyxl cannot create PivotTables/slicers → dashboard uses 4 dropdown filters + SUMIFS; distinct orders via 1/n weights | Opened in Excel: KPIs = SQL (468.75 L, 14,141, Rs 3,315, 19.7 %, 7.9 %, 99.1 %); East filter = 67.92 L / 108.1 %; notebook asserts pass, pandas − MySQL = Rs 0.00 per region-month |
+| 12 | 3 | Chat | "i have moved it to charts please commit it" | Reviewed the dashboard screenshot before committing | **Copilot's dashboard v1 had 3 defects caught from the screenshot:** axes hidden and lines smoothed (openpyxl 3.1 defaults), charts stacked twice on rebuild and a line with both `noFill` and `solidFill` → Excel "Repair". Fixed in `build_dashboard.py` | Reopened in Excel via AppleScript: no repair, axis labels shown, KPIs unchanged |
+| 13 | 4 | Chat (agent) | "these are the requirements" (Day 4) | Report, report charts, slides, README rewrite | Every number typed from the SQL output; `report_charts.py` asserts each headline value (e.g. East 3.41 per 100, North 12 months missed) so a chart cannot drift from SQL | Asserts pass; report totals checked: 30.5–37.8 L recommendations = 6–8 % of net sales |
 
-### Reflection (Day 4, 5–8 lines)
-- Where did Copilot save you the most time?
-- Where was it confidently wrong, and how did you catch it?
-- What would you never let an AI tool do unchecked on a real project?
+### Reflection (Day 4)
+- **Where Copilot saved the most time:** boilerplate that is long but mechanical – 54 `LOAD DATA` paths, the 29-value category/payment/status `CASE` maps,
+  window-function skeletons (`NTILE`, `LAG`, `ROW_NUMBER`), openpyxl/python-pptx layout code. Hours of typing became minutes.
+- **Where it was confidently wrong:** 9 times in this log – a Power Query script Excel for Mac cannot run, hand-added totals, "cost > MRP = 77" (really 2),
+  names losing their spaces (`CHAR` vs `VARCHAR`), decimals silently dropped by `CAST(REGEXP_REPLACE())`, a 23.8 % margin that was really 19.7 %,
+  a reserved word, a "shortcut" that lost 36 customers, and Excel charts that needed repair. Each one looked plausible and ran without an error.
+- **How we caught them:** never trusting a total we had not reconciled – control totals after every step, tracing single orders raw → clean,
+  re-running counts after each fix, an independent pandas pipeline (₹0.00 difference), and opening the real output (Excel, screenshots) instead of assuming.
+- **Never unchecked on a real project:** numbers that go to the board, deletion or overwrite of source data, anything touching credentials,
+  and business judgement calls (e.g. "110 % discount = 10 %") – those need a human decision, logged with a DQ-ID.
