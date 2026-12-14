@@ -17,7 +17,7 @@ Brief: [`docs/00_stakeholder_inputs/`](docs/00_stakeholder_inputs) · [`docs/01_
 ## Dashboard
 ![KartNova FY 2025-26 dashboard](outputs/charts/dashboard.png)
 
-[`excel/KartNova_Dashboard.xlsx`](excel/KartNova_Dashboard.xlsx) – 6 KPI cards, 5 charts, 4 filters (Region, Month, Channel, Category).
+[`excel/KartNova_Dashboard.xlsx`](excel/KartNova_Dashboard.xlsx) – 6 KPI cards, 5 charts whose titles update with the 4 filters (Region, Month, Channel, Category), key-insights strip.
 Power BI version: [`docs/07_PowerBI_Guide.md`](docs/07_PowerBI_Guide.md).
 
 ## Key insights
@@ -116,7 +116,7 @@ Principles: never delete silently (flag instead), one rule in one place, every r
 
 ## How we worked
 - **Git:** one branch and pull request per day (`Day-1` … `Day-4`), merged into `main`; release **v1.0**.
-- **GitHub Copilot as pair programmer, not oracle:** [`docs/05_Copilot_Prompt_Log.md`](docs/05_Copilot_Prompt_Log.md) records 13 prompts and 9 errors caught by
+- **GitHub Copilot as pair programmer, not oracle:** [`docs/05_Copilot_Prompt_Log.md`](docs/05_Copilot_Prompt_Log.md) records 14 prompts and 13 errors caught by
   checking the output against counts (e.g. decimals dropped by `CAST(REGEXP_REPLACE())`, margin overstated by NULL costs, `lines` as a reserved word).
 - **Security:** no passwords in the repo – MySQL credentials live in `~/.mylogin.cnf` (encrypted, outside the repo).
 

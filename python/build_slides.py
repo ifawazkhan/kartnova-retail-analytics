@@ -98,7 +98,7 @@ text(s, 7.1, 1.9, 5.8, 4.5, [
 
 # 3. Pipeline (0:40)
 s = slide("Pipeline: reproducible from the README",
-          "0:40 – One flow, every step scripted and committed. Copilot drafted code; every suggestion was checked with a count (13 log entries, 9 errors caught).")
+          "0:40 – One flow, every step scripted and committed. Copilot drafted code; every suggestion was checked with a count (14 log entries, 13 errors caught).")
 steps = ["raw_data\n54 files", "Power Query /\npandas profile", "MySQL staging\nstg_* (text)", "Star schema\ndim_* + fact_*",
          "Views\nvw_*", "Excel / Power BI\ndashboard"]
 for i, st in enumerate(steps):
@@ -110,7 +110,7 @@ for i, st in enumerate(steps):
     for p in b.text_frame.paragraphs:
         p.font.size, p.font.color.rgb, p.font.bold = Pt(13), WHITE, True
 text(s, 0.5, 4.4, 12.3, 2.5, [
-    "GitHub: one branch + PR per day (Day-1…Day-4), release v1.0 · Copilot: 13 logged prompts, 9 errors caught by checking the output",
+    "GitHub: one branch + PR per day (Day-1…Day-4), release v1.0 · Copilot: 14 logged prompts, 13 errors caught by checking the output",
     "Every rule tagged with a DQ-ID · rows flagged, never silently deleted · whole build reruns in ~10 seconds"], size=16, color=GREY)
 
 # 4. KPIs (0:40)
