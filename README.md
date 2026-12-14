@@ -18,10 +18,10 @@
 |---|---|---|
 | 1 – Profile | `Day-1` | ✅ 54 raw files staged in MySQL (27,178 order rows) · 50 issues logged in [`docs/03_Data_Cleaning_Log.md`](docs/03_Data_Cleaning_Log.md) · [`Profiling_Day1`](excel/KartNova_Dashboard.xlsx) sheet · 3 staging CSVs |
 | 2 – Clean | `Day-2` | ✅ Star schema built by [`sql/02_cleaning_TODO.sql`](sql/02_cleaning_TODO.sql) · all control totals met ([validation output](outputs/report/day2_validation_output.txt)) · net sales ₹468.75 L |
-| 3 – Analyse | `Day-3` | ⏳ |
+| 3 – Analyse | `Day-3` | ✅ 20 questions answered with insights ([`sql/04_analysis_questions.sql`](sql/04_analysis_questions.sql)) · 5 views exported to `outputs/cleaned_data/` · Excel dashboard v1 ([`excel/KartNova_Dashboard.xlsx`](excel/KartNova_Dashboard.xlsx)) · pandas pipeline reconciles to ₹0.00 |
 | 4 – Report | `Day-4` | ⏳ |
 
-**Reproduce Day 1 (macOS):**
+**Reproduce everything (macOS):**
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r python/requirements.txt
 .venv/bin/python python/xlsx_to_staging_csv.py      # 3 xlsx -> outputs/staging_csv/
@@ -30,6 +30,13 @@ mysql --login-path=kartnova --local-infile=1 < sql/00_create_database.sql
 mysql --login-path=kartnova --local-infile=1 < sql/01_load_raw_data.sql   # edit the folder path first
 mysql --login-path=kartnova kartnova < sql/day1_profiling.sql            # evidence for the cleaning log
 .venv/bin/python python/day1_profile_to_excel.py    # fills excel/KartNova_Dashboard.xlsx > Profiling_Day1
+mysql --login-path=kartnova kartnova < sql/02_cleaning_TODO.sql   # Day 2: star schema
+mysql --login-path=kartnova kartnova < sql/03_validation_checks.sql
+mysql --login-path=kartnova kartnova < sql/04_analysis_questions.sql  # Day 3: 20 questions
+mysql --login-path=kartnova kartnova < sql/05_views_for_excel.sql
+.venv/bin/python python/export_views.py             # views -> outputs/cleaned_data/*.csv
+.venv/bin/python python/build_dashboard.py          # excel/KartNova_Dashboard.xlsx (filters, KPIs, charts)
+.venv/bin/jupyter nbconvert --to notebook --execute --inplace python/stretch_pandas_pipeline.ipynb
 ```
 
 ## The business problem
