@@ -31,7 +31,8 @@ Power BI version: [`docs/07_PowerBI_Guide.md`](docs/07_PowerBI_Guide.md).
 
 **Recommendations (₹30–38 L a year):** fix the East last mile · category discount caps · COD fee + OTP confirmation · Fashion fit finder · win-back and second-order programme.
 Full report: [`outputs/report/KartNova_FY2025-26_Analysis_Report.md`](outputs/report/KartNova_FY2025-26_Analysis_Report.md) ·
-slides: [`outputs/report/KartNova_FY2025-26_Presentation.pptx`](outputs/report/KartNova_FY2025-26_Presentation.pptx)
+slides: [`outputs/report/KartNova_FY2025-26_Presentation.pptx`](outputs/report/KartNova_FY2025-26_Presentation.pptx) ·
+practice script: [`outputs/report/Presentation_Script.md`](outputs/report/Presentation_Script.md)
 
 ## Pipeline
 ```
@@ -116,7 +117,7 @@ Principles: never delete silently (flag instead), one rule in one place, every r
 
 ## How we worked
 - **Git:** one branch and pull request per day (`Day-1` … `Day-4`), merged into `main`; release **v1.0**.
-- **GitHub Copilot as pair programmer, not oracle:** [`docs/05_Copilot_Prompt_Log.md`](docs/05_Copilot_Prompt_Log.md) records 14 prompts and 13 errors caught by
+- **GitHub Copilot as pair programmer, not oracle:** [`docs/05_Copilot_Prompt_Log.md`](docs/05_Copilot_Prompt_Log.md) records 15 prompts and 16 errors caught by
   checking the output against counts (e.g. decimals dropped by `CAST(REGEXP_REPLACE())`, margin overstated by NULL costs, `lines` as a reserved word).
 - **Security:** no passwords in the repo – MySQL credentials live in `~/.mylogin.cnf` (encrypted, outside the repo).
 
